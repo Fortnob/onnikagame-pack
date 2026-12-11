@@ -119,3 +119,10 @@
 	#Twilight Forest looks up structures for every mob spawn attempt in every dimension. This skips that in
 	#dimensions where none of its landmarks can generate.
 	landmarkSpawnsOnlyWhereLandmarks = true
+	#A bed can stay marked as occupied after its sleeper is gone (for instance if the game closed while
+	#someone lay in it), and then says "This bed is occupied" for good. With this on, using such a bed
+	#clears the mark when nobody is in it.
+	clearStaleBeds = true
+	#Players sleeping in a sleeping bag floated well above it, at the height of a bed's mattress. With this
+	#on they lie on its top surface. Beds, hammocks and night bags are placed by Sleep Tight as before.
+	sleepOnSurface = true

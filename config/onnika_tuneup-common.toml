@@ -40,3 +40,29 @@
 	#destroying it spoils the loot for others. A hit like that can't break the frame, so this leaves the
 	#warning out. Lootr's chests and minecarts keep theirs.
 	quietLootItemFrames = true
+	#Two mods put a notice in chat every time someone joins: Dynamic Waters says Tectonic's underground
+	#rivers were turned off, and DH Turbo tells the host which dimensions Distant Horizons draws itself.
+	#Both are settled facts for this pack, so this leaves them out. Their log lines stay.
+	quietJoinNotices = true
+	#A server tick that takes at least this many milliseconds gets a line in the log with its time, so a
+	#hitch felt in play can be matched to what the log shows around it. 0 turns it off.
+	# Default: 250
+	# Range: 0 ~ 60000
+	logSlowTicksMillis = 250
+	#Sable Pathfinder checks every empty block a mob's path search looks at for a ship standing there, and
+	#turns off Minecraft's shared path cache. With no ship anywhere near the search, nothing can be found,
+	#so this reads the world directly and uses the cache again there. Near ships nothing changes. Villages
+	#full of villagers were spending most of the server's time on those checks.
+	pathCacheAwayFromShips = true
+	#Road Architect looks for villages to connect and plans the roads between them, and the server waited
+	#for both: up to a second for the plans and over eight seconds for a look near new land. With this on,
+	#both run in the background and the server keeps going. Roads come out the same, a little later.
+	roadPathsInBackground = true
+	#Sodium Dynamic Lights also tries to remove the built-in server's block entities from its light list
+	#when a chunk unloads. They were never in it, and the wait for the list held the server up. This skips
+	#them. Lights in the world you see work as before.
+	skipServerSideLightRemoval = true
+	#Relics checks whether a Glitchy Mantle is worn each time the game asks how solid a block is for an
+	#entity, searching its accessory slots every time; villages full of villagers spent a fifth of the server's
+	#time on it. With this on, the answer for anything but a player is kept for the rest of that game tick.
+	relicChecksOncePerTick = true

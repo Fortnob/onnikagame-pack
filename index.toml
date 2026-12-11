@@ -286,7 +286,7 @@ hash = "1096282a21ab701190580689026d2a82936806e119e375fd64d0b11a2d4ac846"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "68adba9b58b33e77569a33b12d0b2c58e8887fa224b4c97cbea72c0a2caf43b3"
+hash = "d760e4b9c1023672a0afd119830530f571e4e4a8e9f049d11d283c8d476d6783"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -890,7 +890,7 @@ hash = "47a015989efd4754fbf33a225f07328998919fde0a2b388c6fdf8316f38bf19a"
 
 [[files]]
 file = "config/c2me.toml"
-hash = "704ddb67fbc16b4ff8b1efd21da080f3b19fb3e3560068010c885077fd22242d"
+hash = "16d63dc9083952f619b5aee6069abd076c1857513735a86373d4510827008bc5"
 
 [[files]]
 file = "config/carryon-client.toml"
@@ -922,7 +922,7 @@ hash = "7c96274571c5b1d30ac8f141ac3cf82e59a1b347ddd9eb5066fa7e0e23b84710"
 
 [[files]]
 file = "config/chunksmith/config.json"
-hash = "a5c2fcd1d102b51171ef2b7b7b75e7f6e045a2f1e0f8ae996677913384705a4a"
+hash = "a6f1c0c1c421cf1171756a7f89a308591dda584a98e5e58fd1396ce49179e69c"
 
 [[files]]
 file = "config/clean_tooltips-client.toml"
@@ -1602,7 +1602,7 @@ hash = "ee0a62a6343886f8c93798e6507e66020f2925844057c4d116f793ae6fb3e062"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "2304e4833ac64f97c29c21df3b0b24cf6c3d67f5f362c00bb34c8743025844a3"
+hash = "a58a26095fa432ae12e037ee5c9975c46cb4c033ea5651d87ae0aee1f148e9e2"
 
 [[files]]
 file = "config/fancytabsections-client.toml"
@@ -5646,7 +5646,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "768032100fe085fbe9cddce5c30636964bbead59aa8649aab95eccb954bd8e30"
+hash = "e1e9a50c2cb88ac7db01e86b6fb1a7ec920fbcd47dc5c342109d617e01d7099d"
 preserve = true
 
 [[files]]
@@ -5895,7 +5895,7 @@ hash = "9037e801784c5d10420d23445e1086e8ac39480bce15eef4b73d9b519a373561"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "c4572a110b5da2d252d94b1c7c4d59e7ae1e7a7a1dd14401f243352875b1a5fe"
+hash = "0f2b51ff3058b9f5c030ad545f445db10bd93e5b13a3b77f7e740cf67b52cd8e"
 
 [[files]]
 file = "config/packforge.json"
@@ -5979,7 +5979,7 @@ hash = "a012247b58dd061928e5b69c7b2d44c3ab0fd1c3c1880e47d0260b3bacb1adb6"
 
 [[files]]
 file = "config/rsls.properties"
-hash = "286dfd7debe3edd8fd19ace7c9e108eb8568c2e615c902e91e6df868d5498824"
+hash = "2b879b5add45f15d063a3dc6987ca23ccff3b25bb6af21acb9bff0efb3af1bf1"
 
 [[files]]
 file = "config/sable-client.toml"
@@ -6459,7 +6459,7 @@ hash = "d985bfc68899c91aa642736400472f6ab876dedaaef4b8c31f38b52d48de633d"
 
 [[files]]
 file = "config/zfastnoise.mixin.properties"
-hash = "9f29e35c83baa618a5e2bb20dbf8cc34b8a362ad1c6548ab15d871b6c6e92536"
+hash = "c69da625bf749b2f25eba11123099b90869533cfafddc88e941a996a73a19765"
 
 [[files]]
 file = "data/fabricDefaultResourcePacks.dat"
@@ -7950,6 +7950,10 @@ hash = "8ad537bd6b858701a7545b3cda13d01641fb9a20ecbd40e46438cd5bcb7e07ca"
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/adorablehamsterpets/recipe/create_compat/compacting_ahp_sunflower_seeds.json"
 hash = "4c6c7884791896590aefca3d30740dd1fed81d0ff70dad1690fe2042f52f96a8"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/aether_villages/worldgen/template_pool/olympic_citadel/olympic_citadel_common.json"
+hash = "2120a83feda5136b278f075ca95d75a4bdbaf77b9a5846634596c1dbdeb9e69b"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/aethersdelight/loot_modifiers/scavenging_cooked_wings_from_flying_cow.json"

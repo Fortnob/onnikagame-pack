@@ -27,7 +27,7 @@
   "lodIndexBudgetMb": 2048,
   "worldEnterPregen": false,
   "worldEnterLod": "off",
-  "worldEnterPregenRadius": 4096,
+  "worldEnterPregenRadius": 6144,
   "worldEnterLodHorizon": 0,
   "worldEnterPregenCenter": "auto",
   "worldEnterPregenShape": "circle",

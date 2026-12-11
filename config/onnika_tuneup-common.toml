@@ -83,3 +83,19 @@
 	#of times a second, keeping a core busy and making about 110 MB of garbage a second while flying.
 	#With this on, it rests until the wait is over.
 	distantHorizonsQueueRests = true
+	#Brewin' and Chewin' ran every structure file through its own upgrade step to rename one old item,
+	#which was over half the work of loading structures while exploring. No structure file in the pack
+	#uses that old name, so with this on they skip it.
+	brewinSkipsStructures = true
+	#Sable ran its physics engine in every loaded world, even ones with no ships or ropes in them, and
+	#while new land was being made each empty world could add tens of milliseconds to a tick. With this
+	#on, a world with nothing to simulate for five seconds skips the engine until something appears.
+	sableSkipsEmptyWorlds = true
+	#Bumblezone looks for its Heavy Air block around every player each tick. Flying fast, that look
+	#reached land that had not loaded yet and made the server stop to finish it. With this on, it only
+	#looks at land that is already loaded.
+	heavyAirLoadedOnly = true
+	#Comfortable Campfires looked for a lit campfire near every player every tick and could make the
+	#server stop to finish loading land while flying. With this on, it looks twice a second and only in
+	#land that is already loaded.
+	campfireChecksLoadedOnly = true

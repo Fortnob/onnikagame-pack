@@ -106,3 +106,16 @@
 	#When you host, keep the warnings and lag reports that visiting players' games send (if theirs have
 	#shareLogsWithHost on) in logs/players/, one file per player.
 	keepPlayerLogs = false
+	#A physics assembler builds a ship in the tick its lever is pulled, and a big ship stopped the game for
+	#half a second or more. With this on, the ship's blocks are worked out over the next second, a few
+	#milliseconds a tick, and the ship then lifts off as before with a much shorter pause.
+	spreadShipAssembly = true
+	#Dynamic Waters searches around every placed or removed block for river water. Blocks on ships are
+	#kept where there is never a river, so they are skipped; assembling a ship places thousands at once.
+	currentSkipsShips = true
+	#GeckoLib makes a new matrix for every cube and new vectors for every face of every animated model, each
+	#frame: about a third of the game's garbage near wizards or fish. This reuses them. Needs a restart to change.
+	geckoReuseVectors = true
+	#Twilight Forest looks up structures for every mob spawn attempt in every dimension. This skips that in
+	#dimensions where none of its landmarks can generate.
+	landmarkSpawnsOnlyWhereLandmarks = true

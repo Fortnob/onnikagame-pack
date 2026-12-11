@@ -5643,6 +5643,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 [[files]]
 file = "config/iris.properties"
 hash = "41b6c3eb99d6674e07d278d1d4687eb0567d59301304df084fc402a0597a2793"
+preserve = true
 
 [[files]]
 file = "config/irisflw-client.toml"

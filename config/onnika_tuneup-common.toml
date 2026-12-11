@@ -64,5 +64,22 @@
 	skipServerSideLightRemoval = true
 	#Relics checks whether a Glitchy Mantle is worn each time the game asks how solid a block is for an
 	#entity, searching its accessory slots every time; villages full of villagers spent a fifth of the server's
-	#time on it. With this on, the answer for anything but a player is kept for the rest of that game tick.
+	#time on it. With this on, the answer for anything but a player is kept for a second; mobs almost never wear one.
 	relicChecksOncePerTick = true
+	#With this on, a slow tick's log line also lists where the server spent that time (it looks at the
+	#server's work every few milliseconds while a tick runs long). Meant for tracking down hitches.
+	explainSlowTicks = false
+	#Elysium API lets data packs change a block's basic properties and hooks two of the most-used block
+	#checks to do it, building a throwaway object on every call. While new land loads (flying, Distant
+	#Horizons) that came to about 9 GB of garbage a minute and made the game wait for memory. With this on,
+	#those two checks ask Elysium directly. Takes effect at the next start.
+	elysiumWithoutCallbacks = true
+	#Road Architect saves ground heights in big region files and keeps some loaded. Its cache often
+	#turned a newly loaded region away, so flying read the same files over and over and the game waited
+	#for memory. With this on, the eight (or more) most recently used regions stay loaded. Applies to
+	#worlds opened after the change.
+	roadCacheByRecentUse = true
+	#Distant Horizons' chunk queue retried a chunk that was still in its quarter-second wait millions
+	#of times a second, keeping a core busy and making about 110 MB of garbage a second while flying.
+	#With this on, it rests until the wait is over.
+	distantHorizonsQueueRests = true

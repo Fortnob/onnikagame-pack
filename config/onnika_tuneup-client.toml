@@ -44,3 +44,12 @@
 	#Immersive Lanterns also hangs and lights modded lanterns worn in the belt slot,
 	#not only ones built on the vanilla lantern block.
 	beltLanternLight = true
+
+[sharing]
+	#While you play in someone else's world, send that host your game's warnings, errors and lag reports
+	#(slow frames, gaps in the host's updates, frame rate and memory once a minute), so they can see what
+	#goes wrong on your side. Folder names under your home folder are left out. Nothing is sent in single
+	#player, while you host, or to a server without Tune-Up.
+	shareLogsWithHost = true
+	#Say in chat, once each time you join, that this game is sharing its log with the host.
+	announceLogSharing = false

@@ -69,10 +69,10 @@
 	#With this on, a slow tick's log line also lists where the server spent that time (it looks at the
 	#server's work every few milliseconds while a tick runs long). Meant for tracking down hitches.
 	explainSlowTicks = false
-	#Elysium API lets data packs change a block's basic properties and hooks two of the most-used block
+	#Elysium API lets data packs change a block's basic properties and hooks three of the most-used block
 	#checks to do it, building a throwaway object on every call. While new land loads (flying, Distant
-	#Horizons) that came to about 9 GB of garbage a minute and made the game wait for memory. With this on,
-	#those two checks ask Elysium directly. Takes effect at the next start.
+	#Horizons) that came to about 15 GB of garbage a minute and made the game wait for memory. With this on,
+	#those checks ask Elysium directly (and Copycats+, which shares one of them). Takes effect at the next start.
 	elysiumWithoutCallbacks = true
 	#Road Architect saves ground heights in big region files and keeps some loaded. Its cache often
 	#turned a newly loaded region away, so flying read the same files over and over and the game waited
@@ -99,3 +99,10 @@
 	#server stop to finish loading land while flying. With this on, it looks twice a second and only in
 	#land that is already loaded.
 	campfireChecksLoadedOnly = true
+	#Sodium Dynamic Lights locked and walked its list of moving lights for every corner of every block while
+	#chunks were being drawn, which threw away about 8 GB of memory a minute while travelling. With this on,
+	#it reads a copy of the list that is only remade when a light is added or removed. Lights look the same.
+	dynamicLightsWithoutLock = true
+	#When you host, keep the warnings and lag reports that visiting players' games send (if theirs have
+	#shareLogsWithHost on) in logs/players/, one file per player.
+	keepPlayerLogs = false

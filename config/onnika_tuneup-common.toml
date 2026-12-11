@@ -126,3 +126,10 @@
 	#Players sleeping in a sleeping bag floated well above it, at the height of a bed's mattress. With this
 	#on they lie on its top surface. Beds, hammocks and night bags are placed by Sleep Tight as before.
 	sleepOnSurface = true
+	#A villager that can't reach its bed or workstation searched for a path to it nearly every tick until it
+	#gave up a minute later. With this on it tries again after 1, 2, 4, then 8 seconds. When it gives up is unchanged.
+	pathRetryBackoff = true
+	#Lithium's faster mob path searches (turned on in lithium.properties) work out each block's ground type when
+	#the game starts, before modded blocks and tags exist, so they knew nothing here. With this on that is done
+	#again once tags are loaded.
+	lithiumPathCacheAfterTags = true

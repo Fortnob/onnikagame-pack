@@ -142,7 +142,7 @@ hash = "ebfaf174afce9599015f0cb0d4202cf052bb752271e59251a4745ca570ff43ec"
 
 [[files]]
 file = "config/adorablehamsterpets/announcements.json"
-hash = "ea55c225f8ecc54bd828cccb5c87ecab49598c21db59762bf4223b36d66b0d0b"
+hash = "9d44022c878aaae2696bf3c968114557e087952518724bad4033be2784b855d1"
 
 [[files]]
 file = "config/adorablehamsterpets/items.toml"
@@ -174,7 +174,7 @@ hash = "fd62cd8e457626effcd6029290667201e182b317b67dd12d9d58bfb902f25539"
 
 [[files]]
 file = "config/adorablehamsterpets/ui.toml"
-hash = "b3e0d257328690a426ad230a729749932bbfebfd88f46ca330436f493496c235"
+hash = "081acd6de762dad2ae8535d6f7301f7ef296d50d8396a1417a239e95ffcbf21f"
 
 [[files]]
 file = "config/adorablehamsterpets/worldgen.toml"
@@ -286,7 +286,7 @@ hash = "1096282a21ab701190580689026d2a82936806e119e375fd64d0b11a2d4ac846"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "ef5cf706ba082b441d727d9b7dd0fee486023e5d8adde46051ad1697c2086b62"
+hash = "393f1919651f57c171ebe738a7d1d7c8b36a85da57eadf997ac511c4cc827d7a"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -935,6 +935,10 @@ hash = "0fbb153c5f8dcba35bc67ee09a93d86949c141ae7a50540bb442660bdc3992aa"
 [[files]]
 file = "config/clientsort.json"
 hash = "de4ed1b35d5968e34d7bb0193cdd39ecb063e82e1c2e46f0914e2ae067d593e2"
+
+[[files]]
+file = "config/colorwheel-client.toml"
+hash = "3cb43d65a1c4aa8a62fc1bf76661c065f9e886e44932ed584a5dffe97fb2e67b"
 
 [[files]]
 file = "config/comfortable_campfires.toml"
@@ -1598,7 +1602,7 @@ hash = "ee0a62a6343886f8c93798e6507e66020f2925844057c4d116f793ae6fb3e062"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "17bc7c6ce17204777c00d0c8701de8c4555d607f94de29271afd2523ff117f94"
+hash = "a47075b5ef392127ea8bffa0ef8647c70d765e5553a8ca21fcad9bf5ef462e70"
 
 [[files]]
 file = "config/fancytabsections-client.toml"
@@ -5642,7 +5646,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "41b6c3eb99d6674e07d278d1d4687eb0567d59301304df084fc402a0597a2793"
+hash = "fd9d7351cf8aeefa41703eb78de6c5da577fd2bd6d82a64506c69370cbb6d665"
 preserve = true
 
 [[files]]
@@ -5891,7 +5895,7 @@ hash = "9037e801784c5d10420d23445e1086e8ac39480bce15eef4b73d9b519a373561"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "1c4e3edf4b1589d0895ec0a7ccac51cdad0cc902b670305f67336d239891fc2f"
+hash = "07c54811980ef895fa47ff89d3bcb49559fed41bf12a301180dbf3f3cbf8e151"
 
 [[files]]
 file = "config/packforge.json"
@@ -5975,7 +5979,7 @@ hash = "a012247b58dd061928e5b69c7b2d44c3ab0fd1c3c1880e47d0260b3bacb1adb6"
 
 [[files]]
 file = "config/rsls.properties"
-hash = "f47d318c7b88114228dea1c367089ef694a7988cf0e440207100b10396f753f5"
+hash = "d019eaf5a767e17577be948c54f842b3ceb788d2d31446137987193e0c228467"
 
 [[files]]
 file = "config/sable-client.toml"
@@ -6455,7 +6459,7 @@ hash = "d985bfc68899c91aa642736400472f6ab876dedaaef4b8c31f38b52d48de633d"
 
 [[files]]
 file = "config/zfastnoise.mixin.properties"
-hash = "9f3dad51e8d1c9a0fd001f152fa00e1ce81ff5f61b86dc68f456fcbc80d66f61"
+hash = "44b2ebbc3d6d62e4a751124ae235857007a0a418ccea30b536b769e9c606f8d6"
 
 [[files]]
 file = "data/fabricDefaultResourcePacks.dat"
@@ -6698,6 +6702,11 @@ metafile = true
 [[files]]
 file = "mods/clumps-neoforge-1-21-1-19-0-0-1.pw.toml"
 hash = "0d431fee280460016ac8f25acde3f4e18813ac80883f3f0a3d94d510a0ff27af"
+metafile = true
+
+[[files]]
+file = "mods/colorwheel-neoforge-1-3-3-mc1-21-1.pw.toml"
+hash = "253b2ebd0bfbeb8a1b64f06c1ec32a2eac041e658b4f07a876a325d32481f51f"
 metafile = true
 
 [[files]]
@@ -7121,11 +7130,6 @@ hash = "07ea117b1ea6faeaa48b83bcd61b13efe051f5fd5ede345194637f061229b05a"
 metafile = true
 
 [[files]]
-file = "mods/iris-flywheel-compat-neoforge-2-4-0.pw.toml"
-hash = "2e780f194a2bd61f541a7b5e8ab03186c88b3cdc7c9284d44402477469056734"
-metafile = true
-
-[[files]]
 file = "mods/iris-neoforge-1-8-14-beta-1-mc1-21-1.pw.toml"
 hash = "bf64b0e953bcf5338105af072082afb7a7df875455afefda5b554d698c34ab8e"
 metafile = true
@@ -7352,7 +7356,7 @@ metafile = true
 
 [[files]]
 file = "mods/onnika_tuneup-0.1.0.jar"
-hash = "3c393e4d185243d4c74a362b82ce1811bbef4ee70be8b490ec3f6d6f28d27593"
+hash = "1ca6a20f04a0045738bb5cc95399904cf1016ef8dca47b3a79c647c53b381a65"
 
 [[files]]
 file = "mods/overflowingbars-v21-1-1-1-21-1-neoforge.pw.toml"
@@ -8173,7 +8177,7 @@ hash = "b14a5665742a88b3bc1706dd70476b055d4f57973063c5e170024dd4a72ba09a"
 
 [[files]]
 file = "options.txt"
-hash = "580b487464fef9929146cf787a86c2d4d31d25b2f435812a8d2d380042088e07"
+hash = "5c92da7ec9d9b0a9ca4ff1cfa77a4b3cc3064baa0d509663ec57854e264d691e"
 preserve = true
 
 [[files]]

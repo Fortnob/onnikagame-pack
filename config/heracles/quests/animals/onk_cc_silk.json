@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "crittersandcompanions:silk"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Silk Cocoons\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Silk cocoons turn up in forests, jungles and lush caves. Break one without shears to get three to five silk, plus a few odds and ends.</p>"
+    ],
+    "groups": {
+      "Animals": {
+        "position": [
+          -368,
+          204
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "task1": {
+      "type": "heracles:item",
+      "item": "crittersandcompanions:silk",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 15
+    }
+  }
+}

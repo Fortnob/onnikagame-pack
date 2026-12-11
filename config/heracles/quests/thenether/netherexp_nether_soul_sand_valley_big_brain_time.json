@@ -10,7 +10,7 @@
     "title": "\"Yeah, This is Big Brain Time\"",
     "subtitle": "\"\"",
     "description": [
-      "<p>Grow a Brain Tree by overgrowing cerebrage with bone-meal</p>"
+      "<p>Grow a Brain Tree by using bone meal on cerebrage, then chop one of its stems.</p>"
     ],
     "groups": {
       "The Nether": {
@@ -32,10 +32,10 @@
   "dependencies": [],
   "tasks": {
     "task1": {
-      "type": "heracles:advancement",
-      "advancements": [
-        "netherexp:nether/soul_sand_valley/big_brain_time"
-      ]
+      "type": "heracles:item",
+      "item": "netherexp:cerebrage_claret_stem",
+      "amount": 1,
+      "collection": "AUTOMATIC"
     }
   },
   "rewards": {

@@ -1,0 +1,51 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "aethersdelight:gingerbread_moa"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Gingerbread Moa\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Cut wild ginger into ginger spice, then mix it with an egg, wheat and sugar for gingerbread dough.</p>",
+      "<p>Cut the dough with a moa cookie cutter, made from five arkenium nuggets, and bake the pieces.</p>"
+    ],
+    "groups": {
+      "Food and Farms": {
+        "position": [
+          -272,
+          124
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_ad_knife"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:item",
+      "item": "aethersdelight:gingerbread_moa",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 60
+    }
+  }
+}

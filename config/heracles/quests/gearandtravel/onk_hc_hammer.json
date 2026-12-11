@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "handcrafted:hammer"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Hammer Time\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Right-click furniture with a Hammer to change its look or shape. Craft it from two iron ingots and two sticks.</p>"
+    ],
+    "groups": {
+      "Gear and Travel": {
+        "position": [
+          -336,
+          76
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_hc_chair"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:item",
+      "item": "handcrafted:hammer",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 15
+    }
+  }
+}

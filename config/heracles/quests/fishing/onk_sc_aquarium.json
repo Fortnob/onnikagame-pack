@@ -1,0 +1,49 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "starcatcher:aquarium"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Aquarium\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Eight glass panes make an aquarium. Put blocks in for the floor, then add coral, kelp, seagrass and your fish.</p>",
+      "<p>Shift-right-click it with an empty hand to take decorations back out.</p>"
+    ],
+    "groups": {
+      "Fishing": {
+        "position": [
+          -336,
+          76
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "task1": {
+      "type": "heracles:item",
+      "item": "starcatcher:aquarium",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 15
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "mynethersdelight:hoglin_trophy"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Hoglin Trophy\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Hoglins killed with a knife sometimes drop their hide. Craft it with a bone block, two bones, a gold ingot and four planks into a trophy.</p>"
+    ],
+    "groups": {
+      "Food and Farms": {
+        "position": [
+          -304,
+          76
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "task1": {
+      "type": "heracles:item",
+      "item": "mynethersdelight:hoglin_trophy",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 60
+    }
+  }
+}

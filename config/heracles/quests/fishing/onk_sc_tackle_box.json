@@ -1,0 +1,49 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "starcatcher:tackle_box_white"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Tackle Box\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Hooks, bobbers and bait are fitted to your Starcatcher's Rod through a tackle box. Each one changes how fishing goes, from shorter waits to easier catches.</p>",
+      "<p>Craft one from copper ingots, chains, iron ingots and any dye. It holds your spare fish too.</p>"
+    ],
+    "groups": {
+      "Fishing": {
+        "position": [
+          -368,
+          44
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "task1": {
+      "type": "heracles:item",
+      "item": "#starcatcher:tackle_boxes",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 45
+    }
+  }
+}

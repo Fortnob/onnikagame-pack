@@ -1,0 +1,84 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "starcatcher_delight:honey_taiyaki"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Taiyaki\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Cook dough, a fish you caught and a filling such as honey or sweet berries in a cooking pot. Each filling makes a different taiyaki, and any of them counts.</p>"
+    ],
+    "groups": {
+      "Food and Farms": {
+        "position": [
+          -304,
+          172
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "task1": {
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "option1": {
+          "type": "heracles:item",
+          "item": "starcatcher_delight:sweet_berry_taiyaki",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "option2": {
+          "type": "heracles:item",
+          "item": "starcatcher_delight:glow_berry_taiyaki",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "option3": {
+          "type": "heracles:item",
+          "item": "starcatcher_delight:chocolate_taiyaki",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "option4": {
+          "type": "heracles:item",
+          "item": "starcatcher_delight:honey_taiyaki",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "option5": {
+          "type": "heracles:item",
+          "item": "starcatcher_delight:pumpkin_taiyaki",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "option6": {
+          "type": "heracles:item",
+          "item": "starcatcher_delight:watermelon_taiyaki",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 40
+    }
+  }
+}

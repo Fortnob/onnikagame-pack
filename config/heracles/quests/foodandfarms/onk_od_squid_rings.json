@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "oceansdelight:squid_rings"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Squid Rings\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Kill a squid with a knife for tentacles and cut them on a cutting board. Cook the cut tentacles with dough in a cooking pot.</p>"
+    ],
+    "groups": {
+      "Food and Farms": {
+        "position": [
+          -336,
+          28
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "task1": {
+      "type": "heracles:item",
+      "item": "oceansdelight:squid_rings",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 40
+    }
+  }
+}

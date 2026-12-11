@@ -16,6 +16,10 @@
     {
       "id": "adorablehamsterpets:green_bean_seeds",
       "required": false
+    },
+    {
+      "id": "snowyspirit:ginger",
+      "required": false
     }
   ]
 }

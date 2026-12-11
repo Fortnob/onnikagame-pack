@@ -1,0 +1,79 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "starcatcher_delight:fish_and_chips_common"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Fish and Chips\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Cut a fish from Starcatcher on a cutting board for a fillet, then cook it with two potatoes in a cooking pot.</p>",
+      "<p>There is a version for each fish rarity, and any of them counts.</p>"
+    ],
+    "groups": {
+      "Food and Farms": {
+        "position": [
+          -336,
+          172
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "task1": {
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "option1": {
+          "type": "heracles:item",
+          "item": "starcatcher_delight:fish_and_chips_common",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "option2": {
+          "type": "heracles:item",
+          "item": "starcatcher_delight:fish_and_chips_uncommon",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "option3": {
+          "type": "heracles:item",
+          "item": "starcatcher_delight:fish_and_chips_rare",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "option4": {
+          "type": "heracles:item",
+          "item": "starcatcher_delight:fish_and_chips_epic",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "option5": {
+          "type": "heracles:item",
+          "item": "starcatcher_delight:fish_and_chips_legendary",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 45
+    }
+  }
+}

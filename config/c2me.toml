@@ -223,7 +223,7 @@ globalExecutorParallelism = "default"
 
 [noTickViewDistance]
 	# ================================================================
-	# (Default: 21) No-tick view distance max concurrent chunk loads 
+	# (Default: 36) No-tick view distance max concurrent chunk loads 
 	#  Lower this for a better latency and higher this for a faster loading
 	maxConcurrentChunkLoads = "default"
 	# ================================================================
@@ -264,7 +264,7 @@ globalExecutorParallelism = "default"
 	replaceImpl = "default"
 	# ================================================================
 	# (Default: 8192) Soft limit for io worker nbt cache
-	chunkDataCacheSoftLimit = "default"
+	chunkDataCacheSoftLimit = 4096
 	# ================================================================
 	# (Default: 32678) Hard limit for io worker nbt cache
 	chunkDataCacheLimit = "default"

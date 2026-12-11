@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "goblintraders:vein_goblin_trader_spawn_egg"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Vein Goblins\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Vein Goblin Traders are their cousins in the Nether. They deal in Nether goods, and a lucky one may sell a netherite upgrade template for diamonds.</p>",
+      "<p>Right-click one to see what it trades.</p>"
+    ],
+    "groups": {
+      "Animals": {
+        "position": [
+          -336,
+          300
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "task1": {
+      "type": "heracles:entity_interaction",
+      "entity": "goblintraders:vein_goblin_trader"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 45
+    }
+  }
+}

@@ -3,14 +3,14 @@
     "icon": {
       "type": "heracles:item",
       "item": {
-        "id": "quark:crab_bucket"
+        "id": "hybrid_aquatic:raw_crab"
       }
     },
     "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
-    "title": "\"Crabtured\"",
+    "title": "Crabtured",
     "subtitle": "\"\"",
     "description": [
-      "<p>Capture a Crab in a Bucket</p>"
+      "<p>Catch a crab on the shore or in a crab pot and bring home its meat.</p>"
     ],
     "groups": {
       "Gear and Travel": {
@@ -32,10 +32,10 @@
   "dependencies": [],
   "tasks": {
     "task1": {
-      "type": "heracles:advancement",
-      "advancements": [
-        "quark:content/crab_in_a_bucket"
-      ]
+      "type": "heracles:item",
+      "item": "hybrid_aquatic:raw_crab",
+      "amount": 1,
+      "collection": "AUTOMATIC"
     }
   },
   "rewards": {

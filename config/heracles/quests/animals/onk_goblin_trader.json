@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "goblintraders:goblin_trader_spawn_egg"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Goblin Market\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Goblin Traders turn up underground in the Overworld, below y 50, and leave after about a day. Right-click one to see what it trades.</p>",
+      "<p>They hit back if you attack them.</p>"
+    ],
+    "groups": {
+      "Animals": {
+        "position": [
+          -368,
+          300
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "task1": {
+      "type": "heracles:entity_interaction",
+      "entity": "goblintraders:goblin_trader"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 45
+    }
+  }
+}

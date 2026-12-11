@@ -1,0 +1,49 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "starcatcher:display"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Bragging Rights\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>A Starcatcher's Display shows off your guide or a starcaught fish. Sign the guide first, from its first page, so visitors see your collection rather than their own.</p>",
+      "<p>Craft it from three wooden slabs over one plank.</p>"
+    ],
+    "groups": {
+      "Fishing": {
+        "position": [
+          -368,
+          76
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "task1": {
+      "type": "heracles:item",
+      "item": "starcatcher:display",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 15
+    }
+  }
+}

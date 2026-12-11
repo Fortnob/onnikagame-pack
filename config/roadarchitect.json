@@ -1559,7 +1559,7 @@
     "roughPenaltyScale": 15.0
   },
   "cache": {
-    "runtimeBudgetMb": 128,
+    "runtimeBudgetMb": 32,
     "snapshotBudgetMb": 32,
     "persistedBudgetMb": 192,
     "regionSizeChunks": 32,

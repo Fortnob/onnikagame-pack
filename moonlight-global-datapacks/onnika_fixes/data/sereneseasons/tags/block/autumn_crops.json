@@ -24,6 +24,10 @@
     {
       "id": "adorablehamsterpets:green_beans_crop",
       "required": false
+    },
+    {
+      "id": "snowyspirit:ginger",
+      "required": false
     }
   ]
 }

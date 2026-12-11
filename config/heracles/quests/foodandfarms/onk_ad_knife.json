@@ -1,0 +1,73 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "aethersdelight:holystone_knife"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Sky Knife\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>The Aether has its own knives. The simplest is a Holystone Knife: holystone on a skyroot stick.</p>",
+      "<p>Any of the knives listed under Tasks counts.</p>"
+    ],
+    "groups": {
+      "Food and Farms": {
+        "position": [
+          -336,
+          124
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "task1": {
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "option1": {
+          "type": "heracles:item",
+          "item": "aethersdelight:holystone_knife",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "option2": {
+          "type": "heracles:item",
+          "item": "aethersdelight:zanite_knife",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "option3": {
+          "type": "heracles:item",
+          "item": "aethersdelight:arkenium_knife",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "option4": {
+          "type": "heracles:item",
+          "item": "aethersdelight:gravitite_knife",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 40
+    }
+  }
+}

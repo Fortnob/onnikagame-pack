@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "aethersdelight:moa_stew"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Moa Stew\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Moas drop Raw Moa. Cook it in a cooking pot with a parsnip and a peppermint leaf. Wild parsnips and peppermint bushes grow in the Aether's skyroot forests and meadows.</p>"
+    ],
+    "groups": {
+      "Food and Farms": {
+        "position": [
+          -304,
+          124
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_ad_knife"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:item",
+      "item": "aethersdelight:moa_stew",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 45
+    }
+  }
+}

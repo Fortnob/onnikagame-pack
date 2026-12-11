@@ -1,0 +1,51 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "ribbits:maraca"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Shake It\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Ribbit villages are built in swamps. The merchant there trades for amethyst shards, and a maraca is one of the things it sells.</p>",
+      "<p>Ribbits play music, and with a maraca you can join in.</p>"
+    ],
+    "groups": {
+      "Animals": {
+        "position": [
+          -336,
+          252
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_ribbit_map"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:item",
+      "item": "ribbits:maraca",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 45
+    }
+  }
+}

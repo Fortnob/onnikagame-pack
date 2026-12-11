@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "create:steam_whistle"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Voice of an Angel\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Activate a Steam Whistle</p>"
+    ],
+    "groups": {
+      "Create": {
+        "position": [
+          -112,
+          -516
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "create_steam_engine"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "create:steam_whistle"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 15
+    }
+  }
+}

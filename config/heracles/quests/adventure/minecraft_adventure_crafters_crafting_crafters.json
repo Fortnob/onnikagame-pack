@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:crafter"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Crafters Crafting Crafters\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Be near a Crafter when it crafts a Crafter</p>"
+    ],
+    "groups": {
+      "Adventure": {
+        "position": [
+          -272,
+          -596
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "minecraft:adventure/crafters_crafting_crafters"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 15
+    }
+  }
+}

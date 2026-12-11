@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "createaddition:tesla_coil"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Tesla Coil\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Charges items on a depot beneath it. Keep your distance while it runs.</p>"
+    ],
+    "groups": {
+      "Create": {
+        "position": [
+          -272,
+          -212
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_accumulator"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:item",
+      "item": "createaddition:tesla_coil",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 100
+    }
+  }
+}

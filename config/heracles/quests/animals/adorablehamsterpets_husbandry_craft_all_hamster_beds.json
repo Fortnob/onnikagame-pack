@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "adorablehamsterpets:hamster_bed_cherry"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Leaf Bender Supreme\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>A complete portfolio of hamster beds. Your hamster now has better housing options than most villagers. You've peaked.</p>"
+    ],
+    "groups": {
+      "Animals": {
+        "position": [
+          -208,
+          -308
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "adorablehamsterpets_husbandry_craft_hamster_bed"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "adorablehamsterpets:husbandry/craft_all_hamster_beds"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 120
+    }
+  }
+}

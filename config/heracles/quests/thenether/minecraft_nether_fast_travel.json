@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:map"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Subspace Bubble\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Use the Nether to travel 7 km in the Overworld</p>"
+    ],
+    "groups": {
+      "The Nether": {
+        "position": [
+          -304,
+          -396
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "minecraft:nether/fast_travel"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 120
+    }
+  }
+}

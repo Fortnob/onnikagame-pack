@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "the_bumblezone:redstone_honey_web"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"The Power Of Sticky!\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Generate Redstone power from a special web of honey</p>"
+    ],
+    "groups": {
+      "Bumblezone": {
+        "position": [
+          -208,
+          -212
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "the_bumblezone_honey_crystal_cleanup_honey_web"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "the_bumblezone:honey_crystal/trigger_redstone_honey_web"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 15
+    }
+  }
+}

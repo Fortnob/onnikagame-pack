@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "the_bumblezone:carpenter_bee_boots_1"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Power Thighs!\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Crouch and burrow your way through 64 blocks such as logs, leaves, or combs with Carpenter Bees boots!</p>"
+    ],
+    "groups": {
+      "Bumblezone": {
+        "position": [
+          -208,
+          -308
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "the_bumblezone_armor_carpenter_bee_boots_wall_hanging"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "the_bumblezone:armor/carpenter_bee_boots_mined_blocks"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 15
+    }
+  }
+}

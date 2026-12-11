@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "twilightforest:ghast_trap"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Something Strange in Towerwood\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Slay the %ss around a %s and activate to wrench the %s from the sky!</p>"
+    ],
+    "groups": {
+      "Twilight Forest": {
+        "position": [
+          -240,
+          -180
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "twilightforest_progress_knights"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "twilightforest:ghast_trap"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 20
+    }
+  }
+}

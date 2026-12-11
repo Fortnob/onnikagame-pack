@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "twilightforest:magic_map_focus"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"With Fire It Writes\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Craft the %s with a %s, %s, and %s</p>"
+    ],
+    "groups": {
+      "Twilight Forest": {
+        "position": [
+          -304,
+          -52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "twilightforest_twilight_hunter"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "twilightforest:magic_map_focus"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 20
+    }
+  }
+}

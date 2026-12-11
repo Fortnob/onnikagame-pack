@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "the_bumblezone:bee_queen_spawn_egg"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"The Great Dragon Slayer\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Become legendary by slaying the Enderdragon with full Bee Armor on</p>"
+    ],
+    "groups": {
+      "Bumblezone": {
+        "position": [
+          -112,
+          204
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "the_bumblezone_the_queens_desire_otherworldly_mites"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "the_bumblezone:the_queens_desire/the_great_dragon_slayer"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 120
+    }
+  }
+}

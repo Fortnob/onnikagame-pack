@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:spyglass"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"The Spice of Life\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>You've collected 50 unique wild hamsters. Your house is probably starting to smell a bit funny at this point.</p>"
+    ],
+    "groups": {
+      "Animals": {
+        "position": [
+          -336,
+          -148
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "adorablehamsterpets_husbandry_collector_10"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "adorablehamsterpets:husbandry/collector_50"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 15
+    }
+  }
+}

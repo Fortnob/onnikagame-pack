@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:nether_star"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Omni-Enchanter\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Unbelievable! You've Super Enchanted 1,000 times! Now the number speaks for itself</p>"
+    ],
+    "groups": {
+      "Create": {
+        "position": [
+          -240,
+          28
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "create_enchantment_industry_paradox_fusion"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "create_enchantment_industry:omni_enchanter"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 45
+    }
+  }
+}

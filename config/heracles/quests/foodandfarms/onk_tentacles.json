@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "oceansdelight:cut_tentacles"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Catch of the Day\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Ocean's Delight makes squid, guardians and other sea life worth bringing home. Tentacles go on the cutting board first.</p>"
+    ],
+    "groups": {
+      "Food and Farms": {
+        "position": [
+          -336,
+          -340
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_farm_intro"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:item",
+      "item": "oceansdelight:cut_tentacles",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 40
+    }
+  }
+}

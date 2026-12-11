@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:dragon_breath"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"The Endless Horde\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>You have discovered 1,000 unique hamster combinations. You stared into the abyss of furry rodent breeding, and it squeaked back.</p>"
+    ],
+    "groups": {
+      "Animals": {
+        "position": [
+          -272,
+          -212
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "adorablehamsterpets_husbandry_breeder_500"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "adorablehamsterpets:husbandry/breeder_1000"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 120
+    }
+  }
+}

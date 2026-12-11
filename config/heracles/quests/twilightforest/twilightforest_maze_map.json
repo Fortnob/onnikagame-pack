@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "twilightforest:filled_maze_map"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"And Now, to Find the Exit\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Craft the %s after obtaining the focus from the labyrinth</p>"
+    ],
+    "groups": {
+      "Twilight Forest": {
+        "position": [
+          -240,
+          -52
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "twilightforest_magic_map"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "twilightforest:maze_map"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 80
+    }
+  }
+}

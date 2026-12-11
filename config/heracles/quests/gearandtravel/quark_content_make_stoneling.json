@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "quark:diamond_heart"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Young Dreamer\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Give a Stoneling a new body by using its Heart of Diamond on any stone</p>"
+    ],
+    "groups": {
+      "Gear and Travel": {
+        "position": [
+          -112,
+          -100
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "quark_content_get_diamond_heart"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "quark:content/make_stoneling"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 45
+    }
+  }
+}

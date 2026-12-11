@@ -1,0 +1,69 @@
+{
+  "name": "seadwellers:seadwellers_spawn_pool",
+  "fallback": "minecraft:empty",
+  "elements": [
+	{	
+      "weight": 1,
+      "element": {
+        "location": "seadwellers:gazebo",
+        "processors": "seadwellers:less_chest",
+		"projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+	{	
+      "weight": 1,
+      "element": {
+        "location": "seadwellers:sculpture",
+        "processors": "seadwellers:less_chest",
+		"projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+	{	
+      "weight": 1,
+      "element": {
+        "location": "seadwellers:rock_pile",
+        "processors": "seadwellers:less_chest",
+		"projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+	{	
+      "weight": 1,
+      "element": {
+        "location": "seadwellers:statue",
+        "processors": "seadwellers:less_chest",
+		"projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+	{	
+      "weight": 1,
+      "element": {
+        "location": "seadwellers:terrace",
+        "processors": "seadwellers:less_chest",
+		"projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+	{	
+      "weight": 1,
+      "element": {
+        "location": "seadwellers:crypt",
+        "processors": "seadwellers:less_chest",
+		"projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+	{	
+      "weight": 1,
+      "element": {
+        "location": "seadwellers:bedchamber",
+        "processors": "seadwellers:less_chest",
+		"projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}

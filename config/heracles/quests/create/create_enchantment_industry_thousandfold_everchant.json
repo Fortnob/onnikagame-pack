@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "create_enchantment_industry:classic_blaze_enchanter"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Thousandfold Everchant\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Classic Blaze Enchanter enchants 1,000 times</p>"
+    ],
+    "groups": {
+      "Create": {
+        "position": [
+          -240,
+          -100
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "create_enchantment_industry_legacy_ignition"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "create_enchantment_industry:thousandfold_everchant"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 45
+    }
+  }
+}

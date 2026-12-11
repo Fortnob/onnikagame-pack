@@ -1,0 +1,57 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:chipped_anvil"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Blacksmith Artillery\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Launch an Anvil with Mechanical Ploughs</p>"
+    ],
+    "groups": {
+      "Create": {
+        "position": [
+          -240,
+          -580
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "create_cart_pickup"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "create:anvil_plough"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 45
+    },
+    "reward2": {
+      "type": "heracles:item",
+      "item": {
+        "id": "create:andesite_alloy",
+        "count": 4
+      }
+    }
+  }
+}

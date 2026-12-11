@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "waystones:waystone"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"A Waystone of Your Own\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Waystones are built on a Mechanical Crafter too, from a warp stone, casings, ender pearls and stone bricks. Put one at home and give it a name, and every waystone you know can bring you back.</p>"
+    ],
+    "groups": {
+      "Gear and Travel": {
+        "position": [
+          -336,
+          -420
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_warp_stone"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:item",
+      "item": "waystones:waystone",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 80
+    }
+  }
+}

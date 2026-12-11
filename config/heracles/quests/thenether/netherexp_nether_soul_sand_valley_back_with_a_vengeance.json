@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "netherexp:cierge_of_treachery"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Back with a Vengeance\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Fix a broken Cierge of Treachery using Honeycombs</p>"
+    ],
+    "groups": {
+      "The Nether": {
+        "position": [
+          -240,
+          -156
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "netherexp_nether_soul_sand_valley_rekindled_betrayal"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "netherexp:nether/soul_sand_valley/back_with_a_vengeance"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 15
+    }
+  }
+}

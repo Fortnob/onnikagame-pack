@@ -1,0 +1,57 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "create:hose_pulley"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Tapping the Mantle\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Pump from a body of lava large enough to be considered infinite</p>"
+    ],
+    "groups": {
+      "Create": {
+        "position": [
+          -304,
+          -484
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "create_copper"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "create:hose_pulley_lava"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 45
+    },
+    "reward2": {
+      "type": "heracles:item",
+      "item": {
+        "id": "create:andesite_alloy",
+        "count": 4
+      }
+    }
+  }
+}

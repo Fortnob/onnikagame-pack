@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "twilightforest:knight_phantom_trophy"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Carminite Acclimation\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Settle the restless phantoms in the knight's tomb and the carminite tower's devices will obey you</p>"
+    ],
+    "groups": {
+      "Twilight Forest": {
+        "position": [
+          -272,
+          -180
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "twilightforest_progress_trophy_pedestal"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "twilightforest:progress_knights"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 80
+    }
+  }
+}

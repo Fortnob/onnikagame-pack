@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:lead"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Home is Where the Leaves Are\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>You've officially claimed a pile of leaves for your hamster. It's like a tiny, leafy mortgage.</p>"
+    ],
+    "groups": {
+      "Animals": {
+        "position": [
+          -176,
+          -340
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "adorablehamsterpets_husbandry_craft_hamster_bed"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "adorablehamsterpets:husbandry/hamster_bed_linked"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 15
+    }
+  }
+}

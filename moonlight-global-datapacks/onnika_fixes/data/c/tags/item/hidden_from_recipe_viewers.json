@@ -1,0 +1,173 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "quark:backpack",
+      "required": false
+    },
+    {
+      "id": "quark:ravager_hide",
+      "required": false
+    },
+    {
+      "id": "quark:bonded_ravager_hide",
+      "required": false
+    },
+    {
+      "id": "quark:carrot_crate",
+      "required": false
+    },
+    {
+      "id": "quark:potato_crate",
+      "required": false
+    },
+    {
+      "id": "quark:beetroot_crate",
+      "required": false
+    },
+    {
+      "id": "supplementaries:wrench",
+      "required": false
+    },
+    {
+      "id": "quark:framed_glass",
+      "required": false
+    },
+    {
+      "id": "quark:white_framed_glass",
+      "required": false
+    },
+    {
+      "id": "quark:orange_framed_glass",
+      "required": false
+    },
+    {
+      "id": "quark:magenta_framed_glass",
+      "required": false
+    },
+    {
+      "id": "quark:light_blue_framed_glass",
+      "required": false
+    },
+    {
+      "id": "quark:yellow_framed_glass",
+      "required": false
+    },
+    {
+      "id": "quark:lime_framed_glass",
+      "required": false
+    },
+    {
+      "id": "quark:pink_framed_glass",
+      "required": false
+    },
+    {
+      "id": "quark:gray_framed_glass",
+      "required": false
+    },
+    {
+      "id": "quark:light_gray_framed_glass",
+      "required": false
+    },
+    {
+      "id": "quark:cyan_framed_glass",
+      "required": false
+    },
+    {
+      "id": "quark:purple_framed_glass",
+      "required": false
+    },
+    {
+      "id": "quark:blue_framed_glass",
+      "required": false
+    },
+    {
+      "id": "quark:brown_framed_glass",
+      "required": false
+    },
+    {
+      "id": "quark:green_framed_glass",
+      "required": false
+    },
+    {
+      "id": "quark:red_framed_glass",
+      "required": false
+    },
+    {
+      "id": "quark:black_framed_glass",
+      "required": false
+    },
+    {
+      "id": "quark:framed_glass_pane",
+      "required": false
+    },
+    {
+      "id": "quark:white_framed_glass_pane",
+      "required": false
+    },
+    {
+      "id": "quark:orange_framed_glass_pane",
+      "required": false
+    },
+    {
+      "id": "quark:magenta_framed_glass_pane",
+      "required": false
+    },
+    {
+      "id": "quark:light_blue_framed_glass_pane",
+      "required": false
+    },
+    {
+      "id": "quark:yellow_framed_glass_pane",
+      "required": false
+    },
+    {
+      "id": "quark:lime_framed_glass_pane",
+      "required": false
+    },
+    {
+      "id": "quark:pink_framed_glass_pane",
+      "required": false
+    },
+    {
+      "id": "quark:gray_framed_glass_pane",
+      "required": false
+    },
+    {
+      "id": "quark:light_gray_framed_glass_pane",
+      "required": false
+    },
+    {
+      "id": "quark:cyan_framed_glass_pane",
+      "required": false
+    },
+    {
+      "id": "quark:purple_framed_glass_pane",
+      "required": false
+    },
+    {
+      "id": "quark:blue_framed_glass_pane",
+      "required": false
+    },
+    {
+      "id": "quark:brown_framed_glass_pane",
+      "required": false
+    },
+    {
+      "id": "quark:green_framed_glass_pane",
+      "required": false
+    },
+    {
+      "id": "quark:red_framed_glass_pane",
+      "required": false
+    },
+    {
+      "id": "quark:black_framed_glass_pane",
+      "required": false
+    },
+    {
+      "id": "refinedstorage:wrench",
+      "required": false
+    }
+  ]
+}

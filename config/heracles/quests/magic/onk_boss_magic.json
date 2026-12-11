@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "cataclysm_spellbooks:desert_spell_book"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Magic From the Bosses\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>The Cataclysm bosses have spellbooks, staffs and spells of their own. Each one needs something only its boss or its dungeon gives.</p>",
+      "<p>Look an item up to see what it takes.</p>"
+    ],
+    "groups": {
+      "Magic": {
+        "position": [
+          -368,
+          -112
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "task1": {
+      "type": "heracles:check"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 10
+    }
+  }
+}

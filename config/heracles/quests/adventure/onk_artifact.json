@@ -1,0 +1,49 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "artifacts:umbrella"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"A Strange Find\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Artifacts are odd wearable items with a power each. They are rare: now and then one sits in a chest, and underground campsites are a better bet.</p>",
+      "<p>Mind the chests at those campsites. Some of them bite.</p>"
+    ],
+    "groups": {
+      "Adventure": {
+        "position": [
+          -368,
+          -644
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "task1": {
+      "type": "heracles:item",
+      "item": "#artifacts:artifacts",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 80
+    }
+  }
+}

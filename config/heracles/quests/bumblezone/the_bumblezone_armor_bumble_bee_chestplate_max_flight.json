@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "the_bumblezone:bumble_bee_chestplate_2"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"It's a Bird! It's a Plane! No it's...\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Buzz your wings with the Bumble Bee Chestplate while 3 or more other Bee Armor or Bee Trinkets are on!</p>"
+    ],
+    "groups": {
+      "Bumblezone": {
+        "position": [
+          -304,
+          -308
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "the_bumblezone_armor_honey_bee_leggings_pollen_removal"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "the_bumblezone:armor/bumble_bee_chestplate_max_flight"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 15
+    }
+  }
+}

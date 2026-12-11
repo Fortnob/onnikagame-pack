@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "adorablehamsterpets:hamster_bed_oak"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Luxury Leaf Pile\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>You've successfully assembled a slightly more organized pile of leaves. It's basically a five-star rodent resort.</p>"
+    ],
+    "groups": {
+      "Animals": {
+        "position": [
+          -208,
+          -340
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "adorablehamsterpets_husbandry_craft_hamster_bedding"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "adorablehamsterpets:husbandry/craft_hamster_bed"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 15
+    }
+  }
+}

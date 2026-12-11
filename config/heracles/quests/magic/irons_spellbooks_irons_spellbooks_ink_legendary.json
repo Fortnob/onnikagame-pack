@@ -1,0 +1,57 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "irons_spellbooks:legendary_ink"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Premium!\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Acquire legendary ink.</p>"
+    ],
+    "groups": {
+      "Magic": {
+        "position": [
+          -240,
+          -256
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "irons_spellbooks_irons_spellbooks_ink_root"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "irons_spellbooks:irons_spellbooks/ink_legendary"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 120
+    },
+    "reward2": {
+      "type": "heracles:item",
+      "item": {
+        "id": "irons_spellbooks:arcane_essence",
+        "count": 8
+      }
+    }
+  }
+}

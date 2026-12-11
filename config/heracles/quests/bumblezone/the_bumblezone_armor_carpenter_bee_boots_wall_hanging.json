@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "the_bumblezone:carpenter_bee_boots_2"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Floor is lava!\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>With Carpenter Bee Boots, spend a lot of time hanging from walls of certain blocks like logs, leaves, or combs</p>"
+    ],
+    "groups": {
+      "Bumblezone": {
+        "position": [
+          -240,
+          -308
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "the_bumblezone_armor_stingless_bee_helmet_super_sight"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "the_bumblezone:armor/carpenter_bee_boots_wall_hanging"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 15
+    }
+  }
+}

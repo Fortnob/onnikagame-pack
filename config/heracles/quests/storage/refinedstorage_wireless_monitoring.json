@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "refinedstorage:wireless_autocrafting_monitor"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Wireless monitoring\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Check the status of your autocrafting tasks wirelessly with a Wireless Autocrafting Monitor</p>"
+    ],
+    "groups": {
+      "Storage": {
+        "position": [
+          -208,
+          -100
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "refinedstorage_wireless"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "refinedstorage:wireless_monitoring"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 15
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:skeleton_skull"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Non-renewable? Yeah, right..\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Kill a Skeleton on Soul Soil to make more Fossils to exploit</p>"
+    ],
+    "groups": {
+      "The Nether": {
+        "position": [
+          -304,
+          -28
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "netherexp_nether_soul_sand_valley_gravedigger"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "netherexp:nether/soul_sand_valley/non_renewable_yeah_right"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 45
+    }
+  }
+}

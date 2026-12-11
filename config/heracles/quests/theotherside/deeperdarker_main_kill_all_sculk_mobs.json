@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "deeperdarker:warden_sword"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Sculk Slayer\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Kill one of every Sculk monster</p>"
+    ],
+    "groups": {
+      "The Otherside": {
+        "position": [
+          -208,
+          -112
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "deeperdarker_main_enter_otherside"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "deeperdarker:main/kill_all_sculk_mobs"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 250
+    }
+  }
+}

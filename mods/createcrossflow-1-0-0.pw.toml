@@ -1,0 +1,8 @@
+name = "createcrossflow-1.0.0"
+filename = "createcrossflow-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/KihD9pUj/versions/SA7KbtCJ/createcrossflow-1.0.0.jar"
+hash-format = "sha512"
+hash = "acff9e5ceaff5fc2289bf4ebccd8e16bd99d6c4fcc4541771cf7f10c47c301aad659d056a6893beb48af1ddc9cb4722e09fef62dad040001194da849964465d5"

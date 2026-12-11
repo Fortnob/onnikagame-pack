@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "travelersbackpack:feeding_upgrade"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Expand functionality\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Craft a functionality upgrade and place it in the slot on the right side of the backpack to apply it</p>"
+    ],
+    "groups": {
+      "Gear and Travel": {
+        "position": [
+          -368,
+          -244
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "travelersbackpack_blank_upgrade"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "travelersbackpack:functionality_upgrade"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 15
+    }
+  }
+}

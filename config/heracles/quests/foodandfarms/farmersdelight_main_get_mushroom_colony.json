@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "farmersdelight:red_mushroom_colony"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Fungus Among Us\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Shear a fully mature Mushroom Colony. To grow them like this, you'll need a very rich soil...</p>"
+    ],
+    "groups": {
+      "Food and Farms": {
+        "position": [
+          -304,
+          -132
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "farmersdelight_main_get_fd_seed"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "farmersdelight:main/get_mushroom_colony"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 15
+    }
+  }
+}

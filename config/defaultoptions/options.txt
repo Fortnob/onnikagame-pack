@@ -1,0 +1,18 @@
+version:3955
+resourcePacks:["vanilla","mod_resources","netherexp:jne_retextures","moonlight:merged_pack","mod/sound_physics_remastered:resourcepacks/amplified_aeronautics_propellers","mod/sound_physics_remastered:resourcepacks/create_train_long_range","aeronauticshotairfix:hot_air_fix","file/Create_Style_for_Refined_Storage (1).zip","file/Low Shield.zip","file/LowOnFire v26.2§8.zip","file/Sparkles_v1.1.12.zip","file/Simple Grass Flowers v2.0.0.zip","file/EnderEyes_26.3_v3.1.zip","file/mobs-refreshed-v2.2.zip","file/golems-refreshed-v2.1.zip","file/boss-refreshed-v2.zip","file/§l§6Refreshed §l§6Hud.zip"]
+incompatibleResourcePacks:[]
+renderDistance:8
+simulationDistance:5
+graphicsMode:1
+ao:true
+biomeBlendRadius:2
+mipmapLevels:4
+particles:0
+renderClouds:"false"
+entityShadows:true
+maxFps:60
+enableVsync:true
+fullscreen:false
+tutorialStep:none
+skipMultiplayerWarning:true
+onboardAccessibility:false

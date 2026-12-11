@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "the_bumblezone:beehive_beeswax"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Dive Bombing Exit\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Leave the Bumblezone by going beyond the bottom or top of the dimension! (You will not die. Instead, you teleport out)</p>"
+    ],
+    "groups": {
+      "Bumblezone": {
+        "position": [
+          -240,
+          -596
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "the_bumblezone_teleportation_teleport_to_bumblezone_pearl"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "the_bumblezone:teleportation/teleport_out_of_bumblezone"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 15
+    }
+  }
+}

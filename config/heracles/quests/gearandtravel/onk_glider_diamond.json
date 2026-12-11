@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "vc_gliders:paraglider_diamond"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Diamond Paraglider\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Good enough to cross most of a continent from a tall mountain.</p>"
+    ],
+    "groups": {
+      "Gear and Travel": {
+        "position": [
+          -208,
+          -420
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_glider_iron"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:item",
+      "item": "vc_gliders:paraglider_diamond",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 100
+    }
+  }
+}

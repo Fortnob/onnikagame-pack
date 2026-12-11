@@ -1,0 +1,49 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "waystones:warp_stone"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Warp Stone\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>A warp stone is made on a Mechanical Crafter from ender pearls, emeralds and amethyst. It takes you to any waystone you know, wherever you are, with a wait between uses.</p>",
+      "<p>It is also the heart of a new waystone.</p>"
+    ],
+    "groups": {
+      "Gear and Travel": {
+        "position": [
+          -368,
+          -420
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "task1": {
+      "type": "heracles:item",
+      "item": "waystones:warp_stone",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 80
+    }
+  }
+}

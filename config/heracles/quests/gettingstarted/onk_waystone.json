@@ -1,0 +1,55 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "waystones:waystone"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Waystones\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Waystones stand in villages, castles, markets and other built places, never out in the wild. Right-click one to learn it, and from then on any waystone can send you there.</p>",
+      "<p>A trip costs one level, plus one more for every 1,000 blocks. The ones that came with the world can't be broken.</p>"
+    ],
+    "groups": {
+      "Getting Started": {
+        "position": [
+          -368,
+          -220
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_backpack"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:check"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 40
+    },
+    "reward2": {
+      "type": "heracles:item",
+      "item": {
+        "id": "waystones:warp_dust",
+        "count": 2
+      }
+    }
+  }
+}

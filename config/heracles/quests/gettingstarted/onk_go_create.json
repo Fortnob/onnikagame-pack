@@ -1,0 +1,58 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "create:andesite_alloy"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Where Next: Machines\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Create is the pack's machinery: water wheels, belts, presses, trains and eventually airships.</p>",
+      "<p>It all starts with andesite alloy. The Create chapter follows the mod's own progression, with its add-ons underneath.</p>"
+    ],
+    "groups": {
+      "Getting Started": {
+        "position": [
+          -272,
+          -252
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_lookup"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:item",
+      "item": "create:andesite_alloy",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 40
+    },
+    "reward2": {
+      "type": "heracles:item",
+      "item": {
+        "id": "create:andesite_alloy",
+        "count": 8
+      }
+    }
+  }
+}

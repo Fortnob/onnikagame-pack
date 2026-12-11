@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "deeperdarker:sculk_transmitter"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Remote Storage\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Acquire a Sculk Transmitter</p>"
+    ],
+    "groups": {
+      "The Otherside": {
+        "position": [
+          -176,
+          -144
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "deeperdarker_main_find_ancient_temple"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "deeperdarker:main/obtain_sculk_transmitter"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 30
+    }
+  }
+}

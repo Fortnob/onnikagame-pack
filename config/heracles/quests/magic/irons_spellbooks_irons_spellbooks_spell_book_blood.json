@@ -1,0 +1,57 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "irons_spellbooks:cursed_doll_spell_book"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"A piece of Yourself\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Craft the Vampiric Spellbook</p>"
+    ],
+    "groups": {
+      "Magic": {
+        "position": [
+          -240,
+          -224
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "irons_spellbooks_irons_spellbooks_spell_book_diamond"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "irons_spellbooks:irons_spellbooks/spell_book_blood"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 120
+    },
+    "reward2": {
+      "type": "heracles:item",
+      "item": {
+        "id": "irons_spellbooks:arcane_essence",
+        "count": 8
+      }
+    }
+  }
+}

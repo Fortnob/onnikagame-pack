@@ -1,0 +1,29 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "farmersdelight:onion",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:tomato_seeds",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:rice",
+      "required": false
+    },
+    {
+      "id": "supplementaries:flax_seeds",
+      "required": false
+    },
+    {
+      "id": "adorablehamsterpets:cucumber_seeds",
+      "required": false
+    },
+    {
+      "id": "adorablehamsterpets:green_bean_seeds",
+      "required": false
+    }
+  ]
+}

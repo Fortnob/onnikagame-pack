@@ -1,0 +1,57 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "create:chest_minecart_contraption"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Strong Arms\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Pick up a Minecart Contraption with at least 200 attached blocks</p>"
+    ],
+    "groups": {
+      "Create": {
+        "position": [
+          -272,
+          -580
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "create_pulley_maxed"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "create:cart_pickup"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 45
+    },
+    "reward2": {
+      "type": "heracles:item",
+      "item": {
+        "id": "create:andesite_alloy",
+        "count": 4
+      }
+    }
+  }
+}

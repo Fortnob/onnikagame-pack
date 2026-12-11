@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:brush"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Involuntary Eviction\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Forcefully remove a wisp out of ecto soul sand by brushing it</p>"
+    ],
+    "groups": {
+      "The Nether": {
+        "position": [
+          -368,
+          4
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "netherexp_nether_soul_sand_valley_rattling_remnants"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "netherexp:nether/soul_sand_valley/involuntary_eviction"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 15
+    }
+  }
+}

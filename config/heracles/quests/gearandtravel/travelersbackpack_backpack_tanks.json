@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "travelersbackpack:backpack_tank"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"(Optional) Fluid Tanks Upgrade\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>You can optionally use tanks while crafting basic backpack to get Fluid Tanks Upgrade. It can be applied later too</p>"
+    ],
+    "groups": {
+      "Gear and Travel": {
+        "position": [
+          -336,
+          -308
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "travelersbackpack_sleeping_bag"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "travelersbackpack:backpack_tanks"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 15
+    }
+  }
+}

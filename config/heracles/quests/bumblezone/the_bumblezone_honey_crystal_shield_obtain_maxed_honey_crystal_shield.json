@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "the_bumblezone:honey_crystal_shield"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Grand Hive Defender\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Forge the strongest Honey Crystal Shield possible at an Anvil! Takes lots of repairing!</p>"
+    ],
+    "groups": {
+      "Bumblezone": {
+        "position": [
+          -272,
+          -340
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "the_bumblezone_honey_crystal_shield_honey_crystal_shield_block_ineffectively"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "the_bumblezone:honey_crystal_shield/obtain_maxed_honey_crystal_shield"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 120
+    }
+  }
+}

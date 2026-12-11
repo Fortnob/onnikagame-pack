@@ -1,0 +1,8 @@
+name = "starstruck-1.1.4"
+filename = "starstruck-1.1.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/wP1VJAiL/versions/KW6FklWi/starstruck-1.1.4.jar"
+hash-format = "sha512"
+hash = "f747de6ec6842b29f63da120b28209a0ab5a67ece528f9b98bd15d750a756836e2c2cb989678af24a85022822d8b8294f1232bd77d0ed5117c118cde87123e80"

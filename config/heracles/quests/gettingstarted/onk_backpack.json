@@ -1,0 +1,51 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "travelersbackpack:standard"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Something to Carry It In\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>A traveler's backpack is worn on your back and holds a chest's worth of items, a crafting grid and two fluid tanks.</p>",
+      "<p>It can take upgrades later. See Gear and Travel.</p>"
+    ],
+    "groups": {
+      "Getting Started": {
+        "position": [
+          -368,
+          -252
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_knife"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:item",
+      "item": "travelersbackpack:standard",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 40
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "Getting Started": {
+    "icon": "heracles:quest_book",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "Food and Farms": {
+    "icon": "farmersdelight:cooking_pot",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "Animals": {
+    "icon": "adorablehamsterpets:cheese",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "Fishing": {
+    "icon": "minecraft:fishing_rod",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "Gear and Travel": {
+    "icon": "travelersbackpack:standard",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "Create": {
+    "icon": "create:cogwheel",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "Aeronautics": {
+    "icon": "aeronautics:andesite_propeller",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "Storage": {
+    "icon": "refinedstorage:controller",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "Magic": {
+    "icon": "irons_spellbooks:inscription_table",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "Adventure": {
+    "icon": "minecraft:compass",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "Bosses": {
+    "icon": "cataclysm:ignitium_ingot",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "The Nether": {
+    "icon": "minecraft:netherrack",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "Twilight Forest": {
+    "icon": "twilightforest:naga_scale",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "The Aether": {
+    "icon": "aether:golden_parachute",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "Bumblezone": {
+    "icon": "minecraft:honeycomb",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "The Otherside": {
+    "icon": "deeperdarker:heart_of_the_deep",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "The End": {
+    "icon": "minecraft:ender_eye",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  }
+}

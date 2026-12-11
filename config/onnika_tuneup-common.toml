@@ -1,0 +1,42 @@
+#These work on the computer that hosts the world. Players who join do not need this mod for them.
+[hosting]
+	#Some mobs (most fish from Naturalist and Hybrid Aquatic) change a value and change it straight back every
+	#tick, which makes the game resend it, and their position, to every player 20 times a second.
+	#This skips sending a value players already have. Nothing looks different.
+	skipUnchangedEntityData = true
+	#Some mobs sync a timer that counts down every tick (Hybrid Aquatic's hunger). Once a value has been
+	#counting steadily for two seconds it is sent once a second instead of every tick; any jump or stop is sent at once.
+	slowDownTickingCounters = true
+	#Mobs further away than the simulation distance are frozen. A fish or orca caught mid-jump then hangs in
+	#the air until someone comes close. This lowers frozen water mobs back into the water below them.
+	settleFrozenWaterMobs = true
+	#A dropped item floating in water or lava has its position and speed sent to every player 20 times a
+	#second, although each player's game already moves the item by itself. This sends it 4 times a second.
+	calmFloatingItems = true
+
+#World generation. Only affects chunks generated after a change.
+[worldgen]
+	#Tectonic fades all terrain to air between y 290 and 310 so nothing passes the build limit, which slices
+	#the tallest mountains flat. This lets mountains grow normally up to y 240 and then rise ever more gently
+	#towards y 284, so every summit comes to a natural point below the limit. Needs Tectonic 3.0.x; takes effect
+	#when a world is opened.
+	tectonicHeightCap = true
+	#Waystones in this pack only stand in villages and other built places. Worlds made before that still
+	#have some out in the open. This takes one away when its chunk loads, as long as nobody has ever activated
+	#it. Activated ones are always left alone.
+	removeUnusedWildWaystones = true
+	#Stands a waystone in places worth coming back to that have none of their own: woodland
+	#mansions, desert and jungle temples, trial chambers, Nether fortresses, End cities, Terralith's fortified
+	#villages, mage towers and lodges, inns, pubs, taverns, a guildhall, wizard towers, a haunted manor,
+	#a fishing lodge and a lighthouse from IDAS, the Aether's Olympic citadel, the Twilight village, Ribbit
+	#villages and the Bumblezone's Honitel. Only affects chunks generated after a change.
+	waystonesInMoreStructures = true
+	#Structures often build furniture out of vanilla blocks: a fence post with a pressure plate or carpet
+	#as a table, a stair as a chair. This swaps those for the Handcrafted furniture they stand in for: tables,
+	#chairs, benches at tables, and armchairs (a stair with sign or upright trapdoor arms) as one-seat couches. Only
+	#affects chunks generated after a change.
+	handcraftedFurnitureInStructures = true
+	#Lootr puts two lines in chat when an item frame with loot is hit without sneaking, warning that
+	#destroying it spoils the loot for others. A hit like that can't break the frame, so this leaves the
+	#warning out. Lootr's chests and minecarts keep theirs.
+	quietLootItemFrames = true

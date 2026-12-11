@@ -1,0 +1,46 @@
+[fixes]
+	#The Aether asks which cape a player wears every time a player skin is looked up, and does it with a
+	#parallel search that throws away several kilobytes each time. This does the same lookup in order.
+	#Nothing looks different.
+	aetherCapeLookup = true
+	#With shaders on, Iris looks up its Distant Horizons state several times for every distant-terrain
+	#buffer drawn, creating short-lived objects each time. This reads the same state directly.
+	#Nothing looks different.
+	irisDistantHorizonsLookup = true
+
+[shadows]
+	#With shaders on, every nearby mob and player is drawn a second time into the shadow map.
+	#FULL  - draw everything (as without this mod)
+	#EXACT - skip parts that cannot change a shadow: glowing eyes, charge swirls, stuck arrows and stingers
+	#LEAN  - also skip armour and worn accessories such as backpacks; shadows lose that little bit of outline
+	#BODY  - bare model only (no held items, capes or elytra in shadows)
+	#Allowed Values: FULL, EXACT, LEAN, BODY
+	entityShadowDetail = "FULL"
+
+[screens]
+	#Villagers Reborn's talk screen is drawn at a smaller GUI scale while it is open, so it covers about
+	#a third of the screen instead of half or more. Your own GUI scale comes back when it closes.
+	talkScreenScale = true
+	#While looking through a spyglass, mobs, players, signs, chests and other block details in loaded
+	#chunks are drawn up to three times further away than usual. The zoomed view is narrow, so this costs little.
+	spyglassDetail = true
+	#Jade's block info box sits at the top of the screen, where advancement plaques and toasts (quest
+	#toasts too) also appear. Plaques take the very top of the screen and the box moves down below one,
+	#the same way it already moves below a boss bar. Toasts move down while they would cover either.
+	keepJadeClear = true
+
+[quests]
+	#Odyssey Quests shows a "Discover Quests!" toast after joining a world until the quest book has been
+	#opened once. This turns that toast off.
+	hideQuestIntroToast = true
+	#The open-quests key only works while a quest book is worn in an accessory slot (charm slots take it).
+	#Using a quest book held in the hand still opens the quests.
+	questKeyNeedsBook = true
+	#No "Quest Unlocked" or "Quest Complete" pop-ups in the first 45 seconds after joining a world,
+	#when the quest book catches up and many quests change at once.
+	quietQuestsOnJoin = true
+
+[lights]
+	#Immersive Lanterns also hangs and lights modded lanterns worn in the belt slot,
+	#not only ones built on the vanilla lantern block.
+	beltLanternLight = true

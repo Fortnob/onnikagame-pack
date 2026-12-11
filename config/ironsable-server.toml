@@ -1,0 +1,15 @@
+[portal]
+	#Heaviest ship that can go through a Portal spell portal (1 = one ordinary block; 0 = none).
+	# Default: 200.0
+	# Range: 0.0 ~ 1000000.0
+	maxShipMass = 200.0
+
+[ships]
+	#Touch Dig and Spectral Hammer can break the blocks of Sable ships, as they break the ground.
+	shipBlockBreaking = true
+	#Blaze Storm and Fire Breath can set Sable ships on fire. When false, fire never lands on a ship.
+	#Iron's Spells must also allow spell fire: 'spellGriefing = true' in irons_spellbooks-server.toml (false by default).
+	shipFire = false
+	#Ship blocks that Touch Dig and Spectral Hammer never break: block ids, or block tags starting with '#'.
+	#Default: what makes a ship fly, move or steer (Create Aeronautics and Create Simulated).
+	protectedShipBlocks = ["aeronautics:adjustable_burner", "aeronautics:steam_vent", "aeronautics:wooden_propeller", "aeronautics:andesite_propeller", "aeronautics:smart_propeller", "aeronautics:propeller_bearing", "aeronautics:gyroscopic_propeller_bearing", "simulated:physics_assembler", "simulated:steering_wheel", "simulated:throttle_lever", "simulated:navigation_table", "simulated:swivel_bearing", "simulated:rope_winch", "simulated:docking_connector", "simulated:swivel_bearing_link_block", "offroad:wheel_mount", "offroad:borehead_bearing", "simulated:white_portable_engine", "simulated:orange_portable_engine", "simulated:magenta_portable_engine", "simulated:light_blue_portable_engine", "simulated:yellow_portable_engine", "simulated:lime_portable_engine", "simulated:pink_portable_engine", "simulated:gray_portable_engine", "simulated:light_gray_portable_engine", "simulated:cyan_portable_engine", "simulated:purple_portable_engine", "simulated:blue_portable_engine", "simulated:brown_portable_engine", "simulated:green_portable_engine", "simulated:red_portable_engine", "simulated:black_portable_engine"]

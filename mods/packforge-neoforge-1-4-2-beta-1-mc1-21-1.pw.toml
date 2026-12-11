@@ -1,0 +1,8 @@
+name = "packforge-neoforge-1.4.2-beta.1-mc1.21.1"
+filename = "packforge-neoforge-1.4.2-beta.1-mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NimDX7iQ/versions/PKyMSAxR/packforge-neoforge-1.4.2-beta.1-mc1.21.1.jar"
+hash-format = "sha512"
+hash = "27781be706f93e3bb0ddd5cdf7cb2fec95a4cab08912b4975b010eef6b316aa135cc9a3c96e30fcc4c6f366b451d27ee059f5ee70ab8410883f925142d961f61"

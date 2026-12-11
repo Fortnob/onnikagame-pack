@@ -1,0 +1,24 @@
+{
+  "name": "seadwellers:seadwellers_spawn_pool",
+  "fallback": "minecraft:empty",
+  "elements": [
+	{	
+      "weight": 1,
+      "element": {
+        "location": "seadwellers:fish_1",
+        "processors": "seadwellers:less_chest",
+		"projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+	{	
+      "weight": 1,
+      "element": {
+        "location": "seadwellers:fish_2",
+        "processors": "seadwellers:less_chest",
+		"projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}

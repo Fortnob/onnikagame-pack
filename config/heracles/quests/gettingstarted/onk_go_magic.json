@@ -1,0 +1,58 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "irons_spellbooks:inscription_table"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Where Next: Magic\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Spells are cast from spellbooks and scrolls. You find scrolls in loot or make your own, then bind them into a book at an inscription table.</p>",
+      "<p>The Magic chapter covers the rest.</p>"
+    ],
+    "groups": {
+      "Getting Started": {
+        "position": [
+          -304,
+          -220
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_lookup"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:item",
+      "item": "irons_spellbooks:inscription_table",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 40
+    },
+    "reward2": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:lapis_lazuli",
+        "count": 8
+      }
+    }
+  }
+}

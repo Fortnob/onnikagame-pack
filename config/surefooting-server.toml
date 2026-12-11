@@ -1,0 +1,22 @@
+#Keep non-player entities (item drops, XP orbs, mobs, boats, ...) moving with the Sable sub-level they are on while they are airborne, so they don't get left behind or flung off fast contraptions. Players are handled client-side; projectiles are excluded (Sable already gives them launch velocity, and locking them to the frame would bend their trajectories).
+carry_entities = true
+#Multiplier on the airborne velocity rotation for carried entities. Mirrors the client's jump_rotation_strength.
+# Default: 1.16
+# Range: 0.0 ~ 3.0
+entity_jump_rotation_strength = 1.16
+#Multiplier on the grounded velocity rotation for carried entities (mobs walking on spinning platforms). Mirrors the client's ground_rotation_strength.
+# Default: 2.25
+# Range: 0.0 ~ 3.0
+entity_ground_rotation_strength = 2.25
+#Turn carried entities (mobs, armor stands, ...) with the sub-level so they keep facing the same direction relative to it, instead of keeping a world-fixed heading while the deck rotates under them.
+rotate_entity_yaw = true
+#Maximum number of ticks an entity stays in a sub-level's reference frame while airborne.
+# Default: 60
+# Range: 1 ~ 1200
+carry_timeout_ticks = 60
+#Stop carrying an entity once it is this many blocks outside the sub-level's bounding box.
+# Default: 4.0
+# Range: 0.0 ~ 64.0
+exit_distance_blocks = 4.0
+#Entity type ids that should never be carried, e.g. ["minecraft:boat", "examplemod:drone"].
+carry_blacklist = []

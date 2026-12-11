@@ -1,0 +1,49 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:fishing_rod"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Gone Fishing\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Fishing has its own minigame here. Cast a plain fishing rod once and you are handed a better rod and a guide that tracks what you have caught.</p>",
+      "<p>Different fish bite depending on where you are, the season, the weather and the time of day.</p>"
+    ],
+    "groups": {
+      "Fishing": {
+        "position": [
+          -368,
+          -388
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "task1": {
+      "type": "heracles:item",
+      "item": "starcatcher:starcatcher_guide",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 40
+    }
+  }
+}

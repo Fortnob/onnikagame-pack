@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "createaddition:electric_motor"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Electric Motor\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>And a motor turns power back into rotation, at whatever speed you set.</p>"
+    ],
+    "groups": {
+      "Create": {
+        "position": [
+          -336,
+          -180
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_alternator"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:item",
+      "item": "createaddition:electric_motor",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 60
+    }
+  }
+}

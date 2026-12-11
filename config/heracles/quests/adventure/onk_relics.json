@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "relics:reflective_necklace"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Relics\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Relics and artifacts gain experience as you use them, and the points go into their abilities.</p>",
+      "<p>Left Alt opens the menu for the ones you trigger yourself.</p>"
+    ],
+    "groups": {
+      "Adventure": {
+        "position": [
+          -336,
+          -644
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_artifact"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:check"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 20
+    }
+  }
+}

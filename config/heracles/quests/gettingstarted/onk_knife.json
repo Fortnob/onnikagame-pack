@@ -1,0 +1,58 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "farmersdelight:flint_knife"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"A Knife Comes First\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>A flint knife gets you straw from grass and extra drops from animals, and it is the tool for the cutting board.</p>",
+      "<p>Cooking is a big part of the pack. The Food and Farms chapter picks up from here.</p>"
+    ],
+    "groups": {
+      "Getting Started": {
+        "position": [
+          -336,
+          -252
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_wood_and_stone"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:item",
+      "item": "farmersdelight:flint_knife",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 20
+    },
+    "reward2": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:wheat_seeds",
+        "count": 8
+      }
+    }
+  }
+}

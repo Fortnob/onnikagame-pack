@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "deeperdarker:warden_chestplate"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Cover Me with Sculk\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Protect yourself with a full set of Warden Armor</p>"
+    ],
+    "groups": {
+      "The Otherside": {
+        "position": [
+          -304,
+          -112
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "deeperdarker_main_obtain_reinforced_echo_shard"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "deeperdarker:main/warden_armor"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 250
+    }
+  }
+}

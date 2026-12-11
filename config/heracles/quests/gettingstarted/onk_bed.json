@@ -1,0 +1,57 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:red_bed"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"A Place to Sleep\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Any bed will do. Sleeping sets your spawn and skips the night, and the nights here are rougher than usual.</p>"
+    ],
+    "groups": {
+      "Getting Started": {
+        "position": [
+          -304,
+          -284
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_wood_and_stone"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:item",
+      "item": "#minecraft:beds",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 20
+    },
+    "reward2": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:cooked_beef",
+        "count": 4
+      }
+    }
+  }
+}

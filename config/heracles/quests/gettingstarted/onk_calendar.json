@@ -1,0 +1,58 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "sereneseasons:calendar"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Seasons\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>The year turns here. Each crop only grows in certain seasons, and winter brings snow almost everywhere.</p>",
+      "<p>A calendar tells you the season and how far through it you are. Crop tooltips list the seasons they like.</p>"
+    ],
+    "groups": {
+      "Getting Started": {
+        "position": [
+          -208,
+          -284
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_map"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:item",
+      "item": "sereneseasons:calendar",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 30
+    },
+    "reward2": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:bone_meal",
+        "count": 8
+      }
+    }
+  }
+}

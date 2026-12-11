@@ -1,0 +1,16 @@
+enableCrossflow = true
+enableSmallWaterWheel = true
+enableLargeWaterWheel = true
+# Default: 5
+# Range: 1 ~ 200
+scanIntervalTicks = 5
+# Default: 1.0
+# Range: 0.0 ~ 16.0
+powerMultiplier = 1.0
+# Default: 0.1
+# Range: 0.0 ~ 1.0
+minContactRatio = 0.1
+# Default: 0.25
+# Range: 0.0 ~ 4.0
+rpmUpdateThreshold = 0.25
+debugLogging = false

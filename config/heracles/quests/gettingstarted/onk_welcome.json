@@ -1,0 +1,57 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "heracles:quest_book"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Welcome to OnnikaGame\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>This book is a rough map of the pack. Nothing in it is required and nothing is locked behind it.</p>",
+      "<p>Chapters are listed on the left. Most quests tick themselves off when you do the thing, then you come back here to collect the reward.</p>",
+      "<p>Open Tasks on the left and tick the box to get going.</p>",
+      "<p>Wear this book in a charm slot (the accessories button in your inventory) and F7 opens it from anywhere.</p>"
+    ],
+    "groups": {
+      "Getting Started": {
+        "position": [
+          -368,
+          -284
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "task1": {
+      "type": "heracles:check"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:bread",
+        "count": 8
+      }
+    },
+    "reward2": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:torch",
+        "count": 16
+      }
+    }
+  }
+}

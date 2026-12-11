@@ -1,0 +1,53 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "farmersdelight:cooking_pot"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Eating Well\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Proper meals fill you up for longer than raw ingredients, and many give a lasting bonus.</p>",
+      "<p>Farmer's Delight is the base of it all. The other cooking mods add dishes for the Nether, the End, the ocean, the Aether and the Twilight Forest.</p>"
+    ],
+    "groups": {
+      "Food and Farms": {
+        "position": [
+          -336,
+          -372
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "task1": {
+      "type": "heracles:check"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 10
+    },
+    "reward2": {
+      "type": "heracles:item",
+      "item": {
+        "id": "farmersdelight:straw",
+        "count": 8
+      }
+    }
+  }
+}

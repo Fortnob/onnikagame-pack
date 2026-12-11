@@ -1,0 +1,8 @@
+name = "hiddenenchantments-1.0.0"
+filename = "hiddenenchantments-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rrv1gBzp/versions/jNgH1QlV/hiddenenchantments-1.0.0.jar"
+hash-format = "sha512"
+hash = "653b59e96d77bf830d8b3796ac36fa66b5f5db47892ba0a9501b0f430651cda3db6aa286edacc8f557e83a1dc818ae1b8ee36d5cc05b9655c0543b1d78806a09"

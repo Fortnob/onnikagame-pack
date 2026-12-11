@@ -1,0 +1,60 @@
+{
+  "name": "seadwellers:seadwellers_spawn_pool",
+  "fallback": "minecraft:empty",
+  "elements": [
+	{	
+      "weight": 1,
+      "element": {
+        "location": "seadwellers:greenhouse",
+        "processors": "seadwellers:less_chest",
+		"projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+	{	
+      "weight": 1,
+      "element": {
+        "location": "seadwellers:shrine",
+        "processors": "seadwellers:less_chest",
+		"projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+	{	
+      "weight": 1,
+      "element": {
+        "location": "seadwellers:bath",
+        "processors": "seadwellers:less_chest",
+		"projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+	{	
+      "weight": 1,
+      "element": {
+        "location": "seadwellers:warehouse",
+        "processors": "seadwellers:less_chest",
+		"projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+	{	
+      "weight": 1,
+      "element": {
+        "location": "seadwellers:leviathan",
+        "processors": "seadwellers:less_chest",
+		"projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+	{	
+      "weight": 1,
+      "element": {
+        "location": "seadwellers:kitchen",
+        "processors": "seadwellers:less_chest",
+		"projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}

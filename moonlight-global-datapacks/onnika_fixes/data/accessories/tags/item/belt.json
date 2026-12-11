@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "#minecraft:lanterns", "required": false },
+    { "id": "quark:blaze_lantern", "required": false },
+    { "id": "quark:duskbound_lantern", "required": false },
+    { "id": "quark:paper_lantern", "required": false },
+    { "id": "quark:paper_lantern_sakura", "required": false },
+    { "id": "suppsquared:brass_lantern", "required": false },
+    { "id": "suppsquared:copper_lantern", "required": false },
+    { "id": "suppsquared:crimson_lantern", "required": false },
+    { "id": "ribbits:swamp_lantern", "required": false },
+    { "id": "netherexp:treacherous_lantern", "required": false },
+    { "id": "tf_dnv:shroom_lantern", "required": false },
+    { "id": "tf_dnv:steeleaf_lantern", "required": false },
+    { "id": "deep_aether:skyjade_lantern", "required": false },
+    { "id": "aethersdelight:arkenium_lantern", "required": false }
+  ]
+}

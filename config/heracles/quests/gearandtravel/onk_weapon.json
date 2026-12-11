@@ -1,0 +1,85 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "simplyswords:iron_katana"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"More Than a Sword\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Simply Swords adds a dozen weapon shapes in every material. They differ in reach, speed and swing, so try a few.</p>",
+      "<p>Any one of the iron weapons listed under Tasks counts.</p>"
+    ],
+    "groups": {
+      "Gear and Travel": {
+        "position": [
+          -368,
+          -388
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "task1": {
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "option1": {
+          "type": "heracles:item",
+          "item": "simplyswords:iron_katana",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "option2": {
+          "type": "heracles:item",
+          "item": "simplyswords:iron_claymore",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "option3": {
+          "type": "heracles:item",
+          "item": "simplyswords:iron_rapier",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "option4": {
+          "type": "heracles:item",
+          "item": "simplyswords:iron_spear",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "option5": {
+          "type": "heracles:item",
+          "item": "simplyswords:iron_scythe",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "option6": {
+          "type": "heracles:item",
+          "item": "simplyswords:iron_glaive",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 40
+    }
+  }
+}

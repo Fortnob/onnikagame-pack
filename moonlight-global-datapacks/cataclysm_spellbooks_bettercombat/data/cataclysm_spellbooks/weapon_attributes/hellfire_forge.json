@@ -1,0 +1,7 @@
+{
+  "parent": "bettercombat:hammer",
+  "attributes": {
+     "attack_range": 3.25
+# If you wan't to change the attack range parameter, use "attack_range"
+}
+}

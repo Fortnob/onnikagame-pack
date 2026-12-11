@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "createaddition:modular_accumulator"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Accumulator\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Stores power for when the wind drops.</p>"
+    ],
+    "groups": {
+      "Create": {
+        "position": [
+          -304,
+          -212
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_alternator"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:item",
+      "item": "createaddition:modular_accumulator",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 80
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:knowledge_book"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Looking Things Up\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>The item list on the right of your inventory knows every recipe in the pack.</p>",
+      "<p>Hover an item and press R to see how it is made, or U to see what it is used for. That works on items in this book too.</p>"
+    ],
+    "groups": {
+      "Getting Started": {
+        "position": [
+          -304,
+          -252
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_bed"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:check"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 10
+    }
+  }
+}

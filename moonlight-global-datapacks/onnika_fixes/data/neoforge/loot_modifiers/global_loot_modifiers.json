@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "entries": [
+    "onnika_fixes:parity/dungeon_eyes",
+    "onnika_fixes:parity/dungeon_food",
+    "onnika_fixes:parity/dungeon_backpack",
+    "onnika_fixes:parity/dungeon_backpack_upgrade",
+    "onnika_fixes:parity/temple_backpack",
+    "onnika_fixes:parity/temple_backpack_upgrade",
+    "onnika_fixes:parity/fortress_backpack_iron",
+    "onnika_fixes:parity/fortress_backpack_gold",
+    "onnika_fixes:parity/stronghold_resonarium",
+    "onnika_fixes:parity/stronghold_library_spells",
+    "onnika_fixes:travel_supplies"
+  ]
+}

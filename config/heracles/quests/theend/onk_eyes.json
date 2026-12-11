@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "endrem:ancient_portal_frame"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"The Portal Wants More\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Eyes of ender are not enough here. The End portal takes a different eye in each frame, and the eyes are scattered across the whole pack.</p>",
+      "<p>Some sit in structure chests, some come from bosses and a few are crafted. Look each one up to see where it comes from.</p>"
+    ],
+    "groups": {
+      "The End": {
+        "position": [
+          -368,
+          -348
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "task1": {
+      "type": "heracles:check"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 10
+    }
+  }
+}

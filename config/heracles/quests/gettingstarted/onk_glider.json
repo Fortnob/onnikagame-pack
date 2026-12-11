@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "vc_gliders:paraglider_wood"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"A Softer Landing\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>A paraglider lets you drift down from high places and ride updrafts. The wooden one wears out fast, but it beats falling.</p>"
+    ],
+    "groups": {
+      "Getting Started": {
+        "position": [
+          -336,
+          -220
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_waystone"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:item",
+      "item": "vc_gliders:paraglider_wood",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 40
+    }
+  }
+}

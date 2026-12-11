@@ -1,0 +1,51 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "supplementaries:sack"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Odds and Ends\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>A sack is a cheap early container that keeps its contents when you pick it up, a little like a shulker box.</p>",
+      "<p>Carrying too many full ones slows you down.</p>"
+    ],
+    "groups": {
+      "Getting Started": {
+        "position": [
+          -176,
+          -284
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_calendar"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:item",
+      "item": "supplementaries:sack",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 30
+    }
+  }
+}

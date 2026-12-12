@@ -23,6 +23,17 @@
 			shroom_lantern = true
 			steeleaf_lantern = true
 
+		[types.lantern.caverns_and_chasms]
+			cupric_lantern = true
+			copper_lantern = true
+			exposed_copper_lantern = true
+			weathered_copper_lantern = true
+			oxidized_copper_lantern = true
+			waxed_copper_lantern = true
+			waxed_exposed_copper_lantern = true
+			waxed_weathered_copper_lantern = true
+			waxed_oxidized_copper_lantern = true
+
 		[types.wood_type.aether]
 			skyroot = true
 
@@ -77,6 +88,12 @@
 
 		[types.wood_type.mynethersdelight]
 			powdery = true
+
+		[types.wood_type.caverns_and_chasms]
+			azalea = true
+
+		[types.wood_type.unusualend]
+			chorus_nest = true
 
 		[types.leaves_type.aether]
 			skyroot = true

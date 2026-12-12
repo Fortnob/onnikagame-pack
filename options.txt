@@ -49,7 +49,7 @@ mouseSensitivity:0.5
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:["vanilla","mod_resources","netherexp:jne_retextures","moonlight:merged_pack","mod/sound_physics_remastered:resourcepacks/amplified_aeronautics_propellers","mod/sound_physics_remastered:resourcepacks/create_train_long_range","aeronauticshotairfix:hot_air_fix","file/Create_Style_for_Refined_Storage (1).zip","file/Low Shield.zip","file/LowOnFire v26.2§8.zip","file/Sparkles_v1.1.12.zip","file/Simple Grass Flowers v2.0.0.zip","file/EnderEyes_26.3_v3.1.zip","file/mobs-refreshed-v2.2.zip","file/golems-refreshed-v2.1.zip","file/boss-refreshed-v2.zip","file/§l§6Refreshed §l§6Hud.zip"]
+resourcePacks:["vanilla","mod_resources","alterna:packs/trident","alterna:packs/salmon","netherexp:jne_retextures","moonlight:merged_pack","mod/sound_physics_remastered:resourcepacks/amplified_aeronautics_propellers","mod/sound_physics_remastered:resourcepacks/create_train_long_range","aeronauticshotairfix:hot_air_fix","file/Create_Style_for_Refined_Storage (1).zip","file/Low Shield.zip","file/LowOnFire v26.2\u00a78.zip","file/Sparkles_v1.1.12.zip","file/Simple Grass Flowers v2.0.0.zip","file/EnderEyes_26.3_v3.1.zip","file/mobs-refreshed-v2.2.zip","file/golems-refreshed-v2.1.zip","file/boss-refreshed-v2.zip","file/\u00a7l\u00a76Refreshed \u00a7l\u00a76Hud.zip"]
 incompatibleResourcePacks:[]
 lastServer:
 lang:en_us

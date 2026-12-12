@@ -265,6 +265,14 @@ file = "config/almostunified/unification/materials.json"
 hash = "67a585f5eddc00a59b221c9dc19c6008c6fd2061d0e98b08f7709181b8a5edb1"
 
 [[files]]
+file = "config/alterna-client.toml"
+hash = "96418f658b6d154e93e52f794c3b6dd61da4661582aa9bca2022eb686d036af2"
+
+[[files]]
+file = "config/alterna-server.toml"
+hash = "c640eff4ab4b1d8d4f07b7f6614e36d29e1718b92373f5701c4bc26b07abfd14"
+
+[[files]]
 file = "config/ambientsounds-client.json"
 hash = "c98f572839ace55b0792042fa4b984311e7d876abdaccfc8a4694f5bebad766c"
 
@@ -286,7 +294,7 @@ hash = "1096282a21ab701190580689026d2a82936806e119e375fd64d0b11a2d4ac846"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "f079a344723fe5ce4f3f9fb7a5fb73eebe6cc1a179d30ab51a49f13342bd28b8"
+hash = "9128bbc5ff15ab982c21c6c1fd7ea0adf24a2ccba8d60c574449b208ee4afbb7"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -447,6 +455,34 @@ hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
 [[files]]
 file = "config/attributefix/cataclysm_spellbooks/specified_sand_spell_power.json"
 hash = "3e05221436880d09fbac95dfc9cde9d2225e8cfdb81ea0c4a41a453934acf938"
+
+[[files]]
+file = "config/attributefix/caverns_and_chasms/experience_boost.json"
+hash = "7151324be6808109d9794290dbf9c5c9c6b8a859425aaddf9c4f850e0248f313"
+
+[[files]]
+file = "config/attributefix/caverns_and_chasms/lifesteal.json"
+hash = "7151324be6808109d9794290dbf9c5c9c6b8a859425aaddf9c4f850e0248f313"
+
+[[files]]
+file = "config/attributefix/caverns_and_chasms/magic_damage.json"
+hash = "539310095d44d1ee805c56abfbdcae7f96b26f6591f5e0e13afa5fae926fa757"
+
+[[files]]
+file = "config/attributefix/caverns_and_chasms/magic_protection.json"
+hash = "7151324be6808109d9794290dbf9c5c9c6b8a859425aaddf9c4f850e0248f313"
+
+[[files]]
+file = "config/attributefix/caverns_and_chasms/slowness_infliction.json"
+hash = "539310095d44d1ee805c56abfbdcae7f96b26f6591f5e0e13afa5fae926fa757"
+
+[[files]]
+file = "config/attributefix/caverns_and_chasms/slowness_retribution.json"
+hash = "539310095d44d1ee805c56abfbdcae7f96b26f6591f5e0e13afa5fae926fa757"
+
+[[files]]
+file = "config/attributefix/caverns_and_chasms/stealth.json"
+hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
 
 [[files]]
 file = "config/attributefix/irons_lib/armor_pierce.json"
@@ -845,6 +881,10 @@ file = "config/betterdungeons-neoforge-1_21.toml"
 hash = "b03069c030f940550b4436d2f7c3dab582efa2fcc32b221ac30dbcb0617eab7f"
 
 [[files]]
+file = "config/betterendisland-neoforge-1_21.toml"
+hash = "ffe069fd52a22a7967f4d012382dca670f585635cb721c2190f0595969b662af"
+
+[[files]]
 file = "config/betterfortresses-neoforge-1_21.toml"
 hash = "0bef433c8253f63704694528c33dc854f2b28da084d420a61c43fd62d6e5301b"
 
@@ -877,6 +917,14 @@ file = "config/betterwitchhuts-neoforge-1_21.toml"
 hash = "0fa4f192f54dc1fc4f7ac7ab8be7cba88e324fe21571777cb8a6d404f6ce49a9"
 
 [[files]]
+file = "config/blueprint-client.toml"
+hash = "c38f431ac9b57b3d716dafa6131103a4f785dcb8db80ba699325367f2572ea29"
+
+[[files]]
+file = "config/blueprint-common.toml"
+hash = "251f732f07620eab2bb5e56eb068e39e6d651d26aaa7094f59d090d9ce82ede7"
+
+[[files]]
 file = "config/bountiful/bountiful.json"
 hash = "eeead79d2c51bca73a1174aeadd2cef9c12feea8ae8083121c15e47b0563ebc0"
 
@@ -890,7 +938,7 @@ hash = "47a015989efd4754fbf33a225f07328998919fde0a2b388c6fdf8316f38bf19a"
 
 [[files]]
 file = "config/c2me.toml"
-hash = "704ddb67fbc16b4ff8b1efd21da080f3b19fb3e3560068010c885077fd22242d"
+hash = "16d63dc9083952f619b5aee6069abd076c1857513735a86373d4510827008bc5"
 
 [[files]]
 file = "config/carryon-client.toml"
@@ -911,6 +959,14 @@ hash = "61926b9ce81d6d44ac25e367b67e5642235fa026e6dddd6be54e0c2965570cc7"
 [[files]]
 file = "config/cataclysm_spellbooks-server.toml"
 hash = "55db85ad2210ce45ef28e57c134a96e5db2fd8f80a9aff599ab73f8c376cbacc"
+
+[[files]]
+file = "config/caverns_and_chasms-client.toml"
+hash = "f3c207ac4d16cfc31e0b224d0925d7066a0d25d58f418127dce58e74b9c1fa1d"
+
+[[files]]
+file = "config/caverns_and_chasms-common.toml"
+hash = "fa2e5b5e2849107e3393ac5407f3bd61c956a7eba33b2e5067e4dab8be5a26c9"
 
 [[files]]
 file = "config/chefsdelight-common.toml"
@@ -1602,7 +1658,7 @@ hash = "6bccd9a5af80821fe4b83ea397da43adac0b8511bfb7d3b297c038f2b69da8f1"
 
 [[files]]
 file = "config/everycomp-entries.toml"
-hash = "ab6d30c70154861aa2c89ce7bc48ce8703e06b4aa4bb84a98bbc207500920e9a"
+hash = "b32133ad1223432b12dded1724cfdf14c460ecd10ab0b00126071d38078dd472"
 
 [[files]]
 file = "config/everycomp-hazardous.toml"
@@ -1614,7 +1670,7 @@ hash = "59a8f784524a4d3e7d972c9979e314a94df9e9a3fde8ed6aded6c951cea18d65"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "1261f391733f2be17e2c383d60147b9fb636f1b4d728dd6b419c2b243f7b883d"
+hash = "a45e548630e4b6fdf8a14eba7b39f44d3ba6581240cb419a5ea6787a7e5d10ce"
 
 [[files]]
 file = "config/fancytabsections-client.toml"
@@ -5642,7 +5698,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "52ee3e0c8502ce9576c15b3757e716e97e1147a4a3d8786db0a04184d3f51067"
+hash = "f93f3b6de8a8fb7929aca9c3239c49b6f16119c365aa651beaa0a821ec4408ce"
 preserve = true
 
 [[files]]
@@ -5715,7 +5771,7 @@ hash = "2e5119684366f75bc8a6df871381c6094a812cadd0d5ed0547405b5f1353f9e1"
 
 [[files]]
 file = "config/jei/client/ingredient-list-mod-sort-order.ini"
-hash = "fa469ddfc42d1f25b6d78b1fd176d548e092dea06f35373ab519087e88cc03e1"
+hash = "0d1050b5fa9df3960b4f8d61bdae1b2725603baf5ae46dbab6c5cfeb7bfdb333"
 
 [[files]]
 file = "config/jei/client/ingredient-list-type-sort-order.ini"
@@ -5723,7 +5779,7 @@ hash = "aaedaa69261189fe705dbaf3c137be4c3e5228361f5d5fb3d90f51cebce1f117"
 
 [[files]]
 file = "config/jei/client/recipe-category-sort-order.ini"
-hash = "05baa1ec3e4396be9f042bcc92815abce1ba7374d01f840e1a1b7f411095b380"
+hash = "31732f1d4a2d5ee57f5e1d68c44b18cafa76c9913bf7803dde37dbe5c0db203b"
 
 [[files]]
 file = "config/jei/server/world/default/jei-server.ini"
@@ -5800,6 +5856,10 @@ hash = "72ca2bcea2a9946a3a54842f14eff6f7b47d8fc96ef497c1b56406643b153fd7"
 [[files]]
 file = "config/modernfix-mixins.properties"
 hash = "5ebb053544c3c263358fd4647a838e52a8f03b593b275cb415879cbfac0b29a4"
+
+[[files]]
+file = "config/moogs_structures.json"
+hash = "c3516a4b53c902c0533869f7e0a83401a5273d75d4c92eab77a24ddb8f3374b8"
 
 [[files]]
 file = "config/moonlight-client.toml"
@@ -5899,7 +5959,7 @@ hash = "9037e801784c5d10420d23445e1086e8ac39480bce15eef4b73d9b519a373561"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "56f348362745da814bb6521a800d7592948b9016319312b8fa5273fd847ff3d1"
+hash = "2386e34dee4f458874eab7df677affab47fcd0cea47a3e9883abcf3e71345174"
 
 [[files]]
 file = "config/packforge.json"
@@ -5983,7 +6043,7 @@ hash = "a012247b58dd061928e5b69c7b2d44c3ab0fd1c3c1880e47d0260b3bacb1adb6"
 
 [[files]]
 file = "config/rsls.properties"
-hash = "8da489b094a6eb1ed07cea5e782a1637263c23bbe44bab2e549243e9e51685ac"
+hash = "8e6809531bd7a39eacbf58f7b7d3d2da485854b8fc552ff94321183b530e1a25"
 
 [[files]]
 file = "config/sable-client.toml"
@@ -6354,6 +6414,10 @@ file = "config/twilightforest-common.toml"
 hash = "0d549a05737b751577752292e1dc8affc5dbe0b5f2592ba08e5de2ee5753b6a7"
 
 [[files]]
+file = "config/unusualend-common.toml"
+hash = "750a81b00317587e1d420ebed0639b725b312da0f3c0391aacc0bb6a725b9aae"
+
+[[files]]
 file = "config/vanillabackport-client.toml"
 hash = "23b509c95df546e239ae891136933a65a580448954e61eb11071de1ba406b3f7"
 
@@ -6491,7 +6555,7 @@ hash = "d985bfc68899c91aa642736400472f6ab876dedaaef4b8c31f38b52d48de633d"
 
 [[files]]
 file = "config/zfastnoise.mixin.properties"
-hash = "f53add42b290d72ea1b5627173d4ab159f8f3465cee95c5071be4645d5982453"
+hash = "3e3923cbcd60fbca4955fa5657a680d8e1191dc17fda03f9b12f8914b67d4d63"
 
 [[files]]
 file = "data/fabricDefaultResourcePacks.dat"
@@ -6569,6 +6633,11 @@ metafile = true
 [[files]]
 file = "mods/almostunified-neoforge-1-21-1-1-4-2.pw.toml"
 hash = "e33812bf793f9f6f14abd3b57729080a0f28e56645e5f78dc7ada3a157c47b0f"
+metafile = true
+
+[[files]]
+file = "mods/alterna-1-3-1.pw.toml"
+hash = "8a00c127299f04a7e3eed5d155ecb71bba4387c17ff91d9dd191ea476f0c024c"
 metafile = true
 
 [[files]]
@@ -6677,6 +6746,11 @@ hash = "6ebc30318aa89cae61aaf383435d9f17ae7376db8b0df345cd913e1f9c8b8f18"
 metafile = true
 
 [[files]]
+file = "mods/blueprint-1-21-1-8-2-2.pw.toml"
+hash = "627c438efb9e72ea86cd01ad9fd2746cd590187668ec78b8b494108f7ad56ca9"
+metafile = true
+
+[[files]]
 file = "mods/bookshelf-neoforge-1-21-1-21-1-81.pw.toml"
 hash = "7988347832eada639b6485d48a81f6fa9c1c9479d4a93c6a6732c5b502827b99"
 metafile = true
@@ -6704,6 +6778,11 @@ metafile = true
 [[files]]
 file = "mods/cataclysm-spellbooks-1-1-15-1-21.pw.toml"
 hash = "d96dcd4f7b99cedde5e73c39c829e9a2234f8bf0d9bd6d44c5045091ef8b0f39"
+metafile = true
+
+[[files]]
+file = "mods/caverns-and-chasms-1-21-1-3-0-1.pw.toml"
+hash = "cd4300e01bac0aad1299dd45b77cc063a73aee18dbf85a73ffe580a8148c5f9e"
 metafile = true
 
 [[files]]
@@ -7116,6 +7195,11 @@ hash = "7d160685295d53342529bf3624ec5083673bd55ba5ca385e2f86e721a55c7af2"
 metafile = true
 
 [[files]]
+file = "mods/hollowmarch-1-3-0-mc1-21-1-neoforge.pw.toml"
+hash = "3f1c41fd15eef1ca7eb4edfee86cb8b7349fed182f2c3408f0f6832f41420aad"
+metafile = true
+
+[[files]]
 file = "mods/hybrid-aquatic-neoforge-1-21-1-1-7-5.pw.toml"
 hash = "4206b7342314fa7140438d4bbd564e9ed490708c36120fab61db28e1d1d3f294"
 metafile = true
@@ -7341,6 +7425,16 @@ hash = "2bd8c1f3f77243e89b4a0c3870cd0574b7fa9752856a0c75ad17e26914898791"
 metafile = true
 
 [[files]]
+file = "mods/moogsendstructures-universal-1-21-2-2-1.pw.toml"
+hash = "517afdc70ade1aaf5a13db2f8c2ec89ae9f4f4b48c344a49cf7b9554f698f5aa"
+metafile = true
+
+[[files]]
+file = "mods/moogsstructurelib-neoforge-1-21-1-4-1-1.pw.toml"
+hash = "1ac4c621d9a2614dce4e5326af7fe6c4da56bc44c30a613b099c16ef9e926dbb"
+metafile = true
+
+[[files]]
 file = "mods/moonlight-1-21-1-3-9-4-neoforge.pw.toml"
 hash = "84cae20664b2328fdfd9d2a5537377441ab969a255db8736ff64813ab45d2109"
 metafile = true
@@ -7417,7 +7511,7 @@ metafile = true
 
 [[files]]
 file = "mods/onnika_tuneup-0.1.0.jar"
-hash = "de18c84e2059b4fa7f31bdf398e0c4e21a895408bc3b08e66b067aa36bfa1ab0"
+hash = "d9df8734c293a224e37fe065525852516a7342ccd0944e31d622aeab92b3df24"
 
 [[files]]
 file = "mods/overflowingbars-v21-1-1-1-21-1-neoforge.pw.toml"
@@ -7855,6 +7949,11 @@ hash = "91f28013b5830629a0100aef7013d437ed6e490f2ccf10d67b995547b1058950"
 metafile = true
 
 [[files]]
+file = "mods/unusualend-2-3-1b.pw.toml"
+hash = "f12a24dc637d6e6700e9d5b192f5c84cc6a46b91fcb5ad64fe799a000c62fdb7"
+metafile = true
+
+[[files]]
 file = "mods/vanillabackport-neoforge-1-21-1-1-2-2.pw.toml"
 hash = "5bc7a45307a86f77db0d6a5de0b4ef387ea4d8fff3524fad4fe4cffb296438b7"
 metafile = true
@@ -7932,6 +8031,11 @@ metafile = true
 [[files]]
 file = "mods/yungsbetterdungeons-1-21-1-neoforge-5-1-4.pw.toml"
 hash = "b308d0fa9d64c397035bbbb6b2d6ebaa874de794419e80f2da2987ec01936a21"
+metafile = true
+
+[[files]]
+file = "mods/yungsbetterendisland-1-21-1-neoforge-3-1-2.pw.toml"
+hash = "be01a25989c69af8d6833a9613803258c10fba3451f01dead7b4b71d45d2ea61"
 metafile = true
 
 [[files]]
@@ -8932,7 +9036,7 @@ hash = "b14a5665742a88b3bc1706dd70476b055d4f57973063c5e170024dd4a72ba09a"
 
 [[files]]
 file = "options.txt"
-hash = "d176b896a23e4d999978404975fb9598fad678e959319185a3050d064bdfb7f1"
+hash = "d19cd38b98b9214b5f0e63639f450ef09261d535086f2edf0e635c2719ef5105"
 preserve = true
 
 [[files]]

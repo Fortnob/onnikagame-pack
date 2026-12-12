@@ -1,0 +1,48 @@
+#Stress a line puts on the cogwheels or shafts that turn it.
+#Values are stress units per RPM, the same measure Create uses:
+#a mechanical press is 8, a saw or mixer 4, an encased fan 2.
+[stress]
+	#Whether lines cost any stress at all.
+	enabled = true
+	#Stress of a line with nothing on it.
+	# Default: 0.125
+	# Range: 0.0 ~ 64.0
+	emptyLine = 0.125
+	#Stress added by each item hanging on a line.
+	# Default: 0.125
+	# Range: 0.0 ~ 64.0
+	perItem = 0.125
+	#Stress added by a full Hanging Basket. An empty basket counts as one item
+	#and a part-full one falls in between.
+	# Default: 0.5
+	# Range: 0.0 ~ 64.0
+	fullBasket = 0.5
+
+#Encased fans and the items hanging on a line.
+[fans]
+	#Whether a fan's stream washes, smokes, blasts or haunts hung items
+	#the way it does items on a belt.
+	processItems = true
+
+#What the weather does to things hanging on a line.
+[weather]
+	#Whether the weather changes what hangs on a line: a wet sponge or mud hung under
+	#open sky dries out, and a dry sponge or concrete powder left in the rain gets wet.
+	enabled = true
+	#The name 'enabled' had before mud and concrete powder were added. It is still
+	#read, so a world that switched the weather off keeps its choice: false here
+	#switches all of it off, whatever 'enabled' says.
+	sponges = true
+	#How long a wet sponge or mud takes to dry in clear weather.
+	# Default: 60
+	# Range: 1 ~ 3600
+	dryingSeconds = 60
+
+#How a line turns rotation into travel.
+[kinetics]
+	#How fast lines move for a given RPM. 1 is a block a second for every 51.2 RPM;
+	#2 is twice that and 0.5 half. Stress is not changed, and no line moves faster than
+	#a little over four and a half blocks a second whatever this says.
+	# Default: 1.0
+	# Range: 0.1 ~ 8.0
+	lineSpeed = 1.0

@@ -1,0 +1,39 @@
+{
+  "requires": [
+    "starcatcher"
+  ],
+  "content": {
+    "legendary_haul": {
+      "type": "criteria",
+      "content": "starcatcher:fish_caught",
+      "conditions": {
+        "rarity": "legendary"
+      },
+      "amount": {
+        "min": 2,
+        "max": 3
+      },
+      "icon": "starcatcher:aurora",
+      "name": "Catch legendary fish",
+      "rarity": "LEGENDARY",
+      "unitWorth": 10000,
+      "timeMult": 4
+    },
+    "epic_haul": {
+      "type": "criteria",
+      "content": "starcatcher:fish_caught",
+      "conditions": {
+        "rarity": "epic"
+      },
+      "amount": {
+        "min": 3,
+        "max": 5
+      },
+      "icon": "starcatcher:rose_siamese_fish",
+      "name": "Catch epic fish",
+      "rarity": "EPIC",
+      "unitWorth": 2500,
+      "timeMult": 4
+    }
+  }
+}

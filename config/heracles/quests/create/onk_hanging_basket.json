@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "clothesline:hanging_basket"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Hanging Basket\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>A basket hangs on a line like any item but carries a whole stack. A full one costs more stress to move.</p>"
+    ],
+    "groups": {
+      "Create": {
+        "position": [
+          -176,
+          -580
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_clothesline"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:item",
+      "item": "clothesline:hanging_basket",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 60
+    }
+  }
+}

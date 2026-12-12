@@ -1,0 +1,51 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "clothesline:clothesline"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Washing Line\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>String Clothesline Rope between two shafts or cogwheels, then hang things on it. Turn one end and the line carries what hangs on it. Hoppers and funnels at the ends load and unload it.</p>",
+      "<p>Hung out under a clear sky, wet sponges and mud dry, and so does anything a Twilight Forest drying rack can dry: raw meat becomes jerky, kelp dries. Fans work on it like on a belt. Lines work on airships too.</p>"
+    ],
+    "groups": {
+      "Create": {
+        "position": [
+          -208,
+          -580
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "create_andesite_alloy"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:item",
+      "item": "clothesline:clothesline",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 60
+    }
+  }
+}

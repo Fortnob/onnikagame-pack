@@ -37,6 +37,11 @@
 	# Default: 60
 	# Range: 1 ~ 3600
 	dryingSeconds = 60
+	#Recipe types from other mods whose recipes also work on a line hung out in clear
+	#weather, each taking as long as its recipe says. Twilight Forest's drying rack is here
+	#by default: jerky, dried kelp, dead coral, tanned leather. A type from a mod that is not
+	#installed is skipped.
+	dryingRecipes = ["twilightforest:drying"]
 
 #How a line turns rotation into travel.
 [kinetics]

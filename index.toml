@@ -7066,6 +7066,11 @@ hash = "b5221e9d76e262875545f65f0637f00e2c45d55f68e21814cd49f210b77e47bf"
 metafile = true
 
 [[files]]
+file = "mods/gnetum-3-3-7.pw.toml"
+hash = "7a92f6f85fa8e41a89afd688856d5e1d9d1f6ca35930044a519a96c907c8c205"
+metafile = true
+
+[[files]]
 file = "mods/goblintraders-neoforge-1-21-1-1-11-2.pw.toml"
 hash = "8345016ba438de097dba8667962982df7b8f8d102c1fab5ee456623e912abc30"
 metafile = true

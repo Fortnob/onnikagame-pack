@@ -1,0 +1,49 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "caverns_and_chasms:silver_ingot"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Silver\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Silver ore sits deep underground, often near gold. Smelt raw silver for ingots.</p>",
+      "<p>With Create, crush the raw silver and wash the crushed ore for more nuggets per ore.</p>"
+    ],
+    "groups": {
+      "Adventure": {
+        "position": [
+          -368,
+          284
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "task1": {
+      "type": "heracles:item",
+      "item": "caverns_and_chasms:silver_ingot",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 15
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "molding": "json",
+  "selector": "minecraft:advancement/adventure/trim_with_any_armor_pattern",
+  "remolder": [
+    {
+      "type": "replace",
+      "target": "$unused",
+      "value": 0
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "hollowmarch:dried_dates"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Sultan's Bazaar\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Find the Sultan's Bazaar, a market town in the desert. Bigger ones have a waystone outside.</p>"
+    ],
+    "groups": {
+      "Adventure": {
+        "position": [
+          -368,
+          412
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "onnika_fixes:visit/hollowmarch/sultans_bazaar"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 15
+    }
+  }
+}

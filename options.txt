@@ -49,7 +49,7 @@ mouseSensitivity:0.5
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:["vanilla","mod_resources","alterna:packs/trident","alterna:packs/salmon","netherexp:jne_retextures","moonlight:merged_pack","mod/sound_physics_remastered:resourcepacks/amplified_aeronautics_propellers","mod/sound_physics_remastered:resourcepacks/create_train_long_range","aeronauticshotairfix:hot_air_fix","file/Create_Style_for_Refined_Storage (1).zip","file/Low Shield.zip","file/LowOnFire v26.2\u00a78.zip","file/Sparkles_v1.1.12.zip","file/Simple Grass Flowers v2.0.0.zip","file/EnderEyes_26.3_v3.1.zip","file/mobs-refreshed-v2.2.zip","file/golems-refreshed-v2.1.zip","file/boss-refreshed-v2.zip","file/\u00a7l\u00a76Refreshed \u00a7l\u00a76Hud.zip"]
+resourcePacks:["vanilla","mod_resources","alterna:packs/trident","alterna:packs/salmon","netherexp:jne_retextures","moonlight:merged_pack","mod/sound_physics_remastered:resourcepacks/amplified_aeronautics_propellers","mod/sound_physics_remastered:resourcepacks/create_train_long_range","aeronauticshotairfix:hot_air_fix","file/Create_Style_for_Refined_Storage (1).zip","file/Low Shield.zip","file/LowOnFire v26.2§8.zip","file/Sparkles_v1.1.12.zip","file/Simple Grass Flowers v2.0.0.zip","file/EnderEyes_26.3_v3.1.zip","file/mobs-refreshed-v2.2.zip","file/golems-refreshed-v2.1.zip","file/boss-refreshed-v2.zip","file/§l§6Refreshed §l§6Hud.zip"]
 incompatibleResourcePacks:[]
 lastServer:
 lang:en_us
@@ -200,8 +200,6 @@ key_key.travelersbackpack.toggle_upgrade_1:key.keyboard.unknown
 key_key.travelersbackpack.toggle_upgrade_2:key.keyboard.unknown
 key_key.travelersbackpack.toggle_upgrade_3:key.keyboard.unknown
 key_key.roadarchitect.debug:key.keyboard.unknown
-key_keybinds.bettercombat.feint:key.keyboard.grave.accent
-key_keybinds.bettercombat.toggle_mine_with_weapons:key.keyboard.unknown
 key_gui.xaero_minimap_settings:key.keyboard.unknown
 key_gui.xaero_minimap_server_profiles:key.keyboard.unknown
 key_gui.xaero_zoom_in:key.keyboard.page.up
@@ -225,10 +223,13 @@ key_gui.xaero_alternative_list_players:key.keyboard.unknown
 key_gui.xaero_toggle_tracked_players_on_map:key.keyboard.unknown
 key_gui.xaero_toggle_tracked_players_in_world:key.keyboard.unknown
 key_gui.xaero_toggle_pac_chunk_claims:key.keyboard.unknown
+key_keybinds.bettercombat.feint:key.keyboard.grave.accent
+key_keybinds.bettercombat.toggle_mine_with_weapons:key.keyboard.unknown
 key_gnetum.config.keyMapping:key.keyboard.end
 key_treechop.key.toggle_chopping:key.keyboard.f6
 key_treechop.key.cycle_sneak_behavior:key.keyboard.unknown
 key_treechop.key.open_settings_overlay:key.keyboard.unknown
+key_key.hollowmarch.activate_lucky_clover:key.keyboard.r
 key_key.aether.open_accessories.desc:key.keyboard.unknown
 key_key.aether.gravitite_jump_ability.desc:key.keyboard.space
 key_key.aether.invisibility_toggle.desc:key.keyboard.period
@@ -248,10 +249,10 @@ key_simulated.keyinfo.scroll_down:key.keyboard.unknown
 key_key.relics.research_relic:key.keyboard.left.shift
 key_key.relics.active_abilities_list:key.keyboard.left.alt
 key_key.carry.desc:key.keyboard.unknown
-key_key.twilightforest.item_display_map_cycle:key.keyboard.c
-key_key.twilightforest.red_thread_vision:key.keyboard.minus
 key_key.twilightforest.zoom:key.keyboard.z
 key_key.twilightforest.swap_hotbar:key.keyboard.backslash
+key_key.twilightforest.item_display_map_cycle:key.keyboard.c
+key_key.twilightforest.red_thread_vision:key.keyboard.minus
 key_key.starcatcher.minigame_hit:key.keyboard.space
 key_key.starcatcher.expand_tournament:key.keyboard.tab
 key_key.starcatcher.open_guide:key.keyboard.unknown

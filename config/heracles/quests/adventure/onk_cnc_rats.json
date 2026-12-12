@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "caverns_and_chasms:bone_flute"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Pied Piper\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Place a Block of Rotten Flesh to tame a pack of Rats, then pick up the Bone Flute they leave.</p>"
+    ],
+    "groups": {
+      "Adventure": {
+        "position": [
+          -176,
+          284
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "caverns_and_chasms:husbandry/obtain_bone_flute"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 15
+    }
+  }
+}

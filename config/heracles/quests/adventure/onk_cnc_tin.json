@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "caverns_and_chasms:tin_ingot"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Tin\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Tin ore only forms within about 500 blocks of a Tin Monolith, between Y 48 and -16. Smelt raw tin for ingots, or crush and wash it with Create.</p>"
+    ],
+    "groups": {
+      "Adventure": {
+        "position": [
+          -336,
+          316
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_cnc_monolith"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:item",
+      "item": "caverns_and_chasms:tin_ingot",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 15
+    }
+  }
+}

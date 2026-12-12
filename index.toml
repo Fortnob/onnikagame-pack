@@ -6,7 +6,7 @@ hash = "a1bdbd84f5af95c2de06cb8e8d05a9b34595a2f8bffc8a34590e605ac66f3eb9"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "40d5c15d6ee526d49007e77599e3effeaf7579973dc988cd22f7eb7905c34889"
+hash = "61b5e38b83aad5b23935abbf7595f25b4a4b5c04b1cffb19b72bb731e1088932"
 
 [[files]]
 file = "config/EndRemastered-NeoForge/Eyes/black_eye.json"
@@ -294,7 +294,7 @@ hash = "1096282a21ab701190580689026d2a82936806e119e375fd64d0b11a2d4ac846"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "a114d9b4daee763ce3dcdc57a95859ced2c5af12f19f9e13e5737fe3570ef54b"
+hash = "58a353867b944d48f6e3a12ba8462674708e65961087a2c6fc7d2c6819950426"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -938,7 +938,7 @@ hash = "47a015989efd4754fbf33a225f07328998919fde0a2b388c6fdf8316f38bf19a"
 
 [[files]]
 file = "config/c2me.toml"
-hash = "ccf243caa9818d4b03cf5d961bcbca6315a797a1873cc9544e74774121079ba0"
+hash = "704ddb67fbc16b4ff8b1efd21da080f3b19fb3e3560068010c885077fd22242d"
 
 [[files]]
 file = "config/carryon-client.toml"
@@ -978,7 +978,7 @@ hash = "7c96274571c5b1d30ac8f141ac3cf82e59a1b347ddd9eb5066fa7e0e23b84710"
 
 [[files]]
 file = "config/chunksmith/config.json"
-hash = "4fcc9f10c15d1b20ea758d15919f946c16a9bde4268f3352c7217030a47668a4"
+hash = "a6f1c0c1c421cf1171756a7f89a308591dda584a98e5e58fd1396ce49179e69c"
 
 [[files]]
 file = "config/clean_tooltips-client.toml"
@@ -1670,7 +1670,7 @@ hash = "59a8f784524a4d3e7d972c9979e314a94df9e9a3fde8ed6aded6c951cea18d65"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "14b553d78d3ff3c6bd0d4cfd6fc94aa57e742c4d3b2028beb9b1fa0d05eead95"
+hash = "b92f6f919fd10881eeced247e8c91ad27ca86240eee6986e1e7851e362d1fb8d"
 
 [[files]]
 file = "config/fancytabsections-client.toml"
@@ -2143,6 +2143,86 @@ hash = "6640b3bf8ee192b05554d2a33a361a0959c0dd7b826ee09574b448a5ba476946"
 [[files]]
 file = "config/heracles/quests/adventure/onk_artifact.json"
 hash = "5ed258743e057bea8f57c3f0eed65b209f97fa8aa7eee07fcd64bdde61fbbc83"
+
+[[files]]
+file = "config/heracles/quests/adventure/onk_cnc_anvil.json"
+hash = "9cd89e70efdbb3016018761bb834b7c658b2c4a575d918a8ccf456106db2e711"
+
+[[files]]
+file = "config/heracles/quests/adventure/onk_cnc_atoning.json"
+hash = "9a2214595c9f7ff4d6af42f71915bc29484956f8907380ed921a0acadd5b687c"
+
+[[files]]
+file = "config/heracles/quests/adventure/onk_cnc_copper_golem.json"
+hash = "cdfbbacf8ddb3c0b001b5641bc00bf967a1aaa280c0e3ed5be0b4589e8ac723a"
+
+[[files]]
+file = "config/heracles/quests/adventure/onk_cnc_crushed_silver.json"
+hash = "0fd453d2bbcffdb2c9170ab45832450eb435011d311d6fae5ea02336ba6656ed"
+
+[[files]]
+file = "config/heracles/quests/adventure/onk_cnc_monolith.json"
+hash = "19fb9e9f44e16e4bdf3b01915b9b94dd40eac8ae53353e6939a19be56dd30bbb"
+
+[[files]]
+file = "config/heracles/quests/adventure/onk_cnc_necromium.json"
+hash = "b9a8f0b5cafa4da16202c00d516575b347119483e1fbdf7bf0da93d3fd0daf92"
+
+[[files]]
+file = "config/heracles/quests/adventure/onk_cnc_rats.json"
+hash = "5f5e38ed4316d2f992161ef7240218b1541a9077dbc2494b41146cd5fd6f7a1f"
+
+[[files]]
+file = "config/heracles/quests/adventure/onk_cnc_silver.json"
+hash = "a2cbbd99f0f8e99d011a471e928213966c74df6bfaf828e94038916f2008b186"
+
+[[files]]
+file = "config/heracles/quests/adventure/onk_cnc_spinel.json"
+hash = "5997faa5b0e5e2fb2ae05a69572055dda50a1c45e22535d2ba5ff37b630956f6"
+
+[[files]]
+file = "config/heracles/quests/adventure/onk_cnc_tin.json"
+hash = "bd972de6ab64059e9ba9c28b5c0e7eaba93bb74805790a6968cd711a4b7628a1"
+
+[[files]]
+file = "config/heracles/quests/adventure/onk_cnc_turquoise.json"
+hash = "4b915a8c611223e4808afb5e290839072ce3062c900f4e8269080ea8b9c7b6e4"
+
+[[files]]
+file = "config/heracles/quests/adventure/onk_cnc_zirconia.json"
+hash = "7c5ce396f3520b32b87a8dcfcfd9c3712f455b8300383341e08ed5a69b3af96f"
+
+[[files]]
+file = "config/heracles/quests/adventure/onk_hm_ancient_bastion.json"
+hash = "c77ff7ac52d9d4a94ab4e7be2500450ca6f108a21d6108ce8a8929e86572861c"
+
+[[files]]
+file = "config/heracles/quests/adventure/onk_hm_cursed_mansion.json"
+hash = "47a1d28f82cbcb11905c18b833dc760260149e01a7f2b3cc336434703f1b9885"
+
+[[files]]
+file = "config/heracles/quests/adventure/onk_hm_lantern.json"
+hash = "321b01ae4466bd96e4db08c17105f7a039404c64e91ba3440775157bc3b35cf6"
+
+[[files]]
+file = "config/heracles/quests/adventure/onk_hm_lighthouse.json"
+hash = "55ba0657630d88a35b07baef896b03d0bfc24aaab1d41f24fe0702a68e378ac9"
+
+[[files]]
+file = "config/heracles/quests/adventure/onk_hm_palm_haven.json"
+hash = "6d372724bf6a10146eb2e63e5f709f6db61d7e0192668639e5d9e3259be58bd6"
+
+[[files]]
+file = "config/heracles/quests/adventure/onk_hm_pirates_fall.json"
+hash = "2187727bb69398d306b5cad0645121ba2657223bdc444195bbb666e85f52b991"
+
+[[files]]
+file = "config/heracles/quests/adventure/onk_hm_sultans_bazaar.json"
+hash = "1ed5d90e769ef29276465fb61449c9545db8e97a39a7b17eb52739d6c5153559"
+
+[[files]]
+file = "config/heracles/quests/adventure/onk_hm_twin_keep.json"
+hash = "409072d7bb39fa66b0672ab93805c351bcbfffd2090369f98021c4b632b0779e"
 
 [[files]]
 file = "config/heracles/quests/adventure/onk_relics.json"
@@ -5189,6 +5269,66 @@ file = "config/heracles/quests/theend/onk_eyes.json"
 hash = "5fa5c9afbdc4526a5a542a3292da6f3492627e68d92dc3b5e816b05c922678af"
 
 [[files]]
+file = "config/heracles/quests/theend/onk_mes_all.json"
+hash = "a1c7eedc8c5de2250bc9120f19bb4ccc3e2394a98db2a7337ac1deecb87e85e3"
+
+[[files]]
+file = "config/heracles/quests/theend/onk_mes_any.json"
+hash = "9c5417f973dbc403deb1c08d80de3e92453f67c2bab8e5e0776fee2bda1e7bd3"
+
+[[files]]
+file = "config/heracles/quests/theend/onk_mes_citadel.json"
+hash = "3e3683036b66e8b83d8521a79d41833b00290688f43e4b0c0cb04e13aecc52be"
+
+[[files]]
+file = "config/heracles/quests/theend/onk_mes_enderskog.json"
+hash = "58bf476681e7c4e277cc6f81a24d440064cc1d7d06e155505f54009862d53170"
+
+[[files]]
+file = "config/heracles/quests/theend/onk_mes_mega_ship.json"
+hash = "14cf747691ff32d81b94d972dd1b2e808fa852d237639f6f2f8a84385a95d763"
+
+[[files]]
+file = "config/heracles/quests/theend/onk_mes_treasure.json"
+hash = "526119a00ecfacbfdf7fdb2104d7d7b69274c53792f11ca957196252c3e01851"
+
+[[files]]
+file = "config/heracles/quests/theend/onk_ue_ancient_shards.json"
+hash = "32b92c251a545e3ea8bc221b7c59ce779aba8aaa4ef5aa11403abfc357280f42"
+
+[[files]]
+file = "config/heracles/quests/theend/onk_ue_bolok.json"
+hash = "b67b8d3a60693dcfcaee28ef27591b5bcdcd580f2b644b6b9f0173c576ef4dea"
+
+[[files]]
+file = "config/heracles/quests/theend/onk_ue_citrine.json"
+hash = "3b509607a09719b3536e1eb2f36507fa920619d0e413d496963cee6ca701f746"
+
+[[files]]
+file = "config/heracles/quests/theend/onk_ue_gems.json"
+hash = "025cb9568564e5617c58edad8d13c6a6a0035d5b096edc17a51d4f6123051b7b"
+
+[[files]]
+file = "config/heracles/quests/theend/onk_ue_gloopstone.json"
+hash = "9808899bcd4ebcd57ce28b8e8b4011cb46bc7921b84bb8c4f9f5981de18651d7"
+
+[[files]]
+file = "config/heracles/quests/theend/onk_ue_golem_altar.json"
+hash = "cd55aca27c0f66b15253aa364e887fd327369a03e602164ceeda443efd12c157"
+
+[[files]]
+file = "config/heracles/quests/theend/onk_ue_teleport.json"
+hash = "00f8a46e23ee15d43fa9c9cfa5984dd8096607f18f6055183ea89dde82a13ce4"
+
+[[files]]
+file = "config/heracles/quests/theend/onk_ue_wandering_pearl.json"
+hash = "34b0728b12b1a4e93021cc007a6370e0401ba836283605e1ed549ca2fe587261"
+
+[[files]]
+file = "config/heracles/quests/theend/onk_ue_warped_reef.json"
+hash = "ffc9f1051d0d393c290c054389adedd24baec81645056367483e244b707fb531"
+
+[[files]]
 file = "config/heracles/quests/theend/phantasm_find_acidburnt_abysses.json"
 hash = "0460c9c8fde9fc7ae6c9ee66970b5f5ebfcada03d6c2b84c8b0ffde60e8c9080"
 
@@ -5698,7 +5838,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "28674123030d33469dd0bdd61a313dc7fad7f59a65fe08afe34de2dd00b97516"
+hash = "3e254af7051c5726f147b3bfc745fca62a189eaa4409c20940f923f061c547f8"
 preserve = true
 
 [[files]]
@@ -5959,7 +6099,7 @@ hash = "9037e801784c5d10420d23445e1086e8ac39480bce15eef4b73d9b519a373561"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "c07c0c88a71a0567832ce7060451eca38838d147bc3fd59a3d7eaa35e253f5de"
+hash = "95c7e8f98cd33d0abe155b5bf04fab2c51e780ed4186a668ab8af143b28a7306"
 
 [[files]]
 file = "config/packforge.json"
@@ -6043,7 +6183,7 @@ hash = "a012247b58dd061928e5b69c7b2d44c3ab0fd1c3c1880e47d0260b3bacb1adb6"
 
 [[files]]
 file = "config/rsls.properties"
-hash = "8b3db4f4a3f02fe38139c2a0209c5f61adcc0e12a28f521a2f9d3d32ff0dcb96"
+hash = "00b3aef991feaced0a6c21484bcefdbcca6fae406bacd512e952bdbbde0279bd"
 
 [[files]]
 file = "config/sable-client.toml"
@@ -6555,7 +6695,7 @@ hash = "d985bfc68899c91aa642736400472f6ab876dedaaef4b8c31f38b52d48de633d"
 
 [[files]]
 file = "config/zfastnoise.mixin.properties"
-hash = "fdc30f8779ddf173485d53f93d135c7db5c48c6f45527bf1264efa2016ba6625"
+hash = "c4cd2ff7d23c7b3d900fa5927f195bc7fce85c5c849a939c93657a8106ee7db1"
 
 [[files]]
 file = "data/fabricDefaultResourcePacks.dat"
@@ -7511,7 +7651,7 @@ metafile = true
 
 [[files]]
 file = "mods/onnika_tuneup-0.1.0.jar"
-hash = "0b67e39ee1c83930ab5fd25a71e4094b7e7477e0e2c5e489a08ee0b9fb4e23cf"
+hash = "93b2051c46a0f2b8e6e01a75dfeac1beaf72aa4e08158a66db79a28acb51cf99"
 
 [[files]]
 file = "mods/overflowingbars-v21-1-1-1-21-1-neoforge.pw.toml"
@@ -8248,6 +8388,10 @@ file = "moonlight-global-datapacks/onnika_fixes/data/cataclysm_spellbooks/recipe
 hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
 
 [[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/remolders/advancement/adventure/trim_with_any_armor_pattern.json"
+hash = "c23b206522c71bdd5b297528d2ad06759240ac02d3b090cfbe4a2249ac1fb6f4"
+
+[[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/copycats/physics_block_properties/copycat_catwalk.json"
 hash = "c7729ae8b5f7f74f897e11816d50fc44c210abc6b4c647125d98a9a1cb02c586"
 
@@ -8648,6 +8792,34 @@ file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/advancement/qu
 hash = "e822193272a2d48f037f2aa85b79cd1d67cb08e72abfbc4d63d99e3009bd0aef"
 
 [[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/advancement/visit/hollowmarch/ancient_bastion.json"
+hash = "7bf670a44348c27fc96a5b760eef976b7f2bd47fbfa1baa4cd066680808d081a"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/advancement/visit/hollowmarch/cursed_mansion.json"
+hash = "dab1be3a4eec82190618eb995dcf5683452e00f8ddf98c4a9bd214eeb3c07eed"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/advancement/visit/hollowmarch/lighthouse.json"
+hash = "3ec74d214b5daa52282d716b0909cbeeb4d3a67bfee6f9b8fa7a72eddd67fe0c"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/advancement/visit/hollowmarch/palm_haven.json"
+hash = "9d732c9a38916e09d213e4f84a7296b416b6ce23d43283b9f7382e48e231f8c3"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/advancement/visit/hollowmarch/pirates_fall.json"
+hash = "f5c5d4028f593079a1949c3257d26623039083ebb1c2db4c2b7dd157faf96fb7"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/advancement/visit/hollowmarch/sultans_bazaar.json"
+hash = "c4c7e8369991a47d38aa65f9ab0da45894fb33d8c99e24a7a98fda33ef687035"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/advancement/visit/hollowmarch/twin_keep.json"
+hash = "de2570e374b374502fdd40d0b07f1694809a89217574f67f16c2fd84f65ea918"
+
+[[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_decrees/onnika/aeronaut.json"
 hash = "da8951c3ef3505771f5b43f42a5d950baa01b22ff36215c10a252e5dcdbc7396"
 
@@ -8822,6 +8994,30 @@ hash = "a5427fe58106f1294511a8afcbe6331d0bab804cc01d1777fcd634835a4eaf4b"
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/loot_table/chests/travel_supplies.json"
 hash = "c285839178ce0ca65b1725fc849a71ed282c0c97e9993a7aea0dbc30b0edfffd"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/create_compat/silver_ingot_from_crushed_blasting.json"
+hash = "b338906dbef45ac2fae4e309bcdc700baf59fe0723d898140405bdadf169eb2d"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/create_compat/silver_ingot_from_crushed_smelting.json"
+hash = "1369f2dbb3ac151799e5c01be76653ef6987189da63c828e50797b1cf89915b2"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/create_compat/tin_ingot_from_crushed_blasting.json"
+hash = "144a7b6519d635712922fcc641c9d1ec0e26a95b26f691fbff0095adac4d82fb"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/create_compat/tin_ingot_from_crushed_smelting.json"
+hash = "ecd9435ea3197de09bb920d44a87d2a0143d3ab156e4237bf6cda8ed555e0ae2"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/create_compat/washing_crushed_raw_silver.json"
+hash = "a523467138fead7463e1ed0dbc5ca9ca76a5b7e7b720649c2800278434f41d3f"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/create_compat/washing_crushed_raw_tin.json"
+hash = "c20f4a42568fd49538e5cb39b4dbf5d5674d2bbe9103efbb0f79ea5b9d1079b3"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/crushing/aether_ambrosium_ore.json"
@@ -9056,6 +9252,10 @@ file = "moonlight-global-datapacks/onnika_fixes/data/unusualend/recipe/carved_sq
 hash = "2000c896dbdf0add70247705311c8173ed50a9e9577fead3ea1afdc6d53b4d3b"
 
 [[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/unusualend/recipe/chorus_cane_cabinet_fix.json"
+hash = "aaab375cc3ac2bfb8668226c504f71b74f7481b30c7e2ab4893396033d52a24e"
+
+[[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/unusualend/recipe/chorus_juice_farming_delight.json"
 hash = "22877ecccf97951cdeda8e90f683391e24fef5216babbec26bc531b8f600f6ad"
 
@@ -9105,7 +9305,7 @@ hash = "b14a5665742a88b3bc1706dd70476b055d4f57973063c5e170024dd4a72ba09a"
 
 [[files]]
 file = "options.txt"
-hash = "f4312a3853bb92f47f201b41fb5bd3516badbf1e2757297b5f7186d894277dcb"
+hash = "f1aa32ba9c42e014fbbef8f722cb10e72de1eb67bccd351b4529beeeb7e7a198"
 preserve = true
 
 [[files]]

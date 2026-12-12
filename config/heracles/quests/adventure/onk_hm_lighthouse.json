@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "hollowmarch:pearl_of_the_depths"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Lighthouse\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Find the Lighthouse, a lighthouse out on the ocean. Bigger ones have a waystone outside.</p>"
+    ],
+    "groups": {
+      "Adventure": {
+        "position": [
+          -240,
+          412
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "onnika_fixes:visit/hollowmarch/lighthouse"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 15
+    }
+  }
+}

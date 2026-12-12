@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "simulated:gimbal_sensor"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"The Definition of \\\"Up\\\"\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Obtain and place a Gimbal Sensor to help you keep balance</p>"
+    ],
+    "groups": {
+      "Sky and Steam": {
+        "position": [
+          -240,
+          -164
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "simulated_convoluted_circumvolutions"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "simulated:the_definition_of_up"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 15
+    }
+  }
+}

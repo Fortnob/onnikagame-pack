@@ -35,10 +35,7 @@
   ],
   "tasks": {
     "task1": {
-      "type": "heracles:item",
-      "item": "travelersbackpack:standard",
-      "amount": 1,
-      "collection": "AUTOMATIC"
+      "type": "heracles:check"
     }
   },
   "rewards": {

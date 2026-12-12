@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "waystones:waystone"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"A Stop on the Way\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Airship villages, the other Integrated Villages, Deep Aether camps and the big Twilight Forest landmarks each have a waystone, so a long trip only has to be made once.</p>"
+    ],
+    "groups": {
+      "Sky and Steam": {
+        "position": [
+          -304,
+          -340
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_ss_salvage"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:check"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 20
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "aether:ambrosium_shard"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Ambrosium Fuel\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>A blaze burner takes ambrosium shards the way it takes coal. Handy when the factory is up in the Aether.</p>"
+    ],
+    "groups": {
+      "Sky and Steam": {
+        "position": [
+          -272,
+          -404
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_ss_sky_ores"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:item",
+      "item": "aether:ambrosium_shard",
+      "amount": 32,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 40
+    }
+  }
+}

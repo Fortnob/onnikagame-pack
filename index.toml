@@ -286,7 +286,7 @@ hash = "1096282a21ab701190580689026d2a82936806e119e375fd64d0b11a2d4ac846"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "ee94f3a880c875e372ad3d499623f8ee8736c6d6618c82decfce8ebc0b126fe6"
+hash = "20b512760ceb8f0a3ae7a8ce41217638f36a156524dc71f159e196ed43b669a5"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -1602,7 +1602,7 @@ hash = "ee0a62a6343886f8c93798e6507e66020f2925844057c4d116f793ae6fb3e062"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "9574bd43567ae169c710da78443253093f23d1f5829963594ae81e9671702051"
+hash = "50aba6013f973a5556f4bdca58b0dac65d14842b42e030a0e33a83e2e3ea8964"
 
 [[files]]
 file = "config/fancytabsections-client.toml"
@@ -1666,667 +1666,475 @@ hash = "02941cb74d4016b874dc5a907fd26a8c3053387ad070c2eadeaa33e45926a1bb"
 
 [[files]]
 file = "config/heracles/group_settings.json"
-hash = "11f1fe9b81b4fa85674e6b0fbd07907e1e42bca1d6f03b5b4a3490c0266dbb4e"
+hash = "9fd56ec06297718d721cdadec0579407f00f6ee84ceaae5513609b8f222dcccd"
 
 [[files]]
 file = "config/heracles/groups.txt"
-hash = "9df1eabbffcb26e032744e2236fff77e8da8cbb0a1c45d0378e85dc0a8b7e6c2"
+hash = "8ba804dacb7d96baa750cb9a58a6f61c0520c8bb74fecbf71d8c1871c14f5b49"
 
 [[files]]
 file = "config/heracles/quests/adventure/artifacts_amateur_archaeologist.json"
-hash = "e1e9b1dee9e1dc25988e4e80c9738b15013da7a7a90a199d8a5619607efa003d"
+hash = "e2b4d90b7a81358dfdc01c698e5a14d17bcdd526698fa86c05932a8aea1f8f66"
 
 [[files]]
 file = "config/heracles/quests/adventure/artifacts_chest_slayer.json"
-hash = "d1d09fe8147f06878c0fc18f15bb5ca2841aa9ebbe2bcf3255fcb7ecac863517"
+hash = "4a4ad4c6f270f8d1e5bf307740705965aaf45fe23d0b5cd4309d39c16f3c6bec"
 
 [[files]]
 file = "config/heracles/quests/adventure/betterarcheology_all_fossils_found.json"
-hash = "98232ba031dbcd1bfb23f5923910468a862c3ae93066e508cdf58b56914416a9"
+hash = "3788db2bf5352ba4451845d9622f28a39c6fd3636d82d6df5ad745c688238fa8"
 
 [[files]]
 file = "config/heracles/quests/adventure/betterarcheology_artifact_shards.json"
-hash = "5ec6bb94f5cb660ab2a6cc451c6574757b05e12b434ccb86f1e2b082c5bcb549"
+hash = "5ea97790f5600069e99982dc2ad4674334ddf801b248ac05b1603421a2e139a2"
 
 [[files]]
 file = "config/heracles/quests/adventure/betterarcheology_fossil_found.json"
-hash = "126105796c3e40a621dae418fec58933042fb03d2a0f8473ca186301b64c2252"
+hash = "ca047bb363f4206683a1c86ad74e075b12542e09170e315ec44301c4577206c6"
 
 [[files]]
 file = "config/heracles/quests/adventure/betterarcheology_loot_vase_broken.json"
-hash = "3b8fb258424fcf66395c7d451c5c45de9f00627cda8ef184dc5233a8fd76682f"
+hash = "38f89bcd6631610fe7b8535223321134ef684a9da312a2d4468b3a6b0e2881f9"
 
 [[files]]
 file = "config/heracles/quests/adventure/betterarcheology_unidentified_artifact.json"
-hash = "b50f1464ea3f943cd1de01b8236e6fbf0dab0625f362a2df73e65c544234a2c6"
+hash = "32dd68eb837f1304b6c2a228b97c12a175598f7b2cd659f2b3c335e66e7d3d87"
 
 [[files]]
 file = "config/heracles/quests/adventure/betterdeserttemples_temple_clear.json"
-hash = "cddb4d7fd8979b8b0fdeaeed21d267814051d43655c919ceea3d3d3ea9caf1e3"
+hash = "5c37712acb2482fed52cf90045792d908e88a04247160949c01c803e4336b5b8"
 
 [[files]]
 file = "config/heracles/quests/adventure/betterdeserttemples_temple_entry.json"
-hash = "1a21b236ccf91f69e1dd04babc21d4e874377b18300932a1e33a1020bc952ab4"
+hash = "39715e654ae5fa1a3ff5795e69bc02d1f24be0850e4803ac84a00d5477cac4e7"
 
 [[files]]
 file = "config/heracles/quests/adventure/betterdungeons_all_dungeons.json"
-hash = "d2b63ed363c07d417b8d89a152e568376766a56b1a07c5de0fbf4d93f5b078ac"
+hash = "69f820df9c42b5704e8dbbfaace4363d519ae89ce532ecc056f0c98028135096"
 
 [[files]]
 file = "config/heracles/quests/adventure/betterdungeons_skeleton_dungeon.json"
-hash = "e233b57300517fc85c7dc4d5031ebda13d9bf787769c24fbea051018287f89d2"
+hash = "f671a26944000ec3303f4d531d391b91df23ca02a8ef148b6ebf92d9cd6bfa6d"
 
 [[files]]
 file = "config/heracles/quests/adventure/betterdungeons_small_dungeon.json"
-hash = "c94ed74192fc381978f6d2f47272abdab655b7aed3727e78cebb78a45aeb7d36"
+hash = "65d497584546e6b092cead9c19aa851f2d4016287708a4ba238f87cd7fd8073a"
 
 [[files]]
 file = "config/heracles/quests/adventure/betterdungeons_spider_dungeon.json"
-hash = "c475ddc3cb91ac077a0b8a86ab0dd247c69d572d8dd09a8934ab9502c4eed18c"
+hash = "f094d157ada5c5187d99c6d858f4328dfd45bb52a05bf0074dd54cf4d517a6b1"
 
 [[files]]
 file = "config/heracles/quests/adventure/betterdungeons_zombie_dungeon.json"
-hash = "999cb102fe65ad7a59945f808d258fadfd8f38bf8f94361d8fe3101f8496d657"
+hash = "8b55ae79db13089b2f0141b870611042859be69aa2c91ac909d4eedb74750cab"
 
 [[files]]
 file = "config/heracles/quests/adventure/bountiful_bountiful_bounty_complete.json"
-hash = "20731e0a80e2794125fda8eaac13108d594a11b852c9ff9b5940d43c5c45ed07"
+hash = "e168dd11cfbef979e55e712162301facc4ab300ef40757d72590f358d3949be4"
 
 [[files]]
 file = "config/heracles/quests/adventure/bountiful_bountiful_bounty_taken.json"
-hash = "2ffb4827c66c84e6d3873192083a86cbc8e0d79995fb09243567114c084bc375"
+hash = "a813da93f83ab76f8acd1c19ed29215860c50a08740ab2c89590063671eeb5e8"
 
 [[files]]
 file = "config/heracles/quests/adventure/bountiful_bountiful_fetch_quest.json"
-hash = "664c22d28f7941ab0907dc25b5ed13696e47b1a48584ae6d0a44203d26a797c0"
+hash = "8b7f3d18f7363b247d06948e2489b5467f45ad0056df46790bc702f8c3b5582e"
 
 [[files]]
 file = "config/heracles/quests/adventure/bountiful_bountiful_ninety_five_theses.json"
-hash = "728784a1b6c0d99b39762cd57d12d2c50e739461163def15981fa460b39ba8d7"
+hash = "c5b8a1a4955cda56b17ec1d4dcb9f7c6f627d1e7c1e25a852af64b7671bd718c"
 
 [[files]]
 file = "config/heracles/quests/adventure/bountiful_bountiful_printing_press.json"
-hash = "7938faf54c6672b4e5adf029b204bc8fea6f646f2eeba9250a201724491ff59f"
+hash = "bdfca57d037af6e967bb60f259292d7785c417b75f6f00688b61162c8c4a0985"
 
 [[files]]
 file = "config/heracles/quests/adventure/bountiful_bountiful_procrastinator.json"
-hash = "d430ca4404b25745d496baefacce4f4cf11e5826fb7c04cca4e2aa1159c846b2"
+hash = "cbd80999b1560b0a10f1b65b2fbd94b3bf59602ca1be2d2ed1e1ff387000e4e7"
 
 [[files]]
 file = "config/heracles/quests/adventure/bountiful_bountiful_rush_order.json"
-hash = "725899867ad70a1f21d5814ca358db5c6260db875b3b49badbed5f658e631903"
+hash = "5208186595e9398700e8c3f953670cce42bc46538c37e86339d50e919356368b"
 
 [[files]]
 file = "config/heracles/quests/adventure/bountiful_bountiful_town_crier.json"
-hash = "2fa0a6dc112e2dd7cff21cb5e2b0a69117e466f915584ab7d4c4a9c64a487a6e"
+hash = "fd013bdb66800a40c3aefe9987dbe48eada0d50eb066edda885e5bafacbdd154"
 
 [[files]]
 file = "config/heracles/quests/adventure/idas_ancient_mines.json"
-hash = "45c294d44e8678b0acea41733466c7b978a39a327d32d832be1b5724897b47ec"
+hash = "d802e136fc13d523736cc8cc208c652074d62cc32992ac28875982bf3c029011"
 
 [[files]]
 file = "config/heracles/quests/adventure/idas_apothecary_abode.json"
-hash = "ffde44247afb0a51675128bf91441909c102f13af104cbb37da52a4441bf9422"
-
-[[files]]
-file = "config/heracles/quests/adventure/idas_archmages_tower.json"
-hash = "650d5f8d4952c31ec672b9973344efad048143a34f8be27c31dd37b5c0031d06"
+hash = "4ec2606ccd4f96624a032b22de41a93e899294c4a45c301accb9efdc41da5297"
 
 [[files]]
 file = "config/heracles/quests/adventure/idas_bearclaw_inn.json"
-hash = "95998b385a7e82f5f9ad44e89ca5fb7de09f801ba0289b38a4e5987c22b4e739"
+hash = "2bb0d3ec3b2ef303c5e64c62caf7299cd17cee72cbd0fbda1689d81b641c61a9"
 
 [[files]]
 file = "config/heracles/quests/adventure/idas_castle.json"
-hash = "0c7bebf97f709f11b8510e5432e6c12bf25933fff2fe11363d6c39be96ab7c39"
+hash = "4f4a22482368eb4afd069dbae8b47c0a18ba2788cc526acb81313b5ef596115f"
 
 [[files]]
 file = "config/heracles/quests/adventure/idas_desert_pyramid.json"
-hash = "25b121b57defbe934b1e2817f99756c974d03149a4366735cf11e7850fe8c02b"
-
-[[files]]
-file = "config/heracles/quests/adventure/idas_dread_citadel.json"
-hash = "cde66bb7484ecd4a03f5b53bdb2fc9cc48608684dd6f31784136d867f9267ddd"
+hash = "ef4ebfa8f8d6812d0985637efa5fe83ee62c611ceb944131466dab770e110660"
 
 [[files]]
 file = "config/heracles/quests/adventure/idas_enchantingtower.json"
-hash = "43e01b7d8e6a843205db28a72268c95497029c9ba4ab07fa23421aa63aad8673"
+hash = "9fd8b1037add63808164a373e57923ba82f1cea2295aac6ae2fdb17089f43ee2"
 
 [[files]]
 file = "config/heracles/quests/adventure/idas_fishermans_lodge.json"
-hash = "dc3689b714a8421729c27a4fe6547b3d1b91860b09e903405ec175ce7a75b9ad"
+hash = "abba699f8ce9e9186a5d6f45477fab32d3074648d6aafb7e9edfeaeb3cb275a7"
 
 [[files]]
 file = "config/heracles/quests/adventure/idas_hunters_cabin.json"
-hash = "0f88686c5b190a92c8e9ef3bf6dd1661614bb49789da750fd6343b21c2d64ed7"
+hash = "4b78655029ddcc5f3bc0484205ca8e08c80a682193fa275aafc1abd93d5b0831"
 
 [[files]]
 file = "config/heracles/quests/adventure/idas_labyrinth.json"
-hash = "2094a423343024e54b722ac26c5223dfcce6931871f584bc29fc62049e3b9c7b"
+hash = "b41f6d9b6c18a054d88012f816de7ede6065ffbf89d5008150666fb1713d5d54"
 
 [[files]]
 file = "config/heracles/quests/adventure/idas_necromancers_spire.json"
-hash = "6b0a69399494e82f4e310e00baca8780984cb97037b962e9804920c7964b6180"
+hash = "2ddf2a676254b057cb8b5c2135958c61b0f15a08a507dcdf2b4f0a6c4ead0b46"
 
 [[files]]
 file = "config/heracles/quests/adventure/idas_nexus.json"
-hash = "51630f7eec20080e80ec21aa7e6f7c72fa58e4c9a80a67d9162d1d3e9f1bd3da"
+hash = "f2249a6dcc689e3328dc56a19b6caa3687deabd04dcf9a1db35a75461662c74d"
 
 [[files]]
 file = "config/heracles/quests/adventure/idas_pillager_fortress.json"
-hash = "8871112e3a411e1e81594055fa44a2370ed128582e2c8613946f18d01194bb1a"
+hash = "82d7c8378081f8ac14f6dfd1de61242a91acdd496dee7d3fd1de4bb551716eec"
 
 [[files]]
 file = "config/heracles/quests/adventure/idas_pumpkin_cafe.json"
-hash = "2973803ccbec05fce5ab97e793b1b3c7008b5203bdd56897b58e17fb8bdc6591"
+hash = "9534f3066ce770cd7803594d806d42650d96d2ffa13655938db97fe79793efd8"
 
 [[files]]
 file = "config/heracles/quests/adventure/idas_redhorn_guild.json"
-hash = "04bd55530614d36672daeae0c7fa89cea38c004592fe3756c520109fb1a0bcef"
+hash = "8ec02f4953713829ee6d73b09888feddc7bf42e4bb035ba1afd9f22cb2578a1a"
 
 [[files]]
 file = "config/heracles/quests/adventure/idas_ruins_of_the_deep.json"
-hash = "22fcd4139f303d733835f804a56c4f45763233233fe4b956294caf7aaf93f55e"
+hash = "42201012b0ea04500960d556e929b4d20c76808eb2230439edc7870ce2d2b170"
 
 [[files]]
 file = "config/heracles/quests/adventure/idas_sunken_ship.json"
-hash = "b634b20ce699d5dafe9d8a892ceaf8a011d58810ee8725aaf52ef0f4c7ebe822"
+hash = "0666f56ad29c1232194e723f9ab8b0370ac0ce044dc8be46349d5bd928275ce5"
 
 [[files]]
 file = "config/heracles/quests/adventure/idas_tinkers_citadel.json"
-hash = "23134bc7aff0557d9b74887ccfc7e29515a2e2cd8529be6151dde51fa831eef2"
+hash = "bfb25fdd5f9f61f6885c8ca7c10c60c5b18aa492095e430aac2ce4b9351add13"
 
 [[files]]
 file = "config/heracles/quests/adventure/idas_tinkers_workshop.json"
-hash = "7648e79e6965e4528d33bd4edc38fa0173d764d037e04e2494c355133efec202"
+hash = "babef9153c17d6108a073832ad8d30d5a13529353263b63fe944a6613d5f2cb1"
 
 [[files]]
 file = "config/heracles/quests/adventure/idas_winter_wagon.json"
-hash = "d3cd881abaa2c76785d355c7e7ac39f782da988ab35dbd406e906591f469ffab"
+hash = "0d3c689353ffb47d7ca2e6554424e45fdc75407828a74ef2b3fe26942a6a9709"
 
 [[files]]
 file = "config/heracles/quests/adventure/idas_witches_treestump.json"
-hash = "250a61b2923f38aab4c75ed70e34481423d0d82a94913070738e1ac42c5ed688"
+hash = "18d783486272f29490b54386e9bdd03d8cd9c4b16ccd56949f16ec60dcd12308"
 
 [[files]]
 file = "config/heracles/quests/adventure/idas_wizardtower.json"
-hash = "e8e1a26758d248bddc429c9aa4ea2f109b87a17e7b6896e777c585ddb26b74f4"
+hash = "749b5157a63d2851deff44af2287a77de8d88e40face594bf7c191adf9799fb0"
 
 [[files]]
 file = "config/heracles/quests/adventure/integrated_villages_airship_village.json"
-hash = "e3f3d94f1329021b1be25cf4cdabf25eb2e27a8be9dc0d3d887c3106569d7071"
+hash = "eccf3638cd65fdaf2289cb0dac74ccd099ffdda8335875fbc6c0b01fac1b2c51"
 
 [[files]]
 file = "config/heracles/quests/adventure/integrated_villages_cabin_village.json"
-hash = "60ef2499ed1b80fbd598df2a8679db6b7b76b57a97cc643f727c2f4c5314773a"
+hash = "2893030b170c235ed41f281d63203692010bcf6721153be9c4df170ef87fc115"
 
 [[files]]
 file = "config/heracles/quests/adventure/integrated_villages_clockwork_village.json"
-hash = "d9771cc3bcded81b13de3b1dfb9243d0af6563f39ab076edbc1016b93d567037"
+hash = "7d5e2cd90d81ca918babbaeea825e2539e46b010b7de5318c1f3de136453fcb6"
 
 [[files]]
 file = "config/heracles/quests/adventure/integrated_villages_integrated_villages_root.json"
-hash = "aed0f3ed529d0985c17b7799ada676b55e3e52a04bb7e57767b6904f34965c28"
+hash = "170ac039eb360089036bee62d3d47132d4d9f5942204769d93c96eed0cf59867"
 
 [[files]]
 file = "config/heracles/quests/adventure/integrated_villages_kutcha_village.json"
-hash = "69f6eb4e993731b7fb653df9d4453bfa5f7a082d91cf5ff4077694d975e26f25"
+hash = "c91891c84da9e3bca1c136fbd008c36ed0821bd9f7990c4471343194a6c83ed3"
 
 [[files]]
 file = "config/heracles/quests/adventure/integrated_villages_mangrove_village.json"
-hash = "74b1025c3d0a17ed5b55c865721601da75b9422029c7da8216805ed550f17d58"
+hash = "0dfd15867ff709c224ca9123e3c302c2eda9a020d810240ad5a93559201b06ca"
 
 [[files]]
 file = "config/heracles/quests/adventure/integrated_villages_marketstead_village.json"
-hash = "67e3469f07a59b59b38abeec1b30f045d5ff1116d3beb75c029f9e35ed29c220"
+hash = "96967186ddd1a8f74b966a681448a240b432c14a02f7ce7966f44768a27a18f0"
 
 [[files]]
 file = "config/heracles/quests/adventure/integrated_villages_mediterranean_village.json"
-hash = "9c22e6b9eb775a71105061baf211d3498cb53d5467d142ee0b03955f4ae4afdb"
+hash = "cfc841afb77a9d26e631ce8a35d298238a3a1079a1924afe5b4927507738c11b"
 
 [[files]]
 file = "config/heracles/quests/adventure/integrated_villages_minka_village.json"
-hash = "e7382faa41663c9a09a9c099d2a4169ca71377416aabe91b7efa335e40507b6b"
+hash = "aef36d1c583e6fd1492c8f39da5ef283824e9b099f2cc446e1f0632727571df2"
 
 [[files]]
 file = "config/heracles/quests/adventure/integrated_villages_mossy_mounds.json"
-hash = "392a0f5b75f18303662ca4786a094aec2ea97cbe2ae416b115f864286f823423"
+hash = "eb3aaebc18d76347fe475972444e55e969693ad5e44e189efdeffdc85102db6c"
 
 [[files]]
 file = "config/heracles/quests/adventure/integrated_villages_oasis_village.json"
-hash = "e693ba1494350d4055593719955e729c2aba66b27e90a9d733c23e2fd1645e8a"
+hash = "d36255ecaf143b49b8d7422b74e83db1ff18b2744f88786f8f1bc664d87f6466"
 
 [[files]]
 file = "config/heracles/quests/adventure/integrated_villages_pirate_village.json"
-hash = "6cade51111b4944d543c9b127607befdcb96d87d96bd9f85b1a00caa26cb446e"
+hash = "5cb81f845f97b865748c5707ed332329da1894676798233dabfb1b0d94e0582b"
 
 [[files]]
 file = "config/heracles/quests/adventure/integrated_villages_swamp_village.json"
-hash = "a460f4a4d4d401f7dddd1cc218c5c3944325e036547731eccdefae1d9ea18e51"
+hash = "d5c208490e4a7170a0bfc7bfc7c063845018ac08e43d82100931248a79e9fcb0"
 
 [[files]]
 file = "config/heracles/quests/adventure/integrated_villages_tavern_village.json"
-hash = "7d4a75db066de48d4bbd62038605381f9f3b72e1b38df326702ba23a8b13a419"
-
-[[files]]
-file = "config/heracles/quests/adventure/lootr_100loot.json"
-hash = "5fb7842f9ddcbd7d397cdc3947a8a1e297a37f126e75c406aed192b23f5c526d"
-
-[[files]]
-file = "config/heracles/quests/adventure/lootr_10loot.json"
-hash = "9945f1435365cab54f37ce7aa42855b4de9295107864080c712d0c9d393c3ec8"
-
-[[files]]
-file = "config/heracles/quests/adventure/lootr_1barrel.json"
-hash = "b3d8e23b9b179c83964eecddda9be2c830f47531db5b8da788b619cd4ff0b641"
-
-[[files]]
-file = "config/heracles/quests/adventure/lootr_1cart.json"
-hash = "83525ff17f3210314501cb3b64e4caafc0bcef1b747f90408b3674f133713534"
-
-[[files]]
-file = "config/heracles/quests/adventure/lootr_1chest.json"
-hash = "18805158535f1ea051ec9ae9a06289374058c830a9712da0edb3af332629db94"
-
-[[files]]
-file = "config/heracles/quests/adventure/lootr_1frame.json"
-hash = "f56eae870b53fa8c9be4f6cc79fefa5819ac38259ad3141d026d4cc7dee2cbe0"
-
-[[files]]
-file = "config/heracles/quests/adventure/lootr_1shulker.json"
-hash = "afb04c77094c219239949ed770ab7293a91e9535b21ba261c6c9ce89fe2243b2"
-
-[[files]]
-file = "config/heracles/quests/adventure/lootr_25loot.json"
-hash = "3b1130d7937ef65e492e0289f9d20b7c02f81c18d2b6da37e580f6aa4f7f07b5"
-
-[[files]]
-file = "config/heracles/quests/adventure/lootr_50loot.json"
-hash = "6a231643b8b176cee4d21f2ee7600dbbffb20948f5ad1e5a66b2bc501e37ec49"
-
-[[files]]
-file = "config/heracles/quests/adventure/lootr_all_gravel.json"
-hash = "1bf1ee438e9ac9d0636831be464a71a2d1f1600e3c81f6b3d8553b6f6dfd9663"
-
-[[files]]
-file = "config/heracles/quests/adventure/lootr_archaeologist.json"
-hash = "be4f6f814fb2e2f6331a4585abfed6a3b9bea7cbc6d0f58b82b7fe6e65e884dd"
-
-[[files]]
-file = "config/heracles/quests/adventure/lootr_pot_opened.json"
-hash = "26571788adcad820f2a235b63b93319d9d6e261afbb9a53543409728ade852a7"
-
-[[files]]
-file = "config/heracles/quests/adventure/lootr_root.json"
-hash = "8ab32a113622c3293efd49b33b275987db82e07f7042bc3fdb1f247aeea8de7a"
+hash = "2ed479fde215794c16743859c001e8a011bf751e0b8953e12ea43980bef5fc71"
 
 [[files]]
 file = "config/heracles/quests/adventure/minecraft_adventure_adventuring_time.json"
-hash = "6090df4c822d0d42934f1cddafb88180324b276889c38e16b70007399758ca2c"
+hash = "7d5de6b07b830d44b163568e128da3332fbbe040d1d47e2e1dba242096b69e7e"
 
 [[files]]
 file = "config/heracles/quests/adventure/minecraft_adventure_avoid_vibration.json"
-hash = "7950ed19d8b339075ff64733d6f0fc0f75c0461fdab159f72758e9f868260520"
+hash = "98ecd8c7397473142189b9d85134e4608449c3c01e464e516ac1be5988bc6a19"
 
 [[files]]
 file = "config/heracles/quests/adventure/minecraft_adventure_blowback.json"
-hash = "486ba16f3a66110ec6017b7d165dfc14e10c59d62a84803798c233c0fff5d22b"
+hash = "bf05bbdb9c68b9cbdd6440758482b654ae862c43c0d3bc048b9d04376bd051d2"
 
 [[files]]
 file = "config/heracles/quests/adventure/minecraft_adventure_brush_armadillo.json"
-hash = "58c17abe5badb3311cc37dffd1b023ee3e6d2b204e326c00ef725258ce32bc13"
+hash = "237bfd37dbd3bf064ac17bc154f2fed1d1f18159cfd585a36766a9c0fdb092f8"
 
 [[files]]
 file = "config/heracles/quests/adventure/minecraft_adventure_bullseye.json"
-hash = "c81fae9bde92e15905c7e7c8afc418f1ba4748bc38a7696449718b5fc17b8ed6"
+hash = "ad97bc171a98dabf11d7e1f191ea0dc9407bef43e133dc6e65a0988774ed7932"
 
 [[files]]
 file = "config/heracles/quests/adventure/minecraft_adventure_craft_decorated_pot_using_only_sherds.json"
-hash = "46f67aa159f37e195e12616b1f2ca71e6989e4e93fc6d957685c713de6b1193b"
+hash = "e5c4e13d0a8e01582b2c5ad5f37abd7a13437c5666be3329eccfb9b055a2b462"
 
 [[files]]
 file = "config/heracles/quests/adventure/minecraft_adventure_crafters_crafting_crafters.json"
-hash = "1ca7b76799926e04c1eea9a16a50956e68f431df9af1fdb893b583e075a92bfb"
+hash = "b7a0e028a3b438edaec7cb59059adcd89f9b7484fe330dcc8626e92828c052e5"
 
 [[files]]
 file = "config/heracles/quests/adventure/minecraft_adventure_fall_from_world_height.json"
-hash = "bce63d63d594533646f8d025c4f16ea1d602ff9679d9debee6bb838de6d5724b"
+hash = "8807395891d7838df318523a329ddfe5bebeed9539870ef63f3a2be8d1304546"
 
 [[files]]
 file = "config/heracles/quests/adventure/minecraft_adventure_heart_transplanter.json"
-hash = "7bb1540e7ce06322cd85f890ea88cd0164b78b7b3180dbe58d50106aa33fe78d"
+hash = "f94cbfd73319588085955b428eb4051b303deb90d010b4dcc892a944ad0be830"
 
 [[files]]
 file = "config/heracles/quests/adventure/minecraft_adventure_honey_block_slide.json"
-hash = "46ca92e5726f8bc9c82d76fbb46aee02440b84deb1ef0e5f7e06edee3638021f"
+hash = "3c7680599fabb5eb1a772ee3aec25cf1464a2dd2eec0937b67eb2256fbb4719b"
 
 [[files]]
 file = "config/heracles/quests/adventure/minecraft_adventure_kill_a_mob.json"
-hash = "8d2f7f843da12d0350513975a8cf95427cabcce2ff4b20fcadfe7d73105c633e"
+hash = "a73167f542cd68f81e791e10371d0f08f03de716df66e4721266ee7e8d524f5c"
 
 [[files]]
 file = "config/heracles/quests/adventure/minecraft_adventure_kill_all_mobs.json"
-hash = "cb22b4ad1ea3e47d3a5df971c76ad9e6acb3dd1e6aa5e27bfd0147997cdc889d"
+hash = "1db86304b574a37fb6b721a7dc3202c036ad7fbd28ffc318108dd8136abd7a4c"
 
 [[files]]
 file = "config/heracles/quests/adventure/minecraft_adventure_kill_mob_near_sculk_catalyst.json"
-hash = "dd2c03db295956d7bd2f63db3c20595e4ee76e4f9624c511cc92d83f039adfee"
+hash = "978ed1d69ea9c6ba61b6248d21d4495fe377a82df8c9ce99924d89271b92537e"
 
 [[files]]
 file = "config/heracles/quests/adventure/minecraft_adventure_lighten_up.json"
-hash = "a09cfc78d41b6a93824569c3b0af5de5a3da187f7393288bd0c5c1655a77bc42"
+hash = "02e2667831a8544569138c02f43617785122cddde95499066931e5ba0601962e"
 
 [[files]]
 file = "config/heracles/quests/adventure/minecraft_adventure_lightning_rod_with_villager_no_fire.json"
-hash = "973f09855e0ecc2c3d34d6fc266a15a387ec4999fd7df6bb3c1c4e2e78fd6411"
+hash = "9c20bc66935760aec00afa2b7b5801a0cc561c3c88f58ebf2fdfe94b63fce004"
 
 [[files]]
 file = "config/heracles/quests/adventure/minecraft_adventure_minecraft_trials_edition.json"
-hash = "a915c639d4c773584bede80081185202e4eec084b06ce38aac06f877356c237a"
+hash = "94ecf370db7c805cf2da28973648e3c287c0b52bdd3581fff9239cd3306f82e4"
 
 [[files]]
 file = "config/heracles/quests/adventure/minecraft_adventure_ol_betsy.json"
-hash = "5cfd8d0bbd1bec6015a284e34c6c2864e3dca0d9fa3ea80b05c60412ce365e93"
+hash = "f3c0dd6605d20b2ee5b0e14b7c33b23f514568e1691d7ecd0d334c3170895b01"
 
 [[files]]
 file = "config/heracles/quests/adventure/minecraft_adventure_overoverkill.json"
-hash = "d2b453432506be736a2277e7fb10753c6c656023c6e1930c8c921c9833e51390"
+hash = "e759544385cc720da2cfb02cd958a4a063f953b1c15a59bb2b604bf4bfebaa43"
 
 [[files]]
 file = "config/heracles/quests/adventure/minecraft_adventure_play_jukebox_in_meadows.json"
-hash = "0be14f7d4aaafda2e70645f266e49058d462312f1ddc8b1d86fcc6ecbf20af04"
+hash = "92b2b4207ab7658879cd1bd1b6bbfd7d5e2b434f088f1a0b5ec5f3984a0f9e41"
 
 [[files]]
 file = "config/heracles/quests/adventure/minecraft_adventure_read_power_of_chiseled_bookshelf.json"
-hash = "8ca18d6ff2a347a4d673afc78db9160d48abc7f3a0d63e74bad1b5d5e2923c56"
+hash = "a4c1676344f3f795739a2263ac0006b7195fd869124c30a61d2e3e7fba380e70"
 
 [[files]]
 file = "config/heracles/quests/adventure/minecraft_adventure_revaulting.json"
-hash = "f47e5c82b17109fbad4ba77d07ffe15b2541c3b6ca6a0ba207f6d722907916d0"
+hash = "bcefca7da4376c4ceb3dcf4dcf64c8a42ff01f5924a9290771db35ee5ea649fd"
 
 [[files]]
 file = "config/heracles/quests/adventure/minecraft_adventure_root.json"
-hash = "ee49efa538ef8b5b956cffbdaeb357553155f3593dbf7802bfdd49864c9739b1"
+hash = "1ecc7b43e8b5d5351505fef0a054e2e9d7f5734fd8f5216a7334647ecaeecb30"
 
 [[files]]
 file = "config/heracles/quests/adventure/minecraft_adventure_salvage_sherd.json"
-hash = "25ca19bbcd07c15b01e8bf7ba147b3ab3d5e978dc30df1aae10d6d2d1a9d27dc"
+hash = "6876c96d6c9a3e57295a869f365a624e3a4bb17febd3cdadb80602e7fe33ec96"
 
 [[files]]
 file = "config/heracles/quests/adventure/minecraft_adventure_shoot_arrow.json"
-hash = "8a8d482ec765d70dae15b3ee44a724b308e6037eb0472e9cef37db51840b9007"
+hash = "58d197fe327e2ecde44663079b4cdfab55415e0af42b08f838ef1d7194730ed3"
 
 [[files]]
 file = "config/heracles/quests/adventure/minecraft_adventure_sleep_in_bed.json"
-hash = "ea365d39919b5d242aedc63170b97db9ba1c72765cb3abb17f85c02a251d93e6"
+hash = "f95819429bd9047795d338fd3750f947354ae0dd2eddbb5a590dad78939ee8ca"
 
 [[files]]
 file = "config/heracles/quests/adventure/minecraft_adventure_sniper_duel.json"
-hash = "2fe01fb663cbd61abedbb0a1b775b45f52138ae9dbd61577ca433ebbf4a4595b"
+hash = "06b891b23a3213756c9121059eb1e555be471999820a509d556d579d9362867e"
 
 [[files]]
 file = "config/heracles/quests/adventure/minecraft_adventure_spear_many_mobs.json"
-hash = "5910ce57065398789f7fdbe34352739db4a409c40820adc0230b099590fe67d8"
+hash = "0a6de8cc4b31cd6a6c414b51a1e6de96fe91b32a793bd47586bc44fc9a35cfb2"
 
 [[files]]
 file = "config/heracles/quests/adventure/minecraft_adventure_spyglass_at_dragon.json"
-hash = "65a4ced8c8fbafac8e111780580bc91ec9f16848e30022cef03d9e2e086d4361"
+hash = "f4c7eca8d1fa0412c899797f71a08a3ca253a33f12988bd57c30a420a3f0d85d"
 
 [[files]]
 file = "config/heracles/quests/adventure/minecraft_adventure_spyglass_at_ghast.json"
-hash = "0ab0d33de07d3a4d6aafd328169c95e9868b9cf284092d3c46b74231228b5ecf"
+hash = "fc7bd9a82fde0aedfa957b795944031d56d12e26f43c988482c9e56b1019fd08"
 
 [[files]]
 file = "config/heracles/quests/adventure/minecraft_adventure_spyglass_at_parrot.json"
-hash = "6728b5c49dcb263b987585b14d538d3b100fe070099468886b7b6e040be22383"
+hash = "9065fbfd2cbd077f2975974bafae29fcb99ba7a4e0040704421a41d43738dcdf"
 
 [[files]]
 file = "config/heracles/quests/adventure/minecraft_adventure_summon_iron_golem.json"
-hash = "d6f7eebd4e3e878f718fbc18cdf2c6cfb9822feb9be8ad8cb677930671275d25"
+hash = "572671e705719eb5dcbdf15bd48b715b45d9bdc588a6dd3bb8b0945c60584a35"
 
 [[files]]
 file = "config/heracles/quests/adventure/minecraft_adventure_throw_trident.json"
-hash = "f2122d98ab6eb359548e1cf30053c750b8ace03693639bd93ad44e693f5f5c30"
+hash = "7bee98bd61dcc67506d9691caaf949feecc8c9a212511e89f8a26fa15a64d417"
 
 [[files]]
 file = "config/heracles/quests/adventure/minecraft_adventure_totem_of_undying.json"
-hash = "0acaae5e4b864c75c5c5cefa6d636ca730e6fdde995820884e8e8d9f6f241921"
+hash = "10f0b064cd27489294f715d66fc421b8c0ed56f2d67b40b297b337b4a1faa36d"
 
 [[files]]
 file = "config/heracles/quests/adventure/minecraft_adventure_trade.json"
-hash = "c454705a4dfcc7ba79f3720b6b15b2d7e5a84dee9767ee5454f14b82900845f5"
+hash = "5e14cc280f369ca442b6f5dce8adfd0cfe1510eacf717994515c8306e9b48845"
 
 [[files]]
 file = "config/heracles/quests/adventure/minecraft_adventure_trade_at_world_height.json"
-hash = "968e6dd7be5caf36d8a476eebc65677dc3da7809d08c06ebc72454d7e97511b4"
+hash = "c64ba514aa8446054dce015b55371d47449ecddb30391d3f759cb44702176ae7"
 
 [[files]]
 file = "config/heracles/quests/adventure/minecraft_adventure_trim_with_all_exclusive_armor_patterns.json"
-hash = "d1880e626380b01e32c72768cc6a86aa95e5c35e6c4058a132bf94593756438d"
+hash = "5956d3d1243924dfbdf750280554502105acbe4e28ffcc8f63022df05650e869"
 
 [[files]]
 file = "config/heracles/quests/adventure/minecraft_adventure_trim_with_any_armor_pattern.json"
-hash = "3d33e3b2b2802f3a775769ebcd355e77382d1681de4dc6f07df7a427fa6b8118"
+hash = "fd7521c111631d845b0094ae77c51a19a33514123516f3b64044d57ce5a888f7"
 
 [[files]]
 file = "config/heracles/quests/adventure/minecraft_adventure_two_birds_one_arrow.json"
-hash = "d6ec7e0de23c90ca811652616fc8e8830b5fd4d494e4f8d9a84f7c6d99dfd28c"
+hash = "7e2428b23f595b4b28641b8c6d091ed7a3ae343172b3b76083cfe74bfb6386be"
 
 [[files]]
 file = "config/heracles/quests/adventure/minecraft_adventure_under_lock_and_key.json"
-hash = "e649991182e0678583b9b1bc28a4316481cfe2cf767eeead9ca7bf7f0b92117a"
+hash = "ef82d9de0341875858b4ade6b3a493c47af83870d91efa6261974da4986fad58"
 
 [[files]]
 file = "config/heracles/quests/adventure/minecraft_adventure_very_very_frightening.json"
-hash = "0ba864edc8f62847fce3c485fa1eff1491a5d8925d19e3ba4db5ae0bc091e522"
+hash = "286bbc1f6c419506330070899ee77d6cc99a6e86da13ac594e6753617e779dbd"
 
 [[files]]
 file = "config/heracles/quests/adventure/minecraft_adventure_walk_on_powder_snow_with_leather_boots.json"
-hash = "167f11cf9a895a5d6261d2133b27a9bb7e9242e5ae0040ed57bba668706c7d6a"
+hash = "f7c82e1d74599f503e9a3b1e0976de4afb3657bdbf84ec7faee682216fdc3ce0"
 
 [[files]]
 file = "config/heracles/quests/adventure/minecraft_adventure_who_needs_rockets.json"
-hash = "2fecb607df978cf5e65a8cd43905a88fd16adf3a65fc9bb801911ccc7a365adf"
+hash = "730bcedd04a1f273d5a7deb4c30de5ee9fe81491ef35412c4107d92860047cc6"
 
 [[files]]
 file = "config/heracles/quests/adventure/minecraft_adventure_whos_the_pillager_now.json"
-hash = "e73a6fa63abbaee9759d00263b114ae6c8868d60c15f7b9c10a1ba808ea33050"
+hash = "6640b3bf8ee192b05554d2a33a361a0959c0dd7b826ee09574b448a5ba476946"
 
 [[files]]
 file = "config/heracles/quests/adventure/onk_artifact.json"
-hash = "8eff8c4d2481bad005051d0afdb9b73f58db819a1a47b815bcfcf33e550fb6fd"
+hash = "5ed258743e057bea8f57c3f0eed65b209f97fa8aa7eee07fcd64bdde61fbbc83"
 
 [[files]]
 file = "config/heracles/quests/adventure/onk_relics.json"
-hash = "2f14ead7a6790720b0cd2025551b59c008f25e2348fd37c9d5c1b859a20d3071"
+hash = "7f05e70d4cbd0e0e0d1252cc51c08a43c0ca7df26e86fdfb02d5f39cbb865aea"
 
 [[files]]
 file = "config/heracles/quests/adventure/realmrpg_balloons_lost_in_transit.json"
-hash = "8907c5f4d785695b884201926af85f65194ab7a45e6c8b26b4be4a3c8b888ca7"
+hash = "57981b477e650906c9f1852f315372a43fe00a1a6875082403cf02e9341e260d"
 
 [[files]]
 file = "config/heracles/quests/adventure/realmrpg_balloons_one_in_a_million.json"
-hash = "4854d052965d035146740b9acae51914f3266d9b36fc901892f20c94e3bd37b8"
+hash = "1c6cda9be61a086cf8beeefbe872ad1c031bbe54a8fe0f84d2d66caf7e7f304b"
 
 [[files]]
 file = "config/heracles/quests/adventure/wildskies_all_bright.json"
-hash = "b2f6c266c05061d66c86b0dfeb30c73d290a023fba7cb277e658619918b13ba4"
+hash = "68a128b8f24e6640aa0fc12c529ccac967b1d42ea51c6e0e74e348fb5073484e"
 
 [[files]]
 file = "config/heracles/quests/adventure/wildskies_all_hidden.json"
-hash = "8ff80b03644693f0591a0108902cd7be459fa957a723f8dfc9dd5c5c517480d1"
+hash = "07c4156c2b636757982f7bc8319e78d7fd0432e4dce0e5c5fbbd239bce3ba439"
 
 [[files]]
 file = "config/heracles/quests/adventure/wildskies_all_moons.json"
-hash = "81c30eb2324b5cd5219744cf139e45d4cddc2ee596503a55a698d4f1da7e6860"
+hash = "d6afd5b821ca09121cf9e6daa12f15a44c88c3b839c65cb580c1f72cccc72d73"
 
 [[files]]
 file = "config/heracles/quests/adventure/wildskies_all_planets.json"
-hash = "9a2b20988c85a87c8883ce3362a546c57b352daa6a8ba56e47c06ad444d63b1f"
+hash = "fc6a54e356a71cbfcc0591d006b4e3033f02e973a806c12a93a0203cf30e4c19"
 
 [[files]]
 file = "config/heracles/quests/adventure/wildskies_all_rare.json"
-hash = "db12f1125ac5d0d5aa0dd4ab2ba94bb48320d5df6c67a769dc0fbba4f371ad9a"
+hash = "a2cb24cf50702583e4f84041897c74164dd7380fc0e97ca59f83b8646e67022b"
 
 [[files]]
 file = "config/heracles/quests/adventure/wildskies_comet.json"
-hash = "220ce3ad8119764ea08ab3b7542fe42051fa681b7bfbd427da8abd417a271434"
+hash = "d2fdf26021230ffcfae25aeeec098a6690f735345178e3e731e62e4c52d4a52a"
 
 [[files]]
 file = "config/heracles/quests/adventure/wildskies_first_constellation.json"
-hash = "f827288b9dee831159fb62784e17c8ab11dae6c7b129248343c3b22d2082f1bd"
+hash = "9404e90d753092f1976cf82f93ff9edd10fdcd0b35875d1aab71304be91d36e5"
 
 [[files]]
 file = "config/heracles/quests/adventure/wildskies_first_deep.json"
-hash = "5932dd41dbc15d75320273e201177321841ab205338107be0db9cfddabc9524f"
+hash = "0ed0b39faeceb1db3e533492fcc9b01e5b3498d36e6c233a131ea99f074385b0"
 
 [[files]]
 file = "config/heracles/quests/adventure/wildskies_first_hidden.json"
-hash = "c4dc514ae791b148c5192b45483840f052ae7e4869632beaa53aec40e4141576"
+hash = "f493e2561af757b68d3e44d62b9b654be5127ef7eb92f2d13a1b0bd21bfe4d5e"
 
 [[files]]
 file = "config/heracles/quests/adventure/wildskies_first_planet.json"
-hash = "e5f52bd0f2af40eccfa7d6203c1d510a62412c63feed6e36519aa50bfbc70282"
+hash = "ad6c7ac52034a011d6d873efe476472cc69cbb8ce8707b0834d8df528745ba8c"
 
 [[files]]
 file = "config/heracles/quests/adventure/wildskies_root.json"
-hash = "23d18250cda08978a289a5649eb51aa0640b642b3966ddbe0280ba067ddf0e28"
+hash = "9249dbed164daa29f7d85c3298e47b16827ec3143af1887becff7959c1bae9d8"
 
 [[files]]
 file = "config/heracles/quests/adventure/wildskies_starlight_shower.json"
-hash = "fea8e6611ff0d12574003ed7d7f920ae036d207b3a20dd59bd1ddf183fa01601"
-
-[[files]]
-file = "config/heracles/quests/aeronautics/aeronautics_for_every_action.json"
-hash = "3607334ac4f77e7da77b4bc56f732b78cfb3f4fe750dfc9f8ebdb0e9e97a17e4"
-
-[[files]]
-file = "config/heracles/quests/aeronautics/aeronautics_ghostbuster.json"
-hash = "a224fa264439937634a0d3254a796fd34c105069ffdb79bb71faa229c44a85c0"
-
-[[files]]
-file = "config/heracles/quests/aeronautics/aeronautics_head_in_the_clouds.json"
-hash = "08c86ef0ebfefb427a2e638902a6c0a4fd8ea1b124aa02d135672d0f04a98ee9"
-
-[[files]]
-file = "config/heracles/quests/aeronautics/aeronautics_heavier_artillery.json"
-hash = "99bf5cc603e456749108e1ad822234e72baa29057d020d7c09f3d76d3ed9bcd7"
-
-[[files]]
-file = "config/heracles/quests/aeronautics/aeronautics_high_fashion.json"
-hash = "cfc561684ff5cadd7b7cab9472487dd72e4af200698e91f26294d812ed1645af"
-
-[[files]]
-file = "config/heracles/quests/aeronautics/aeronautics_in_thrust_we_trust.json"
-hash = "30da8218543bc0c2878473654f020e008574df68ccd03ddac5160f0507e210ad"
-
-[[files]]
-file = "config/heracles/quests/aeronautics/aeronautics_root.json"
-hash = "dea79ccf691500a6bbe7a063a8a10ba64d23ee7d0ef55cf13316dcc57026c7b3"
-
-[[files]]
-file = "config/heracles/quests/aeronautics/aeronautics_song_of_the_sky.json"
-hash = "aafa80b9e825cd92754176852508ecfde922855f8c016f42c6e9d06d9b98b237"
-
-[[files]]
-file = "config/heracles/quests/aeronautics/aeronautics_unidentified_floating_object.json"
-hash = "68bcb609a163dfdea56222c02a9fd5af989e7d56571b644ceb3849084c6c70e2"
-
-[[files]]
-file = "config/heracles/quests/aeronautics/onk_sky_village.json"
-hash = "aa9b183e33bf462207ec01b33d477890830a2cf59f729c91cb2ec701cb266bd4"
-
-[[files]]
-file = "config/heracles/quests/aeronautics/simulated_a_calculated_connection.json"
-hash = "f57343d8169dab0173605c07b9fac1e43f6b97f6624c0d1492962329d1834597"
-
-[[files]]
-file = "config/heracles/quests/aeronautics/simulated_applied_kinematics.json"
-hash = "b4e62455311b1759867a903f6a75008298d489909b3b9ce56b2556581d6c8e22"
-
-[[files]]
-file = "config/heracles/quests/aeronautics/simulated_big_beam.json"
-hash = "0a8ccc17c10cabcfa8f6769554c51439e6627089e4ec87ce6a9ba11e5479e574"
-
-[[files]]
-file = "config/heracles/quests/aeronautics/simulated_convoluted_circumvolutions.json"
-hash = "e80f880320a17dc7da3f164329be7f66967d6b668f1b23a0566273307974b7a5"
-
-[[files]]
-file = "config/heracles/quests/aeronautics/simulated_get_a_grip.json"
-hash = "c548fe6e108df2811f8acc43844cf7c2a858c1423b7ee19e59b3300bf06d827d"
-
-[[files]]
-file = "config/heracles/quests/aeronautics/simulated_i_declare_thee.json"
-hash = "c129159efc79fdfe5378752474882084800757f985e585002e7c02af4e7d27a8"
-
-[[files]]
-file = "config/heracles/quests/aeronautics/simulated_learning_the_ropes.json"
-hash = "fa60cb9ac88386d0216682f3f917180d876b791bc81a2a80d447e0b089c99b1f"
-
-[[files]]
-file = "config/heracles/quests/aeronautics/simulated_measure_once_build_twice.json"
-hash = "cab0d8cadb518632aa8a74ff3c14064731c24196f03dd2424863ae4e858a912c"
-
-[[files]]
-file = "config/heracles/quests/aeronautics/simulated_my_eye.json"
-hash = "86de8c5ef098ad1b196113f2eb4f1bab1bc62c84f91dbe25142a92a58b8eba3c"
-
-[[files]]
-file = "config/heracles/quests/aeronautics/simulated_nearsighted.json"
-hash = "8fa9d63e7d1e0e56e96c2f360e9fdce7d7bc661e03d6cc8f677f31a10232f0a0"
-
-[[files]]
-file = "config/heracles/quests/aeronautics/simulated_no_pressure.json"
-hash = "2f59769ce30c81335bc869e87f6f78202e47c3f8dfb6389caf657ecc14ab4001"
-
-[[files]]
-file = "config/heracles/quests/aeronautics/simulated_not_gonna_sugarcoat_it.json"
-hash = "8d1c7250e3eaee78672cff92f2100843cec4fa3c70aa8bd264cdc562edd21280"
-
-[[files]]
-file = "config/heracles/quests/aeronautics/simulated_opposite_attract.json"
-hash = "55e97be9ddc61030f28ea2237862cbe658d9cf4d65d2b3f569485ed04d4d7a5f"
-
-[[files]]
-file = "config/heracles/quests/aeronautics/simulated_rewind_time.json"
-hash = "5ccec32eaacbbb8bd47ddf3f3f5d349453e33b49a32c1b3179076bf6664e9f60"
-
-[[files]]
-file = "config/heracles/quests/aeronautics/simulated_root.json"
-hash = "b3379031f854898c54ee841699fca74d557fafe92c402da8af6aa0c447d5d2b3"
-
-[[files]]
-file = "config/heracles/quests/aeronautics/simulated_speed_is_key.json"
-hash = "19abec70b494b7a40cb5da779062ffd6c91a4147e580ff14ee21d70ba49ada1b"
-
-[[files]]
-file = "config/heracles/quests/aeronautics/simulated_steamless_engine.json"
-hash = "85d00048ba2eab46b37f8b7572497d920c2c00b57b3d8fc9f1db47eccab93b9e"
-
-[[files]]
-file = "config/heracles/quests/aeronautics/simulated_stuck_together.json"
-hash = "f5665d3fdbc1608a39103c5a200cdae1c82090015eff848251d08fd24513c355"
-
-[[files]]
-file = "config/heracles/quests/aeronautics/simulated_thataway.json"
-hash = "67f416fe436c598b65ec8e5941392ebd008e41c00c5740508443a6f78b37aaa7"
-
-[[files]]
-file = "config/heracles/quests/aeronautics/simulated_the_definition_of_up.json"
-hash = "2d0b46a173f239658c41c0763bdf9b3e6a11398c126b5441bf06fd5d9d1e4146"
-
-[[files]]
-file = "config/heracles/quests/aeronautics/simulated_unpowered_steering.json"
-hash = "8deb13382493571d2b0b66e3f6eab6cca808c74d5a21fd1ceab70a34cef0ba2c"
-
-[[files]]
-file = "config/heracles/quests/aeronautics/simulated_what_goes_down.json"
-hash = "f5225ea0fe4443732fa78aa1b6c92b89ad9fb28a7af87e4a6cab365d529285ed"
-
-[[files]]
-file = "config/heracles/quests/aeronautics/simulated_you_spin_me_right_round.json"
-hash = "05c1adfbb63a1f67fb5cb8671e575929f31e0889a200e06d6129e9ac99420552"
+hash = "a2a48531614e9b5dde5bb97cc89132cd25c1666d4eb3ebdd80c166cf098503cb"
 
 [[files]]
 file = "config/heracles/quests/animals/adorablehamsterpets_husbandry_acorn_music_disc.json"
@@ -4582,7 +4390,7 @@ hash = "c5cdac5f0b7bcb153b58bdf1fdea69175b72c33542205526a37f1159d5d98a84"
 
 [[files]]
 file = "config/heracles/quests/gettingstarted/onk_backpack.json"
-hash = "0f77ede9d0a703a8f2b0e39cd81e0ac00f52ed111655176d942745f85db65c48"
+hash = "e249d18fccb231ffe764c1add17060a31b80d6c1abef040af5526b13f9960efc"
 
 [[files]]
 file = "config/heracles/quests/gettingstarted/onk_bed.json"
@@ -4598,7 +4406,7 @@ hash = "1f86fb28c4d955c68ff1cf5b8b06fa86342899325e11633c1241e6607018acc6"
 
 [[files]]
 file = "config/heracles/quests/gettingstarted/onk_go_create.json"
-hash = "1bca3556762398746b458c113bf51da36d60a350922f243c633c1c8dadc08964"
+hash = "0f74ee6f34b87879350be5f4196687e8124216a1dd8438c9b079a0e41f0aae11"
 
 [[files]]
 file = "config/heracles/quests/gettingstarted/onk_go_explore.json"
@@ -4614,7 +4422,7 @@ hash = "831545586584307cc197f574218ffe0993de2a661cbedec28e1d75b7c7aaf54d"
 
 [[files]]
 file = "config/heracles/quests/gettingstarted/onk_knife.json"
-hash = "272f5bb7ac23760d2d551ab140ecdf1a1158489d207ca7801f733954c24dfdff"
+hash = "13050a3d7a8db0c4a58a77157154a8a6bf58a9915239018e4b9bcec81e91a92d"
 
 [[files]]
 file = "config/heracles/quests/gettingstarted/onk_lookup.json"
@@ -4638,7 +4446,7 @@ hash = "5f97561f9f2aaaedd56f3e0216fdc43041522c1586fea52ac64d6f2d4a37e4bb"
 
 [[files]]
 file = "config/heracles/quests/gettingstarted/onk_wood_and_stone.json"
-hash = "5d2bdbc91d2fa5d6ce228a78fa5a54ca04186dc1bfa101d613dc4049ab7b22b8"
+hash = "472f7c0fe40ab0392f9495dff327a939d36fdb0a383f2dbadb180b17b323bc8c"
 
 [[files]]
 file = "config/heracles/quests/magic/irons_spellbooks_irons_spellbooks_ink_legendary.json"
@@ -4755,6 +4563,174 @@ hash = "87862721b4d998157da4633ee4b777ea87a191d670a3e8741e94e17671590ade"
 [[files]]
 file = "config/heracles/quests/magic/onk_void_staff.json"
 hash = "286d4dad1aa626a981a1466bfc40f132a8748ac30c57b9f5365e5b14f6f44779"
+
+[[files]]
+file = "config/heracles/quests/skyandsteam/aeronautics_for_every_action.json"
+hash = "ee9c47a7f5f07d7debc6bf1e0057b847262f5be43fd19e9f38d001c9c7519457"
+
+[[files]]
+file = "config/heracles/quests/skyandsteam/aeronautics_ghostbuster.json"
+hash = "d6871dcaecbb5c6821e30296c0bc19ba712a9fd4e2838e6572f3c89a53cb96b9"
+
+[[files]]
+file = "config/heracles/quests/skyandsteam/aeronautics_head_in_the_clouds.json"
+hash = "9217a75b5cfb36146f016a5788837ddb8cf51f63f4caf92eb4a2afb97f1ea42c"
+
+[[files]]
+file = "config/heracles/quests/skyandsteam/aeronautics_heavier_artillery.json"
+hash = "0f85245e66bcb57dd02203888f84e24af9a1d639de8b31005e54a9a83968bc1c"
+
+[[files]]
+file = "config/heracles/quests/skyandsteam/aeronautics_high_fashion.json"
+hash = "c5a6a52ebbcfec00ae2319e4f0fb9f2e8e482e194626595a14fd302bdd0d08ad"
+
+[[files]]
+file = "config/heracles/quests/skyandsteam/aeronautics_in_thrust_we_trust.json"
+hash = "2f911756e1166844a69aa248fa1728090285d315bb58a8ee8a7baae265d61d0f"
+
+[[files]]
+file = "config/heracles/quests/skyandsteam/aeronautics_root.json"
+hash = "db66345457c822d0755ee024bbe778c59149f7d6455ed86537dbd7b9725cb692"
+
+[[files]]
+file = "config/heracles/quests/skyandsteam/aeronautics_song_of_the_sky.json"
+hash = "223337685baa90e38cac07c160c9a086c1f9052f4d303c423c2649f8dcbbf5d8"
+
+[[files]]
+file = "config/heracles/quests/skyandsteam/aeronautics_unidentified_floating_object.json"
+hash = "45a12b8c15a1cae9aff6f014261e65e52fa4f69dfc88f1d45d4d47dafce6bfd8"
+
+[[files]]
+file = "config/heracles/quests/skyandsteam/onk_sky_village.json"
+hash = "3a04954faefb7a1bd4e723819133152eef5590fae4f406aa9de25e2759348c3e"
+
+[[files]]
+file = "config/heracles/quests/skyandsteam/onk_ss_ambrosium_fuel.json"
+hash = "356ff31df73ae7c686e35590939de27402cad9b537eceda44fb44fd4d8b574fe"
+
+[[files]]
+file = "config/heracles/quests/skyandsteam/onk_ss_bounties.json"
+hash = "fc76a7b01c35509ed75954337aa5e4e0f50377a17562a9fb641b47bf49e89dd1"
+
+[[files]]
+file = "config/heracles/quests/skyandsteam/onk_ss_cold_air.json"
+hash = "be5953bfb7bbe8b6655215fc7fd77be0329ebe2cd7a8cd2f37b5e407a34b7b46"
+
+[[files]]
+file = "config/heracles/quests/skyandsteam/onk_ss_levitite.json"
+hash = "977baf4333cf5333248dff709b3c000ba9397c34e754541966857c5cc5500a28"
+
+[[files]]
+file = "config/heracles/quests/skyandsteam/onk_ss_rising_air.json"
+hash = "27e86b4d2f4c1919265dc7e3e1d9fda816c39b88f4f569da37d5ba1031471e36"
+
+[[files]]
+file = "config/heracles/quests/skyandsteam/onk_ss_salvage.json"
+hash = "de66e0b390ca296606e7a3ed4eaca6f3fcaa7d53171fca65c4c1e0bd7c333e40"
+
+[[files]]
+file = "config/heracles/quests/skyandsteam/onk_ss_sky_ores.json"
+hash = "488ad8ea365f50bd59f11d79833fb86173608821940c640a90f8fd12b15b349b"
+
+[[files]]
+file = "config/heracles/quests/skyandsteam/onk_ss_waystones.json"
+hash = "f2229680ee60aa9335fa6c46405f6b83e79235076147bf363f162b9057d32f9c"
+
+[[files]]
+file = "config/heracles/quests/skyandsteam/onk_ss_welcome.json"
+hash = "fa3f67390753990fee150b65709d40adca45f94f09321be0d9e567c28544c2a4"
+
+[[files]]
+file = "config/heracles/quests/skyandsteam/simulated_a_calculated_connection.json"
+hash = "f4cd9fcdf9eb8d75becb53532466e15ee0170806b9a8054a183528aa33b08599"
+
+[[files]]
+file = "config/heracles/quests/skyandsteam/simulated_applied_kinematics.json"
+hash = "e886c4fdcba17515963ab40353300f3f9756b6ced372b52df61cf65283e0d9c8"
+
+[[files]]
+file = "config/heracles/quests/skyandsteam/simulated_big_beam.json"
+hash = "fe316bc704b41614b025be6e01572ed55af9543637162bb4290f13dc0f3eff24"
+
+[[files]]
+file = "config/heracles/quests/skyandsteam/simulated_convoluted_circumvolutions.json"
+hash = "3eb1c021b9b8bca4888447e7bfef77ee03aae050bdd6b22b84f081cf79649cdf"
+
+[[files]]
+file = "config/heracles/quests/skyandsteam/simulated_get_a_grip.json"
+hash = "bef1d5a583bc8685c4e1aa90339f732ff8c318c51f680f7b45b4d02d43392096"
+
+[[files]]
+file = "config/heracles/quests/skyandsteam/simulated_i_declare_thee.json"
+hash = "e41d231d9d95692006654fe9351d8edc11f9afcfbd06e443d612517a203a3420"
+
+[[files]]
+file = "config/heracles/quests/skyandsteam/simulated_learning_the_ropes.json"
+hash = "883f2c48cec480d89591294c155e23305df254afa46cf55554bbc7102a0de02d"
+
+[[files]]
+file = "config/heracles/quests/skyandsteam/simulated_measure_once_build_twice.json"
+hash = "3b6be862411a30afeea0f98c543f89bae0dda40e41a8d4d18ab34a1056a8b5a9"
+
+[[files]]
+file = "config/heracles/quests/skyandsteam/simulated_my_eye.json"
+hash = "920bed2fcd9bf0c492ef31bca5a48ed19d12589665828888182a22ebb879960f"
+
+[[files]]
+file = "config/heracles/quests/skyandsteam/simulated_nearsighted.json"
+hash = "ebe70b5b08c6c8c4ddf8bba0112ab7f812f84f3e23d8bd277408b01c2b150e67"
+
+[[files]]
+file = "config/heracles/quests/skyandsteam/simulated_no_pressure.json"
+hash = "aa9eaf9f6d4db000cc49928a0adb973c150732879f1b44b0a5fa3e053c5f4cb5"
+
+[[files]]
+file = "config/heracles/quests/skyandsteam/simulated_not_gonna_sugarcoat_it.json"
+hash = "3e9d151276696919d087930fd5ad80dfd2beae578edc0a7622b484105092ffd3"
+
+[[files]]
+file = "config/heracles/quests/skyandsteam/simulated_opposite_attract.json"
+hash = "965d277830da3e1a6037922f7ecc2d5e219095c25b1be1b43a624ff8f0e9ff67"
+
+[[files]]
+file = "config/heracles/quests/skyandsteam/simulated_rewind_time.json"
+hash = "2492372719244f7e46d805ea77cfd451aa3020425074a216b44e9360c8d59c59"
+
+[[files]]
+file = "config/heracles/quests/skyandsteam/simulated_root.json"
+hash = "98db7507aed5e979eef353821a9a28354cc4a569461f50ba01f8318c1ccd11c1"
+
+[[files]]
+file = "config/heracles/quests/skyandsteam/simulated_speed_is_key.json"
+hash = "93a57d02c89002796ce93327dc1e9ef1dcc993d5f507547c618844a7958bb792"
+
+[[files]]
+file = "config/heracles/quests/skyandsteam/simulated_steamless_engine.json"
+hash = "0e033e08783b645c607908336b499b36595299ee9e7a9a1db2752a3e236282a1"
+
+[[files]]
+file = "config/heracles/quests/skyandsteam/simulated_stuck_together.json"
+hash = "f06f0aaf8e492383e48ef75337417962baee72f3ea77a5dd85c45ebd6eb189cd"
+
+[[files]]
+file = "config/heracles/quests/skyandsteam/simulated_thataway.json"
+hash = "4092575a65943998f55b6542fafb93eca07488c2ab09816055a158bba84a7b9b"
+
+[[files]]
+file = "config/heracles/quests/skyandsteam/simulated_the_definition_of_up.json"
+hash = "4e5d750720b4683a7a5f3c8bf2c36a344d464265e10d45004498cb8d5cc12a79"
+
+[[files]]
+file = "config/heracles/quests/skyandsteam/simulated_unpowered_steering.json"
+hash = "1fea7d189dca8418af208fcfffa1beaf6c34ae62a8f196844c8419f74fd052c6"
+
+[[files]]
+file = "config/heracles/quests/skyandsteam/simulated_what_goes_down.json"
+hash = "9c7da1ae1b330a2f9f1aebe82e68a0c45c6e3d9741bdac15dc436d4b1d0baa55"
+
+[[files]]
+file = "config/heracles/quests/skyandsteam/simulated_you_spin_me_right_round.json"
+hash = "c9a983a58b7f6db329bf38f1b9d430c50f0131f00a3bdd002a42f8bc365eb657"
 
 [[files]]
 file = "config/heracles/quests/storage/refinedstorage_autocrafting.json"
@@ -5646,7 +5622,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "7bd81e10c1745c3dd94b186205bc9d6783ea1a3d98b2577bf7bddf73a89daa7d"
+hash = "de8c1d6f25636f5f8d0277ce2815ea38f99652c0fbf14d90ec978d9548d0ff93"
 preserve = true
 
 [[files]]
@@ -5887,7 +5863,11 @@ hash = "c2308655ca1492bd6d8c1991adaddb977f1ac4a253b1d361d634db52d1f9210c"
 
 [[files]]
 file = "config/onnika_tuneup-common.toml"
-hash = "f2e55f1e226d068dfbd4c80d98219e796430968a3c6b9f07a36efd01524f417c"
+hash = "0bd2d36f73bf9d4fccbba90c2b5d2664339b7b3c799b72df17a49b36c7fefc45"
+
+[[files]]
+file = "config/onnika_tuneup/quiet_advancements.txt"
+hash = "f20875d2d2fd61a0491ccc06f120ba75ea114faf521a1ccaaf977618d8ccc510"
 
 [[files]]
 file = "config/overflowingbars-client.toml"
@@ -5895,7 +5875,7 @@ hash = "9037e801784c5d10420d23445e1086e8ac39480bce15eef4b73d9b519a373561"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "29d517551bddb0b715450e90d0a793131c25e29db0f61246b4953c0cb1fe092d"
+hash = "0e07e00a2babd1953fbc3c13b7c02ddf2362c7be5ec9ccbe81ce6a8d3e260792"
 
 [[files]]
 file = "config/packforge.json"
@@ -5979,7 +5959,7 @@ hash = "a012247b58dd061928e5b69c7b2d44c3ab0fd1c3c1880e47d0260b3bacb1adb6"
 
 [[files]]
 file = "config/rsls.properties"
-hash = "3484e8153758e4f110f4263b832bd97b5bbd0fadc8949ec2a5e9c861038a4b14"
+hash = "96ef6f2ef7fd8129e9b6a72fedc320289dc9dc417589b6cddc8340461563f55f"
 
 [[files]]
 file = "config/sable-client.toml"
@@ -6459,7 +6439,7 @@ hash = "d985bfc68899c91aa642736400472f6ab876dedaaef4b8c31f38b52d48de633d"
 
 [[files]]
 file = "config/zfastnoise.mixin.properties"
-hash = "c5489c10c8078724a18db115ebe92b8e5df71c22f758cff0c3cd5feaec98bda9"
+hash = "d2cf4a6a99883c42247826fdc4e56d52c51563c1c238ce4bafc1ab1c5cbbf40d"
 
 [[files]]
 file = "data/fabricDefaultResourcePacks.dat"
@@ -7356,7 +7336,7 @@ metafile = true
 
 [[files]]
 file = "mods/onnika_tuneup-0.1.0.jar"
-hash = "51cbe615af5d41195fa595e605c9a42fddab16cef345f4bff11a01125bc74084"
+hash = "90086cee153e6ef7f63a394ab0db4d2d21ad948a2305dcf22fc8b719aa00c083"
 
 [[files]]
 file = "mods/overflowingbars-v21-1-1-1-21-1-neoforge.pw.toml"
@@ -8028,6 +8008,10 @@ file = "moonlight-global-datapacks/onnika_fixes/data/cr_aero_structures/loot_tab
 hash = "585ec854460aba95d0fa493ecc0c87e8d0b6815d54cc9bf9ff6d3b01a451eca0"
 
 [[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/create/data_maps/item/regular_blaze_burner_fuels.json"
+hash = "d60294771276f1ffe3634dfa66b329e1adb13fbfcef454a30c496be5eb25afc0"
+
+[[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/integrated_villages/structure/airship_village/ship/airship_village_cargo.nbt"
 hash = "899c666a337cecc6c9abfd12442dfe4408587aa65c022801fdc5393c256d80a3"
 
@@ -8058,6 +8042,70 @@ hash = "7c01c77040d8a01d55039781f7bd8e7ae1a3801d2866005f3b63e7a43ccea31f"
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/integrated_villages/structure/airship_village/ship/airship_village_mason.nbt"
 hash = "bb1d8e4909a1e10acdc1314e2a8ec910f8699d42959b55d0dd10ba300ccd888c"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/lootr/advancement/100loot.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/lootr/advancement/10loot.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/lootr/advancement/1barrel.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/lootr/advancement/1cart.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/lootr/advancement/1chest.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/lootr/advancement/1frame.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/lootr/advancement/1shulker.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/lootr/advancement/25loot.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/lootr/advancement/50loot.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/lootr/advancement/all_gravel.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/lootr/advancement/archaeologist.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/lootr/advancement/emergency_escape_hatch.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/lootr/advancement/pot_opened.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/lootr/advancement/root.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/lootr/advancement/social.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/lootr/advancement/trapped_chest.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/minecraft/advancement/adventure/two_birds_one_arrow.json"
@@ -8270,6 +8318,14 @@ hash = "40105dfebf8eeeb42d638866627b39661df7a087e258d5f6cb5170671b26c820"
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_pools/onnika/onnika_warden_rews.json"
 hash = "110f97f1ed96cc26ea647f5cc281612834e2c6701a91c7254563f4376d45028c"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_pools/onnika_artifacts/_all_rews.json"
+hash = "5e5b6ab5a919858f59fe9fbf50d029600f6db4f6d65268c1cffd106f3ad7def2"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_pools/onnika_relics/_all_rews.json"
+hash = "3260ea764920d2beede5edcd0911ea5e59ffea94767eaced8fb7e3fd668c8845"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/function/quest_book.mcfunction"
@@ -8506,6 +8562,30 @@ hash = "5e1445e798643949b5af7d3d3fa0d17d6b8c039930320ef43b01c37418ba1c9c"
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/cutting/twilightforest_raw_meef.json"
 hash = "056772b46da906169288caa2cf40e63faf8641cecd35b42107ffbcaa59357014"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/freezing/aechor_ice_cream.json"
+hash = "b87cd6e8d9ae66d109de5a18706381d705d50301357375ab8beee1d6b58c63aa"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/freezing/blue_aercloud.json"
+hash = "19659427e8add0b39cb5f3cd4ab90ad6b1c8851e11e53a7be9b7907a2528389f"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/freezing/crystal_leaves.json"
+hash = "c52f8dfa9a4d48e6c95e0bc6864b9c53d873c5757ab588aa6403aef7630ee709"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/freezing/frozen_goldenleaf_berries.json"
+hash = "f4eaee89b3397585fe939e207f8b9bd5876d30f5d5a02c2508d038862a6c3eec"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/freezing/obsidian_from_magma_block.json"
+hash = "1c96e962f50fda7099e0b7a22754c3f3e3dac82861615ec8fc6c40fbdf292e95"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/mixing/levitite_blend_from_aerclouds.json"
+hash = "1ce49e4d20c9f62dbea7bb1f4f935485d2588ba4c584cb3600df7a1c3ac97fd9"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/tags/block/none.json"

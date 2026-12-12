@@ -143,3 +143,7 @@
 	fanGliderLift = true
 	#A lit Create blaze burner gives a glider the same updraft as a campfire. An empty burner gives none.
 	burnerGliderLift = true
+	#Most quests are ticked off by an advancement, and both used to pop up at once. With this on, an
+	#advancement a quest covers stays in the advancement screen but shows no pop-up and no chat line, so the
+	#quest is the one notice. Takes effect at world start or /reload.
+	quietQuestAdvancements = true

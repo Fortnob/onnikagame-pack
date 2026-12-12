@@ -3,14 +3,14 @@
     "icon": {
       "type": "heracles:item",
       "item": {
-        "id": "farmersdelight:flint_knife"
+        "id": "farmersdelight:cutting_board"
       }
     },
     "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
-    "title": "\"A Knife Comes First\"",
+    "title": "\"Knife and Board\"",
     "subtitle": "\"\"",
     "description": [
-      "<p>A flint knife gets you straw from grass and extra drops from animals, and it is the tool for the cutting board.</p>",
+      "<p>A flint knife gets you straw from grass and extra drops from animals. Put food on a cutting board and use the knife on it to cut it up.</p>",
       "<p>Cooking is a big part of the pack. The Food and Farms chapter picks up from here.</p>"
     ],
     "groups": {
@@ -36,7 +36,7 @@
   "tasks": {
     "task1": {
       "type": "heracles:item",
-      "item": "farmersdelight:flint_knife",
+      "item": "farmersdelight:cutting_board",
       "amount": 1,
       "collection": "AUTOMATIC"
     }

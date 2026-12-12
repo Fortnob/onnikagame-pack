@@ -1,0 +1,56 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "simulated:linked_typewriter"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Sky Villages\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Some villages are built on airships high above the ground, and every ship can fly. Stand at the typewriter on deck and pull the lever on the Physics Assembler beside it.</p>",
+      "<p>W and S drive, A and D turn, and Space and Left Shift move the burner throttle a notch up or down. Hold W with A or D for a gentle turn.</p>",
+      "<p>The engines come lit with a few hours of fuel and burn it whether the ship moves or not. After that, Blaze Cakes give full speed and other fuel half.</p>"
+    ],
+    "groups": {
+      "Sky and Steam": {
+        "position": [
+          -368,
+          -372
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_ss_welcome"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:check"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 60
+    },
+    "reward2": {
+      "type": "heracles:item",
+      "item": {
+        "id": "create:blaze_cake",
+        "count": 2
+      }
+    }
+  }
+}

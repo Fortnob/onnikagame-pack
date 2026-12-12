@@ -1,0 +1,51 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "aether:zanite_ore"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Crushing Sky Ores\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Crushing wheels take ambrosium, zanite, skyjade and arkenium ore, as well as the Nether Expansion and Phantasm ores, and give more than a pickaxe does.</p>",
+      "<p>Bring a stack of zanite ore home and run it through.</p>"
+    ],
+    "groups": {
+      "Sky and Steam": {
+        "position": [
+          -304,
+          -404
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_ss_rising_air"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:item",
+      "item": "aether:zanite_ore",
+      "amount": 16,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 60
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "bountiful:bountyboard"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Work for Hire\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Bounty boards in villages can carry decrees for engineers, airship builders and Aether explorers, among others. A cartographer brings airship work to the board and a cleric brings the Aether.</p>",
+      "<p>The best bounties sometimes pay with a relic or an artifact.</p>"
+    ],
+    "groups": {
+      "Sky and Steam": {
+        "position": [
+          -336,
+          -372
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_ss_rising_air"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:check"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 20
+    },
+    "reward2": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:emerald",
+        "count": 4
+      }
+    }
+  }
+}

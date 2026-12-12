@@ -35,10 +35,7 @@
   ],
   "tasks": {
     "task1": {
-      "type": "heracles:item",
-      "item": "create:andesite_alloy",
-      "amount": 1,
-      "collection": "AUTOMATIC"
+      "type": "heracles:check"
     }
   },
   "rewards": {

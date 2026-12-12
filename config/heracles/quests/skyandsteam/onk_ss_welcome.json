@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "aeronautics:andesite_propeller"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Sky and Steam\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Create and the sky mods work together here. Machines process what you bring back from the Aether, and what you find up there keeps your machines and airships going.</p>",
+      "<p>Most of this chapter is about airships: the parts, the levitite that holds them up and the villages already flying.</p>"
+    ],
+    "groups": {
+      "Sky and Steam": {
+        "position": [
+          -368,
+          -404
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "task1": {
+      "type": "heracles:check"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 10
+    }
+  }
+}

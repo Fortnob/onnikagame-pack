@@ -1,0 +1,4 @@
+# Advancements a quest completes at the same moment. Their toast and chat line are switched off.
+# Advancements a quest checks directly are found from the quest files themselves.
+endrem:main/root
+irons_spellbooks:make_inscription_table

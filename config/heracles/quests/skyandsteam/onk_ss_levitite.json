@@ -1,0 +1,58 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "aeronautics:levitite_blend_bucket"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Levitite From the Sky\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Levitite blend is usually made from end stone powder, which means a trip to the End.</p>",
+      "<p>A heated mixer will also make it from cold aerclouds, ambrosium and zinc, so airships can be built long before the End is open.</p>"
+    ],
+    "groups": {
+      "Sky and Steam": {
+        "position": [
+          -208,
+          -404
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_ss_cold_air"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:item",
+      "item": "aeronautics:levitite_blend_bucket",
+      "amount": 1,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 120
+    },
+    "reward2": {
+      "type": "heracles:item",
+      "item": {
+        "id": "aether:cold_aercloud",
+        "count": 8
+      }
+    }
+  }
+}

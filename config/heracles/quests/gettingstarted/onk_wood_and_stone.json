@@ -42,8 +42,8 @@
     },
     "task2": {
       "type": "heracles:item",
-      "item": "minecraft:stone_pickaxe",
-      "amount": 1,
+      "item": "minecraft:cobblestone",
+      "amount": 16,
       "collection": "AUTOMATIC"
     }
   },

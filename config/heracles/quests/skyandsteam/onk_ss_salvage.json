@@ -1,0 +1,55 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "aeronautics:white_envelope"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Salvage\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Chests in sky villages, Aether dungeons and other high places often hold airship parts: propellers, envelopes, rope couplings and, in the hardest ones, levitite and smart propellers.</p>",
+      "<p>Wandering traders and goblin traders sell a few parts too.</p>"
+    ],
+    "groups": {
+      "Sky and Steam": {
+        "position": [
+          -336,
+          -340
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_sky_village"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:check"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 30
+    },
+    "reward2": {
+      "type": "heracles:item",
+      "item": {
+        "id": "simulated:rope_coupling",
+        "count": 4
+      }
+    }
+  }
+}

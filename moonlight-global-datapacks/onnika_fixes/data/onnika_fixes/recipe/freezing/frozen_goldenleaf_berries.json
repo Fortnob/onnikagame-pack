@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create_dragons_plus"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "deep_aether"
+    }
+  ],
+  "type": "create_dragons_plus:freezing",
+  "ingredients": [
+    {
+      "item": "deep_aether:goldenleaf_berries"
+    }
+  ],
+  "results": [
+    {
+      "id": "deep_aether:frozen_goldenleaf_berries"
+    }
+  ]
+}

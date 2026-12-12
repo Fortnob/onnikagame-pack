@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "vc_gliders:paraglider_iron"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Rising Air\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>An encased fan blowing upward lifts anyone gliding through its stream, and the faster it spins the higher you go.</p>",
+      "<p>A lit blaze burner gives the same lift as a campfire. An empty one gives none.</p>"
+    ],
+    "groups": {
+      "Sky and Steam": {
+        "position": [
+          -336,
+          -404
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_ss_welcome"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:check"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 30
+    }
+  }
+}

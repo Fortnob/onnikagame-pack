@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "aether:blue_aercloud"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Cold Air\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>A fan blowing through powder snow freezes what passes in front of it. It does the Aether freezer's work: cold aerclouds turn blue and bouncy, skyroot leaves turn to crystal leaves, and the Deep Aether's goldenleaf berries freeze.</p>"
+    ],
+    "groups": {
+      "Sky and Steam": {
+        "position": [
+          -240,
+          -404
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_ss_ambrosium_fuel"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:item",
+      "item": "aether:blue_aercloud",
+      "amount": 4,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 60
+    }
+  }
+}

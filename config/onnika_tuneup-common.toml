@@ -147,3 +147,11 @@
 	#advancement a quest covers stays in the advancement screen but shows no pop-up and no chat line, so the
 	#quest is the one notice. Takes effect at world start or /reload.
 	quietQuestAdvancements = true
+	#Every frame Unusual End cast three long rays to see if you were looking at a Warping Waystone, and
+	#with Relics each air block on those rays searched your Curios slots. The answer only matters while
+	#you hold an item that can teleport to one, so with this on it checks your hands first.
+	waystoneBubbleHandsFirst = true
+	#Hollowmarch's structures note new chunks in a map that the server tick walks, but with C2ME chunks
+	#load on other threads, and a chunk added mid-walk crashed the server. With this on, those notes are
+	#taken on the server thread.
+	hollowmarchLoadsOnServerThread = true

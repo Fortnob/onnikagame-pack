@@ -1,0 +1,7 @@
+{
+  "type": "hollowmarch:dubious_luck_chaos",
+  "conditions": [],
+  "jackpot_chance": 0.2,
+  "bad_chance": 0.2,
+  "death_chance": 0.1
+}

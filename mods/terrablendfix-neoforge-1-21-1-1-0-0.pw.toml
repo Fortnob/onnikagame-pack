@@ -1,0 +1,8 @@
+name = "terrablendfix-neoforge-1.21.1-1.0.0"
+filename = "terrablendfix-neoforge-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7iP1YqtW/versions/RF53n6ug/terrablendfix-neoforge-1.21.1-1.0.0.jar"
+hash-format = "sha512"
+hash = "4e369c0d29e1650cda045bc0d083e593798bcba237b6310fb8f0acd5f90b6af016e2c73fe0623bc29f26ad714975c96716598d04b24ff6e89403b93a52d9330a"

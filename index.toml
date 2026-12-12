@@ -6,7 +6,7 @@ hash = "a1bdbd84f5af95c2de06cb8e8d05a9b34595a2f8bffc8a34590e605ac66f3eb9"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "61b5e38b83aad5b23935abbf7595f25b4a4b5c04b1cffb19b72bb731e1088932"
+hash = "40d5c15d6ee526d49007e77599e3effeaf7579973dc988cd22f7eb7905c34889"
 
 [[files]]
 file = "config/EndRemastered-NeoForge/Eyes/black_eye.json"
@@ -294,7 +294,7 @@ hash = "1096282a21ab701190580689026d2a82936806e119e375fd64d0b11a2d4ac846"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "9128bbc5ff15ab982c21c6c1fd7ea0adf24a2ccba8d60c574449b208ee4afbb7"
+hash = "a114d9b4daee763ce3dcdc57a95859ced2c5af12f19f9e13e5737fe3570ef54b"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -938,7 +938,7 @@ hash = "47a015989efd4754fbf33a225f07328998919fde0a2b388c6fdf8316f38bf19a"
 
 [[files]]
 file = "config/c2me.toml"
-hash = "16d63dc9083952f619b5aee6069abd076c1857513735a86373d4510827008bc5"
+hash = "ccf243caa9818d4b03cf5d961bcbca6315a797a1873cc9544e74774121079ba0"
 
 [[files]]
 file = "config/carryon-client.toml"
@@ -1670,7 +1670,7 @@ hash = "59a8f784524a4d3e7d972c9979e314a94df9e9a3fde8ed6aded6c951cea18d65"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "a45e548630e4b6fdf8a14eba7b39f44d3ba6581240cb419a5ea6787a7e5d10ce"
+hash = "14b553d78d3ff3c6bd0d4cfd6fc94aa57e742c4d3b2028beb9b1fa0d05eead95"
 
 [[files]]
 file = "config/fancytabsections-client.toml"
@@ -5698,7 +5698,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "f93f3b6de8a8fb7929aca9c3239c49b6f16119c365aa651beaa0a821ec4408ce"
+hash = "28674123030d33469dd0bdd61a313dc7fad7f59a65fe08afe34de2dd00b97516"
 preserve = true
 
 [[files]]
@@ -5947,7 +5947,7 @@ hash = "c2308655ca1492bd6d8c1991adaddb977f1ac4a253b1d361d634db52d1f9210c"
 
 [[files]]
 file = "config/onnika_tuneup-common.toml"
-hash = "0bd2d36f73bf9d4fccbba90c2b5d2664339b7b3c799b72df17a49b36c7fefc45"
+hash = "e9c3d44c62ad6ed1f264aa18973add91ba54f6d79c8ed870c21e3fe2e9496cba"
 
 [[files]]
 file = "config/onnika_tuneup/quiet_advancements.txt"
@@ -5959,7 +5959,7 @@ hash = "9037e801784c5d10420d23445e1086e8ac39480bce15eef4b73d9b519a373561"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "2386e34dee4f458874eab7df677affab47fcd0cea47a3e9883abcf3e71345174"
+hash = "c07c0c88a71a0567832ce7060451eca38838d147bc3fd59a3d7eaa35e253f5de"
 
 [[files]]
 file = "config/packforge.json"
@@ -6043,7 +6043,7 @@ hash = "a012247b58dd061928e5b69c7b2d44c3ab0fd1c3c1880e47d0260b3bacb1adb6"
 
 [[files]]
 file = "config/rsls.properties"
-hash = "8e6809531bd7a39eacbf58f7b7d3d2da485854b8fc552ff94321183b530e1a25"
+hash = "8b3db4f4a3f02fe38139c2a0209c5f61adcc0e12a28f521a2f9d3d32ff0dcb96"
 
 [[files]]
 file = "config/sable-client.toml"
@@ -6555,7 +6555,7 @@ hash = "d985bfc68899c91aa642736400472f6ab876dedaaef4b8c31f38b52d48de633d"
 
 [[files]]
 file = "config/zfastnoise.mixin.properties"
-hash = "3e3923cbcd60fbca4955fa5657a680d8e1191dc17fda03f9b12f8914b67d4d63"
+hash = "fdc30f8779ddf173485d53f93d135c7db5c48c6f45527bf1264efa2016ba6625"
 
 [[files]]
 file = "data/fabricDefaultResourcePacks.dat"
@@ -7511,7 +7511,7 @@ metafile = true
 
 [[files]]
 file = "mods/onnika_tuneup-0.1.0.jar"
-hash = "d9df8734c293a224e37fe065525852516a7342ccd0944e31d622aeab92b3df24"
+hash = "0b67e39ee1c83930ab5fd25a71e4094b7e7477e0e2c5e489a08ee0b9fb4e23cf"
 
 [[files]]
 file = "mods/overflowingbars-v21-1-1-1-21-1-neoforge.pw.toml"
@@ -7881,6 +7881,11 @@ metafile = true
 [[files]]
 file = "mods/terrablender-neoforge-1-21-1-4-1-0-8.pw.toml"
 hash = "8af99fedc6cbfea2cf05e5c1f39f1d6f811793b9b0b222f200ce12a92e34fbb5"
+metafile = true
+
+[[files]]
+file = "mods/terrablendfix-neoforge-1-21-1-1-0-0.pw.toml"
+hash = "b047aaba09c30e7af3f25e6c90e420164ba94d4b790d70b336169613e5830d7a"
 metafile = true
 
 [[files]]
@@ -8321,6 +8326,18 @@ hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/create_connected/loot_table/blocks/dye_depot_verdant_fan_dyeing_catalyst.json"
 hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/hollowmarch/loot_modifiers/dubious_luck_chaos.json"
+hash = "77494649e95bce5f29789ab535ffa9f3796a1f10f3dc4c369ac5a94fc57f9de2"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/hollowmarch/loot_table/entities/corsair.json"
+hash = "54cb7df3ab5c1023e0815c032bbbbbd2317ac855c7c3a5fad037f8143829b710"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/hollowmarch/loot_table/entities/reaver.json"
+hash = "9c38d4dde6236ba5b45162d536bff1716d4ec7e28e4ec4594e8979c3d3762139"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/idas/loot_table/chests/archmages_tower/archmages_tower.json"
@@ -9031,12 +9048,64 @@ file = "moonlight-global-datapacks/onnika_fixes/data/sereneseasons/tags/item/win
 hash = "429058ab63ae0ba0c6367919489ce69d5b10fadb389e9b0216f6565228f679fa"
 
 [[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/unusualend/recipe/blob_stew_farmer_delight.json"
+hash = "9a3dc71020be922462d5b649c6818aab71a2e36803f795ccf4e37dc4d11c02ac"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/unusualend/recipe/carved_squash_farmer_delight.json"
+hash = "2000c896dbdf0add70247705311c8173ed50a9e9577fead3ea1afdc6d53b4d3b"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/unusualend/recipe/chorus_juice_farming_delight.json"
+hash = "22877ecccf97951cdeda8e90f683391e24fef5216babbec26bc531b8f600f6ad"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/unusualend/recipe/chorus_petals_via_cutting.json"
+hash = "c7ef28b18d9b34624e6dad0bebae983190149b9a79cbbbfedd2d93893053da92"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/unusualend/recipe/chorus_planks_via_cutting.json"
+hash = "484451359949363555b7508cdb611d22f484f01a966b3a859f40efec68e77a45"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/unusualend/recipe/chorus_slab_via_cutting.json"
+hash = "4df4b9ca96a9c59e69543fc6cbc8cfe6b29fcf4efe9fd792738fd1e37bd2e9a2"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/unusualend/recipe/chorus_stairs_via_cutting.json"
+hash = "93fbde4df2b42a59a2019a3d740b1d7ae00c85033b748d104e40a482c4538010"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/unusualend/recipe/chorus_tea_farming_delight.json"
+hash = "19101b1bf69a7589e6fe3cc0931d2d874f18df69baad91368b2575ad9d45cc9c"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/unusualend/recipe/ender_stew_farming_delight.json"
+hash = "658e3bea7e5cc2f52fe8f17a2dcb5044aae27deca59a0d30a39b67bce51bc792"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/unusualend/recipe/small_squash_farmer_delight.json"
+hash = "532442a684c66fd1f892fbe78527b9b3d794c6d87e95baf8c97df153b6f7dcae"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/unusualend/recipe/stripped_chorus_cane_block_compa.json"
+hash = "7e01a531d13230af51dc63318647e43cdd7c620732bacca75bea45c3be79ebf7"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/unusualend/recipe/warped_squash_farmer_delight.json"
+hash = "9386e227ab55c3d9880367224294253e934b2f18b7d6d340b79283795b8587da"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/unusualend/recipe/warped_stew_farming_delight.json"
+hash = "7835d712b1d55988082689552ad3654e21a55d4523b5c871a419091d6b331988"
+
+[[files]]
 file = "moonlight-global-datapacks/onnika_fixes/pack.mcmeta"
 hash = "b14a5665742a88b3bc1706dd70476b055d4f57973063c5e170024dd4a72ba09a"
 
 [[files]]
 file = "options.txt"
-hash = "d19cd38b98b9214b5f0e63639f450ef09261d535086f2edf0e635c2719ef5105"
+hash = "f4312a3853bb92f47f201b41fb5bd3516badbf1e2757297b5f7186d894277dcb"
 preserve = true
 
 [[files]]

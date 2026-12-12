@@ -1,0 +1,17 @@
+{
+  "linkedProfessions": [
+    "toolsmith",
+    "mason"
+  ],
+  "objectives": [
+    "onnika_engineer_objs",
+    "_all_objs"
+  ],
+  "rewards": [
+    "onnika_engineer_rews",
+    "_all_rews"
+  ],
+  "requires": [
+    "create"
+  ]
+}

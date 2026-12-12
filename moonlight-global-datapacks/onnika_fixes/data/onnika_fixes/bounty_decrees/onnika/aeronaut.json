@@ -1,0 +1,17 @@
+{
+  "linkedProfessions": [
+    "cartographer"
+  ],
+  "objectives": [
+    "onnika_aeronaut_objs",
+    "_all_objs"
+  ],
+  "rewards": [
+    "onnika_aeronaut_rews",
+    "_all_rews"
+  ],
+  "requires": [
+    "aeronautics",
+    "simulated"
+  ]
+}

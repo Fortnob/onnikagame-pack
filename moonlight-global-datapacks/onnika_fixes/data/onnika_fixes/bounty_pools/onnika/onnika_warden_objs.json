@@ -1,0 +1,111 @@
+{
+  "requires": [
+    "twilightforest"
+  ],
+  "content": {
+    "venison": {
+      "type": "item",
+      "content": "twilightforest:raw_venison",
+      "amount": {
+        "min": 2,
+        "max": 16
+      },
+      "unitWorth": 140,
+      "rarity": "COMMON"
+    },
+    "torchberries": {
+      "type": "item",
+      "content": "twilightforest:torchberries",
+      "amount": {
+        "min": 4,
+        "max": 32
+      },
+      "unitWorth": 80,
+      "rarity": "COMMON"
+    },
+    "liveroot": {
+      "type": "item",
+      "content": "twilightforest:liveroot",
+      "amount": {
+        "min": 4,
+        "max": 24
+      },
+      "unitWorth": 90,
+      "rarity": "COMMON"
+    },
+    "arctic_fur": {
+      "type": "item",
+      "content": "twilightforest:arctic_fur",
+      "amount": {
+        "min": 2,
+        "max": 8
+      },
+      "unitWorth": 450,
+      "rarity": "UNCOMMON"
+    },
+    "raven_feather": {
+      "type": "item",
+      "content": "twilightforest:raven_feather",
+      "amount": {
+        "min": 2,
+        "max": 12
+      },
+      "unitWorth": 150,
+      "rarity": "COMMON"
+    },
+    "naga_scale": {
+      "type": "item",
+      "content": "twilightforest:naga_scale",
+      "amount": {
+        "min": 1,
+        "max": 6
+      },
+      "unitWorth": 800,
+      "rarity": "RARE"
+    },
+    "redcap": {
+      "type": "entity",
+      "content": "twilightforest:redcap",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 300,
+      "rarity": "COMMON",
+      "timeMult": 6.0
+    },
+    "skeleton_druid": {
+      "type": "entity",
+      "content": "twilightforest:skeleton_druid",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 450,
+      "rarity": "COMMON",
+      "timeMult": 6.0
+    },
+    "kobold": {
+      "type": "entity",
+      "content": "twilightforest:kobold",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 250,
+      "rarity": "COMMON",
+      "timeMult": 6.0
+    },
+    "minotaur": {
+      "type": "entity",
+      "content": "twilightforest:minotaur",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 1200,
+      "rarity": "RARE",
+      "timeMult": 6.0
+    }
+  }
+}

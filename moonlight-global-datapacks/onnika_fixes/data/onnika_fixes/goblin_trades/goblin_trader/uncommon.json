@@ -1,0 +1,69 @@
+{
+  "replace": false,
+  "trades": [
+    {
+      "type": "goblintraders:basic",
+      "offer_item": {
+        "id": "create:precision_mechanism",
+        "count": 1
+      },
+      "payment_item": {
+        "id": "minecraft:emerald",
+        "count": {
+          "min": 8,
+          "max": 11
+        }
+      },
+      "max_trades": 4,
+      "experience": 0
+    },
+    {
+      "type": "goblintraders:basic",
+      "offer_item": {
+        "id": "create:blaze_cake",
+        "count": 1
+      },
+      "payment_item": {
+        "id": "minecraft:emerald",
+        "count": {
+          "min": 5,
+          "max": 7
+        }
+      },
+      "max_trades": 4,
+      "experience": 0
+    },
+    {
+      "type": "goblintraders:basic",
+      "offer_item": {
+        "id": "aether:zanite_gemstone",
+        "count": 2
+      },
+      "payment_item": {
+        "id": "minecraft:emerald",
+        "count": {
+          "min": 4,
+          "max": 6
+        }
+      },
+      "max_trades": 6,
+      "experience": 0
+    },
+    {
+      "type": "goblintraders:basic",
+      "offer_item": {
+        "id": "twilightforest:ironwood_ingot",
+        "count": 2
+      },
+      "payment_item": {
+        "id": "minecraft:emerald",
+        "count": {
+          "min": 5,
+          "max": 7
+        }
+      },
+      "max_trades": 6,
+      "experience": 0
+    }
+  ]
+}

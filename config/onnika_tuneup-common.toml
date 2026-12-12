@@ -29,7 +29,8 @@
 	#mansions, desert and jungle temples, trial chambers, Nether fortresses, End cities, Terralith's fortified
 	#villages, mage towers and lodges, inns, pubs, taverns, a guildhall, wizard towers, a haunted manor,
 	#a fishing lodge and a lighthouse from IDAS, the Aether's Olympic citadel, the Twilight village, Ribbit
-	#villages and the Bumblezone's Honitel. Only affects chunks generated after a change.
+	#villages, the Bumblezone's Honitel, Integrated Villages' towns and airship villages, Deep Aether altar
+	#camps and the Twilight Forest's landmarks (towers, the courtyard, hedge maze, hills, lairs, the castle).
 	waystonesInMoreStructures = true
 	#Structures often build furniture out of vanilla blocks: a fence post with a pressure plate or carpet
 	#as a table, a stair as a chair. This swaps those for the Handcrafted furniture they stand in for: tables,
@@ -133,3 +134,12 @@
 	#the game starts, before modded blocks and tags exist, so they knew nothing here. With this on that is done
 	#again once tags are loaded.
 	lithiumPathCacheAfterTags = true
+	#Structures that were built before they were given a waystone get one the next time the chunk where
+	#they start loads. One with a waystone already near its middle is left alone. Each is tried once.
+	waystonesInOldStructures = true
+	#A Create fan blowing upward carries a gliding player up its air stream, like a campfire's updraft.
+	#Faster fans lift harder. Steering is kept. Both players need this on, since gliding is worked out on
+	#each player's own game.
+	fanGliderLift = true
+	#A lit Create blaze burner gives a glider the same updraft as a campfire. An empty burner gives none.
+	burnerGliderLift = true

@@ -1,0 +1,37 @@
+{
+  "replace": false,
+  "trades": [
+    {
+      "type": "goblintraders:basic",
+      "offer_item": {
+        "id": "aeronautics:propeller_bearing",
+        "count": 1
+      },
+      "payment_item": {
+        "id": "minecraft:emerald",
+        "count": {
+          "min": 12,
+          "max": 16
+        }
+      },
+      "max_trades": 2,
+      "experience": 0
+    },
+    {
+      "type": "goblintraders:basic",
+      "offer_item": {
+        "id": "twilightforest:knightmetal_ingot",
+        "count": 2
+      },
+      "payment_item": {
+        "id": "minecraft:emerald",
+        "count": {
+          "min": 10,
+          "max": 14
+        }
+      },
+      "max_trades": 3,
+      "experience": 0
+    }
+  ]
+}

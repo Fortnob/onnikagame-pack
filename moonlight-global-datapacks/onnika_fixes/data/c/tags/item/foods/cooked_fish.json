@@ -1,0 +1,33 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "hybrid_aquatic:cooked_clam",
+      "required": false
+    },
+    {
+      "id": "hybrid_aquatic:cooked_mussel",
+      "required": false
+    },
+    {
+      "id": "starcatcher:cooked_starcaught_fish",
+      "required": false
+    },
+    {
+      "id": "oceansdelight:cooked_guardian_tail",
+      "required": false
+    },
+    {
+      "id": "oceansdelight:cooked_elder_guardian_slice",
+      "required": false
+    },
+    {
+      "id": "quark:cooked_crab_leg",
+      "required": false
+    },
+    {
+      "id": "twilightdelight:cooked_helmet_crab_claw",
+      "required": false
+    }
+  ]
+}

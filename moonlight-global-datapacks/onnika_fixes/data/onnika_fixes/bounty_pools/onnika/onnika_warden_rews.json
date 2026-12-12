@@ -1,0 +1,77 @@
+{
+  "requires": [
+    "twilightforest"
+  ],
+  "content": {
+    "ironwood": {
+      "type": "item",
+      "content": "twilightforest:ironwood_ingot",
+      "amount": {
+        "min": 1,
+        "max": 6
+      },
+      "unitWorth": 700,
+      "rarity": "UNCOMMON"
+    },
+    "steeleaf": {
+      "type": "item",
+      "content": "twilightforest:steeleaf_ingot",
+      "amount": {
+        "min": 1,
+        "max": 6
+      },
+      "unitWorth": 700,
+      "rarity": "UNCOMMON"
+    },
+    "map_focus": {
+      "type": "item",
+      "content": "twilightforest:magic_map_focus",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2500,
+      "rarity": "RARE"
+    },
+    "cooked_venison": {
+      "type": "item",
+      "content": "twilightforest:cooked_venison",
+      "amount": {
+        "min": 2,
+        "max": 8
+      },
+      "unitWorth": 200,
+      "rarity": "COMMON"
+    },
+    "maze_wafer": {
+      "type": "item",
+      "content": "twilightforest:maze_wafer",
+      "amount": {
+        "min": 4,
+        "max": 16
+      },
+      "unitWorth": 120,
+      "rarity": "COMMON"
+    },
+    "charm_of_keeping": {
+      "type": "item",
+      "content": "twilightforest:charm_of_keeping_1",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 4000,
+      "rarity": "EPIC"
+    },
+    "transformation_powder": {
+      "type": "item",
+      "content": "twilightforest:transformation_powder",
+      "amount": {
+        "min": 2,
+        "max": 8
+      },
+      "unitWorth": 600,
+      "rarity": "RARE"
+    }
+  }
+}

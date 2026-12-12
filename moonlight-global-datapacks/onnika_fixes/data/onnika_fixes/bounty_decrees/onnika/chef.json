@@ -1,0 +1,19 @@
+{
+  "linkedProfessions": [
+    "butcher",
+    "farmer"
+  ],
+  "objectives": [
+    "chef_objs",
+    "onnika_chef_objs",
+    "_all_objs"
+  ],
+  "rewards": [
+    "chef_rews",
+    "onnika_chef_rews",
+    "_all_rews"
+  ],
+  "requires": [
+    "farmersdelight"
+  ]
+}

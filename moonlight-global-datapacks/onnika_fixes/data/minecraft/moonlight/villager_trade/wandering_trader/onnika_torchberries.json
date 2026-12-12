@@ -1,0 +1,21 @@
+{
+  "type": "simple",
+  "level": 1,
+  "max_trades": 8,
+  "price_multiplier": 0.05,
+  "xp": 1,
+  "price": {
+    "id": "minecraft:emerald",
+    "count": 2
+  },
+  "offer": {
+    "id": "twilightforest:torchberries",
+    "count": 4
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "twilightforest"
+    }
+  ]
+}

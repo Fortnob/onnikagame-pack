@@ -1,0 +1,36 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "aethersdelight:arkenium_ore"
+    }
+  ],
+  "processing_time": 250,
+  "results": [
+    {
+      "id": "aethersdelight:raw_arkenium"
+    },
+    {
+      "id": "aethersdelight:raw_arkenium",
+      "chance": 0.75
+    },
+    {
+      "id": "create:experience_nugget",
+      "chance": 0.75
+    },
+    {
+      "id": "aether:holystone",
+      "chance": 0.125
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "aether"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "aethersdelight"
+    }
+  ]
+}

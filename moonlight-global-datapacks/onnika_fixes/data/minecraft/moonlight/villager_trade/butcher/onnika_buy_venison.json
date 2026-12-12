@@ -1,0 +1,21 @@
+{
+  "type": "simple",
+  "level": 2,
+  "max_trades": 16,
+  "price_multiplier": 0.05,
+  "xp": 10,
+  "price": {
+    "id": "twilightforest:raw_venison",
+    "count": 6
+  },
+  "offer": {
+    "id": "minecraft:emerald",
+    "count": 1
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "twilightforest"
+    }
+  ]
+}

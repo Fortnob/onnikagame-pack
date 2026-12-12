@@ -1,0 +1,21 @@
+{
+  "type": "simple",
+  "level": 1,
+  "max_trades": 8,
+  "price_multiplier": 0.05,
+  "xp": 1,
+  "price": {
+    "id": "minecraft:emerald",
+    "count": 1
+  },
+  "offer": {
+    "id": "simulated:rope_coupling",
+    "count": 2
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "simulated"
+    }
+  ]
+}

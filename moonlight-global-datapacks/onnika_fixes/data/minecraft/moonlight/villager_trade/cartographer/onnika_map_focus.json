@@ -1,0 +1,21 @@
+{
+  "type": "simple",
+  "level": 4,
+  "max_trades": 6,
+  "price_multiplier": 0.05,
+  "xp": 15,
+  "price": {
+    "id": "minecraft:emerald",
+    "count": 6
+  },
+  "offer": {
+    "id": "twilightforest:magic_map_focus",
+    "count": 1
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "twilightforest"
+    }
+  ]
+}

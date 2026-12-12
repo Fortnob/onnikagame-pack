@@ -1,0 +1,81 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "twilightdelight:cooked_naga_meat",
+      "required": false
+    },
+    {
+      "id": "twilightdelight:cooked_naga_piece",
+      "required": false
+    },
+    {
+      "id": "twilightdelight:cooked_yeti_meat",
+      "required": false
+    },
+    {
+      "id": "twilightdelight:cooked_yeti_meat_slice",
+      "required": false
+    },
+    {
+      "id": "twilightdelight:cooked_venison_rib",
+      "required": false
+    },
+    {
+      "id": "twilightdelight:cooked_meef_slice",
+      "required": false
+    },
+    {
+      "id": "ends_delight:roasted_dragon_meat",
+      "required": false
+    },
+    {
+      "id": "ends_delight:roasted_dragon_meat_cuts",
+      "required": false
+    },
+    {
+      "id": "ends_delight:roasted_dragon_steak",
+      "required": false
+    },
+    {
+      "id": "ends_delight:roasted_shulker_meat",
+      "required": false
+    },
+    {
+      "id": "ends_delight:roasted_shulker_meat_slice",
+      "required": false
+    },
+    {
+      "id": "ends_delight:smoked_dragon_leg",
+      "required": false
+    },
+    {
+      "id": "ends_delight:dried_endermite_meat",
+      "required": false
+    },
+    {
+      "id": "ends_delight:ender_sausage",
+      "required": false
+    },
+    {
+      "id": "phantasm:behemoth_steak",
+      "required": false
+    },
+    {
+      "id": "netherexp:cooked_hogham",
+      "required": false
+    },
+    {
+      "id": "aethersdelight:cooked_wing",
+      "required": false
+    },
+    {
+      "id": "hybrid_aquatic:sirenian_steak",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:smoked_ham",
+      "required": false
+    }
+  ]
+}

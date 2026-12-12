@@ -1,0 +1,16 @@
+{
+  "linkedProfessions": [
+    "cleric"
+  ],
+  "objectives": [
+    "onnika_skyfarer_objs",
+    "_all_objs"
+  ],
+  "rewards": [
+    "onnika_skyfarer_rews",
+    "_all_rews"
+  ],
+  "requires": [
+    "aether"
+  ]
+}

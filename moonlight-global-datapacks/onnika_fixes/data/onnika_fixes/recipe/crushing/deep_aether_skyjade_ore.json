@@ -1,0 +1,36 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "deep_aether:skyjade_ore"
+    }
+  ],
+  "processing_time": 350,
+  "results": [
+    {
+      "id": "deep_aether:skyjade"
+    },
+    {
+      "id": "deep_aether:skyjade",
+      "chance": 0.75
+    },
+    {
+      "id": "create:experience_nugget",
+      "chance": 0.75
+    },
+    {
+      "id": "aether:holystone",
+      "chance": 0.125
+    }
+  ],
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "aether"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "deep_aether"
+    }
+  ]
+}

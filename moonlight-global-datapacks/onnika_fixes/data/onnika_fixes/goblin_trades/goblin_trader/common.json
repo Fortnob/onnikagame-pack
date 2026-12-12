@@ -1,0 +1,53 @@
+{
+  "replace": false,
+  "trades": [
+    {
+      "type": "goblintraders:basic",
+      "offer_item": {
+        "id": "create:super_glue",
+        "count": 1
+      },
+      "payment_item": {
+        "id": "minecraft:emerald",
+        "count": {
+          "min": 2,
+          "max": 3
+        }
+      },
+      "max_trades": 8,
+      "experience": 0
+    },
+    {
+      "type": "goblintraders:basic",
+      "offer_item": {
+        "id": "aether:ambrosium_shard",
+        "count": 8
+      },
+      "payment_item": {
+        "id": "minecraft:emerald",
+        "count": {
+          "min": 2,
+          "max": 4
+        }
+      },
+      "max_trades": 8,
+      "experience": 0
+    },
+    {
+      "type": "goblintraders:basic",
+      "offer_item": {
+        "id": "brewinandchewin:mead",
+        "count": 1
+      },
+      "payment_item": {
+        "id": "minecraft:emerald",
+        "count": {
+          "min": 1,
+          "max": 2
+        }
+      },
+      "max_trades": 8,
+      "experience": 0
+    }
+  ]
+}

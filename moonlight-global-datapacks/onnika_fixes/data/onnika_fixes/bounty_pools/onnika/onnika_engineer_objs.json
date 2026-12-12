@@ -1,0 +1,127 @@
+{
+  "requires": [
+    "create"
+  ],
+  "content": {
+    "andesite_alloy": {
+      "type": "item",
+      "content": "create:andesite_alloy",
+      "amount": {
+        "min": 8,
+        "max": 48
+      },
+      "unitWorth": 60,
+      "rarity": "COMMON"
+    },
+    "cogwheel": {
+      "type": "item",
+      "content": "create:cogwheel",
+      "amount": {
+        "min": 4,
+        "max": 24
+      },
+      "unitWorth": 90,
+      "rarity": "COMMON"
+    },
+    "shaft": {
+      "type": "item",
+      "content": "create:shaft",
+      "amount": {
+        "min": 8,
+        "max": 48
+      },
+      "unitWorth": 40,
+      "rarity": "COMMON"
+    },
+    "belt": {
+      "type": "item",
+      "content": "create:belt_connector",
+      "amount": {
+        "min": 2,
+        "max": 12
+      },
+      "unitWorth": 180,
+      "rarity": "COMMON"
+    },
+    "iron_sheet": {
+      "type": "item",
+      "content": "create:iron_sheet",
+      "amount": {
+        "min": 4,
+        "max": 24
+      },
+      "unitWorth": 160,
+      "rarity": "UNCOMMON"
+    },
+    "copper_sheet": {
+      "type": "item",
+      "content": "create:copper_sheet",
+      "amount": {
+        "min": 4,
+        "max": 24
+      },
+      "unitWorth": 120,
+      "rarity": "COMMON"
+    },
+    "brass_ingot": {
+      "type": "item",
+      "content": "create:brass_ingot",
+      "amount": {
+        "min": 2,
+        "max": 16
+      },
+      "unitWorth": 400,
+      "rarity": "UNCOMMON"
+    },
+    "andesite_casing": {
+      "type": "item",
+      "content": "create:andesite_casing",
+      "amount": {
+        "min": 2,
+        "max": 16
+      },
+      "unitWorth": 200,
+      "rarity": "COMMON"
+    },
+    "brass_casing": {
+      "type": "item",
+      "content": "create:brass_casing",
+      "amount": {
+        "min": 1,
+        "max": 8
+      },
+      "unitWorth": 700,
+      "rarity": "RARE"
+    },
+    "precision_mechanism": {
+      "type": "item",
+      "content": "create:precision_mechanism",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 3000,
+      "rarity": "EPIC"
+    },
+    "electron_tube": {
+      "type": "item",
+      "content": "create:electron_tube",
+      "amount": {
+        "min": 1,
+        "max": 8
+      },
+      "unitWorth": 600,
+      "rarity": "RARE"
+    },
+    "press": {
+      "type": "item",
+      "content": "create:mechanical_press",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 1200,
+      "rarity": "UNCOMMON"
+    }
+  }
+}

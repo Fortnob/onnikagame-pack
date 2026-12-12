@@ -1,0 +1,37 @@
+{
+  "replace": false,
+  "trades": [
+    {
+      "type": "goblintraders:basic",
+      "offer_item": {
+        "id": "minecraft:emerald",
+        "count": 2
+      },
+      "payment_item": {
+        "id": "create:raw_zinc",
+        "count": {
+          "min": 6,
+          "max": 10
+        }
+      },
+      "max_trades": 12,
+      "experience": 0
+    },
+    {
+      "type": "goblintraders:basic",
+      "offer_item": {
+        "id": "create:zinc_ingot",
+        "count": 6
+      },
+      "payment_item": {
+        "id": "minecraft:emerald",
+        "count": {
+          "min": 2,
+          "max": 3
+        }
+      },
+      "max_trades": 8,
+      "experience": 0
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "twilightdelight:raw_naga_meat",
+      "required": false
+    },
+    {
+      "id": "twilightdelight:raw_naga_piece",
+      "required": false
+    },
+    {
+      "id": "twilightdelight:raw_yeti_meat",
+      "required": false
+    },
+    {
+      "id": "twilightdelight:raw_yeti_meat_slice",
+      "required": false
+    },
+    {
+      "id": "twilightdelight:raw_venison_rib",
+      "required": false
+    },
+    {
+      "id": "twilightdelight:raw_meef_slice",
+      "required": false
+    },
+    {
+      "id": "ends_delight:raw_dragon_meat",
+      "required": false
+    },
+    {
+      "id": "ends_delight:raw_dragon_meat_cuts",
+      "required": false
+    },
+    {
+      "id": "ends_delight:shulker_meat",
+      "required": false
+    },
+    {
+      "id": "ends_delight:shulker_meat_slice",
+      "required": false
+    },
+    {
+      "id": "ends_delight:raw_ender_mite_meat",
+      "required": false
+    },
+    {
+      "id": "ends_delight:raw_ender_sausage",
+      "required": false
+    },
+    {
+      "id": "ends_delight:dragon_leg",
+      "required": false
+    },
+    {
+      "id": "phantasm:behemoth_meat",
+      "required": false
+    },
+    {
+      "id": "netherexp:hogham",
+      "required": false
+    },
+    {
+      "id": "aethersdelight:wing",
+      "required": false
+    },
+    {
+      "id": "hybrid_aquatic:sirenian_beef",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:ham",
+      "required": false
+    }
+  ]
+}

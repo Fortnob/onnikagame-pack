@@ -1,0 +1,21 @@
+{
+  "type": "simple",
+  "level": 2,
+  "max_trades": 16,
+  "price_multiplier": 0.05,
+  "xp": 10,
+  "price": {
+    "id": "aether:ambrosium_shard",
+    "count": 8
+  },
+  "offer": {
+    "id": "minecraft:emerald",
+    "count": 1
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "aether"
+    }
+  ]
+}

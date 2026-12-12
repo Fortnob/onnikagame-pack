@@ -1,0 +1,75 @@
+{
+  "type": "neoforge:add_table",
+  "conditions": [
+    {
+      "condition": "minecraft:any_of",
+      "terms": [
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "integrated_villages:chests/airship_village/airship_village"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "integrated_villages:chests/airship_village/airship_village_cartographer"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "integrated_villages:chests/airship_village/airship_village_library"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "integrated_villages:chests/airship_village/airship_village_mason"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "integrated_villages:chests/airship_village/airship_village_fletcher"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "integrated_villages:chests/airship_village/airship_village_leatherworker"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "cr_aero_structures:chests/engineering_loot"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "cr_aero_structures:chests/resources"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "cr_aero_structures:chests/pillagers_resources"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "cr_aero_structures:chests/wandering_trader"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "cr_aero_structures:chests/plane"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "aeronauticsdiscovery:chests/village_balloon"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "aether:chests/ruined_portal"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "aether:chests/dungeon/bronze/bronze_dungeon"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "aether_villages:chests/olympic_citadel/olympic_citadel_normal"
+        },
+        {
+          "condition": "neoforge:loot_table_id",
+          "loot_table_id": "aether_villages:chests/olympic_citadel/olympic_citadel_supply"
+        }
+      ]
+    }
+  ],
+  "table": "onnika_fixes:chests/airship_parts_early"
+}

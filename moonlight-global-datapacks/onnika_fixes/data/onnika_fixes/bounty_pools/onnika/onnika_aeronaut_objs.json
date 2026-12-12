@@ -1,0 +1,99 @@
+{
+  "requires": [
+    "aeronautics",
+    "simulated"
+  ],
+  "content": {
+    "envelope": {
+      "type": "item",
+      "content": "aeronautics:white_envelope",
+      "amount": {
+        "min": 4,
+        "max": 24
+      },
+      "unitWorth": 90,
+      "rarity": "COMMON"
+    },
+    "propeller": {
+      "type": "item",
+      "content": "aeronautics:andesite_propeller",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 700,
+      "rarity": "COMMON"
+    },
+    "wooden_propeller": {
+      "type": "item",
+      "content": "aeronautics:wooden_propeller",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 500,
+      "rarity": "COMMON"
+    },
+    "rope": {
+      "type": "item",
+      "content": "simulated:rope_coupling",
+      "amount": {
+        "min": 2,
+        "max": 8
+      },
+      "unitWorth": 250,
+      "rarity": "COMMON"
+    },
+    "spring": {
+      "type": "item",
+      "content": "simulated:spring",
+      "amount": {
+        "min": 2,
+        "max": 8
+      },
+      "unitWorth": 250,
+      "rarity": "COMMON"
+    },
+    "burner": {
+      "type": "item",
+      "content": "aeronautics:adjustable_burner",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 1400,
+      "rarity": "UNCOMMON"
+    },
+    "honey_glue": {
+      "type": "item",
+      "content": "simulated:honey_glue",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 1200,
+      "rarity": "UNCOMMON"
+    },
+    "levitite": {
+      "type": "item",
+      "content": "aeronautics:levitite",
+      "amount": {
+        "min": 2,
+        "max": 8
+      },
+      "unitWorth": 900,
+      "rarity": "RARE"
+    },
+    "phantom": {
+      "type": "entity",
+      "content": "minecraft:phantom",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 600,
+      "rarity": "UNCOMMON",
+      "timeMult": 6.0
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "requires": [
+    "irons_spellbooks"
+  ],
+  "content": {
+    "arcane_essence": {
+      "type": "item",
+      "content": "irons_spellbooks:arcane_essence",
+      "amount": {
+        "min": 2,
+        "max": 16
+      },
+      "unitWorth": 350,
+      "rarity": "COMMON"
+    },
+    "common_ink": {
+      "type": "item",
+      "content": "irons_spellbooks:common_ink",
+      "amount": {
+        "min": 1,
+        "max": 6
+      },
+      "unitWorth": 300,
+      "rarity": "COMMON"
+    },
+    "magic_cloth": {
+      "type": "item",
+      "content": "irons_spellbooks:magic_cloth",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 900,
+      "rarity": "UNCOMMON"
+    },
+    "cinder_essence": {
+      "type": "item",
+      "content": "irons_spellbooks:cinder_essence",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 900,
+      "rarity": "UNCOMMON"
+    },
+    "amethyst": {
+      "type": "item",
+      "content": "minecraft:amethyst_shard",
+      "amount": {
+        "min": 4,
+        "max": 24
+      },
+      "unitWorth": 100,
+      "rarity": "COMMON"
+    },
+    "lapis": {
+      "type": "item",
+      "content": "minecraft:lapis_lazuli",
+      "amount": {
+        "min": 8,
+        "max": 32
+      },
+      "unitWorth": 60,
+      "rarity": "COMMON"
+    },
+    "necromancer": {
+      "type": "entity",
+      "content": "irons_spellbooks:necromancer",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 1500,
+      "rarity": "RARE",
+      "timeMult": 6.0
+    }
+  }
+}

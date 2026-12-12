@@ -6,7 +6,7 @@ hash = "a1bdbd84f5af95c2de06cb8e8d05a9b34595a2f8bffc8a34590e605ac66f3eb9"
 
 [[files]]
 file = "config/DistantHorizons.toml"
-hash = "88fefb5d4ef9d92d6cf252c83e71cf9794c289d8a937179b39de5aad198b012c"
+hash = "1a5f511540543e18cc3814630a0da3453541442afb8ef78044175ac28f2f67da"
 
 [[files]]
 file = "config/EndRemastered-NeoForge/Eyes/black_eye.json"
@@ -286,7 +286,7 @@ hash = "1096282a21ab701190580689026d2a82936806e119e375fd64d0b11a2d4ac846"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "c8e7a01d05dd3e06e591b83fc7b98d1d2fef9af04829aff8db2c55d82773a8cd"
+hash = "ee94f3a880c875e372ad3d499623f8ee8736c6d6618c82decfce8ebc0b126fe6"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -890,7 +890,7 @@ hash = "47a015989efd4754fbf33a225f07328998919fde0a2b388c6fdf8316f38bf19a"
 
 [[files]]
 file = "config/c2me.toml"
-hash = "ccf243caa9818d4b03cf5d961bcbca6315a797a1873cc9544e74774121079ba0"
+hash = "704ddb67fbc16b4ff8b1efd21da080f3b19fb3e3560068010c885077fd22242d"
 
 [[files]]
 file = "config/carryon-client.toml"
@@ -1602,7 +1602,7 @@ hash = "ee0a62a6343886f8c93798e6507e66020f2925844057c4d116f793ae6fb3e062"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "f8eab1ecef83b9547051ecb0a69d227c2a12880903d28706be8e1a14a0110479"
+hash = "9574bd43567ae169c710da78443253093f23d1f5829963594ae81e9671702051"
 
 [[files]]
 file = "config/fancytabsections-client.toml"
@@ -5646,7 +5646,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "a8a5e7ae5df94b088001def0b94c5a59b58bc98a632fc93cb88fa8bba77869ca"
+hash = "7bd81e10c1745c3dd94b186205bc9d6783ea1a3d98b2577bf7bddf73a89daa7d"
 preserve = true
 
 [[files]]
@@ -5887,7 +5887,7 @@ hash = "c2308655ca1492bd6d8c1991adaddb977f1ac4a253b1d361d634db52d1f9210c"
 
 [[files]]
 file = "config/onnika_tuneup-common.toml"
-hash = "a7c56be9d1fd6f865dfd6e1198a9b3f0436816b7c016c5a2295698dff075b344"
+hash = "f2e55f1e226d068dfbd4c80d98219e796430968a3c6b9f07a36efd01524f417c"
 
 [[files]]
 file = "config/overflowingbars-client.toml"
@@ -5895,7 +5895,7 @@ hash = "9037e801784c5d10420d23445e1086e8ac39480bce15eef4b73d9b519a373561"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "b15be42cc064d5b8b8dd240bf53c7d90b6eeb3fd4ac3c4d5bc875612d874c6eb"
+hash = "29d517551bddb0b715450e90d0a793131c25e29db0f61246b4953c0cb1fe092d"
 
 [[files]]
 file = "config/packforge.json"
@@ -5979,7 +5979,7 @@ hash = "a012247b58dd061928e5b69c7b2d44c3ab0fd1c3c1880e47d0260b3bacb1adb6"
 
 [[files]]
 file = "config/rsls.properties"
-hash = "a13d3131a787ce5714cf5ba9a4c7fc0ebd73f0469e81016c5af4835dc4690e22"
+hash = "3484e8153758e4f110f4263b832bd97b5bbd0fadc8949ec2a5e9c861038a4b14"
 
 [[files]]
 file = "config/sable-client.toml"
@@ -6459,7 +6459,7 @@ hash = "d985bfc68899c91aa642736400472f6ab876dedaaef4b8c31f38b52d48de633d"
 
 [[files]]
 file = "config/zfastnoise.mixin.properties"
-hash = "41bee404b4bae2d0418e213245e8081f37660a5dd6859603f78e183d7685dd0e"
+hash = "c5489c10c8078724a18db115ebe92b8e5df71c22f758cff0c3cd5feaec98bda9"
 
 [[files]]
 file = "data/fabricDefaultResourcePacks.dat"
@@ -7356,7 +7356,7 @@ metafile = true
 
 [[files]]
 file = "mods/onnika_tuneup-0.1.0.jar"
-hash = "53d3ef9a659c691b7674f38d77bbaa4f16c808988fb7ec62807d25981071d503"
+hash = "51cbe615af5d41195fa595e605c9a42fddab16cef345f4bff11a01125bc74084"
 
 [[files]]
 file = "mods/overflowingbars-v21-1-1-1-21-1-neoforge.pw.toml"
@@ -7980,6 +7980,38 @@ file = "moonlight-global-datapacks/onnika_fixes/data/artifacts/worldgen/placed_f
 hash = "ac851092f1ed786b166cb5f0a7fc1cd68dfb53a071557986dee1aabbaf53390b"
 
 [[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/c/tags/item/drinks/milk.json"
+hash = "a0e49b57d49edf0426f5b739d64fe82b3c2354acb109f397ba730ce04ddf1eae"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/c/tags/item/foods/cooked_chicken.json"
+hash = "274d89e86fde0bb09ef4575c418fe5f7225ba818152fed1db238f643dc5ae7fc"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/c/tags/item/foods/cooked_egg.json"
+hash = "4932d131039d3d50597d4521d116f3985be1e5e515c6617c4c1f989a1592e4db"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/c/tags/item/foods/cooked_fish.json"
+hash = "1a51127601afa01b35093dc397aa68838b1c1f8fa80d59e22e4b16c7f729821b"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/c/tags/item/foods/cooked_meat.json"
+hash = "89fedff6e3518de0d8e4018e5ea02f532cc1045f2a8091dea9a778854e06c069"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/c/tags/item/foods/raw_chicken.json"
+hash = "0f7683ef6b3a5b82bb1f94270588ce6cda5a6562f050a46e314458ceb5f8ce56"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/c/tags/item/foods/raw_fish.json"
+hash = "71e2f75d82b896286f9d791354553fb8e12ce45b1ea08a0524b536570ebec79d"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/c/tags/item/foods/raw_meat.json"
+hash = "51961fcb50588009eb0ff421f4f427873c038d2b4324d8ae33a93a25c17a7510"
+
+[[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/c/tags/item/hidden_from_recipe_viewers.json"
 hash = "6930f785893b99d8d3e015b4be10f82cd3756e042927958b40e7ecab5799743c"
 
@@ -8032,6 +8064,78 @@ file = "moonlight-global-datapacks/onnika_fixes/data/minecraft/advancement/adven
 hash = "d68d7a91829b370040961ca011541b6b5727e56abf4efaf5f54a6ed55fe4e4f5"
 
 [[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/minecraft/moonlight/villager_trade/butcher/onnika_bacon.json"
+hash = "125ec8f358607954c3b3630d1b81ff4283bda0f459583b9c65f1792553d99868"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/minecraft/moonlight/villager_trade/butcher/onnika_buy_venison.json"
+hash = "e7bf704c1377ad75704cca3efadc1b969ee55728d58085075bef1b4e57b1c745"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/minecraft/moonlight/villager_trade/butcher/onnika_smoked_ham.json"
+hash = "baa3b011f20c36abe5317a7f04f6d080acea47635ae488ad8ceee9137df3dbf2"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/minecraft/moonlight/villager_trade/cartographer/onnika_map_focus.json"
+hash = "7900ab09e0ebeae69e6fa10654ce33a3eb55ce4e85ecdd188bf41dc9d5050d4a"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/minecraft/moonlight/villager_trade/cleric/onnika_ambrosium.json"
+hash = "79e571a6c5f24870b016b7924a07e5f4c9f34389afee9c6757b1559d9ceadde4"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/minecraft/moonlight/villager_trade/farmer/onnika_buy_blueberries.json"
+hash = "3422096f6154819be6320e8bf852f506c8b71bdf57f49a95c989af3bcd3355d6"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/minecraft/moonlight/villager_trade/fisherman/onnika_cod_slices.json"
+hash = "fdf0690d013420059a72747f825266b3a84c51d7e13056746c1de23f27f95b56"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/minecraft/moonlight/villager_trade/mason/onnika_holystone.json"
+hash = "1b4d44f9462c1cd6dcc479c5cad1913a2f8257a63a700104edff3fc42f4ff1b7"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/minecraft/moonlight/villager_trade/toolsmith/onnika_andesite_alloy.json"
+hash = "62bfa97b0a56ace7fe359776e6d3fa78a132df4e69b9467ff483434fd28c55f9"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/minecraft/moonlight/villager_trade/toolsmith/onnika_buy_zinc.json"
+hash = "ada91822375b21d5579ab8aa3a75040083c5d23355ddaf579f30ad91f4dcf298"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/minecraft/moonlight/villager_trade/toolsmith/onnika_create_goggles.json"
+hash = "7e5975941b3308fd4a84a25e3000b55fa97f282aa0b2c23dc1a2928e492db9c9"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/minecraft/moonlight/villager_trade/toolsmith/onnika_create_wrench.json"
+hash = "d6377924263e9cc8025ec74de54106820bedccf10d7d2a06be6331ae9c3ff0a7"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/minecraft/moonlight/villager_trade/wandering_trader/onnika_envelopes.json"
+hash = "3efcf72f1e9b59f28f281252261f279c537e3a9436b96bd5e25ed68b3cd0d084"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/minecraft/moonlight/villager_trade/wandering_trader/onnika_golden_amber.json"
+hash = "1ef8c9994a6a5028c727a0c44b4de33c4b91b0648d5c850326a936e94f056976"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/minecraft/moonlight/villager_trade/wandering_trader/onnika_honey_glue.json"
+hash = "9265a05a0002ddf121cedda686025050f1444fb302e28b992eeddc205978e8cb"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/minecraft/moonlight/villager_trade/wandering_trader/onnika_propeller.json"
+hash = "9fe2a18a20cac57bb49c4b1ac44d7f34f2fe798a66ae79c5b3a1d5abfa846fd7"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/minecraft/moonlight/villager_trade/wandering_trader/onnika_rope_couplings.json"
+hash = "5c94c7ee05232cbe49551357d37c69eb59f512c96def3ec04020eae9db060b84"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/minecraft/moonlight/villager_trade/wandering_trader/onnika_torchberries.json"
+hash = "0dad1c28df473cac7fa4b0ed0ae196f423bab2300730ce8ced8fe8b2c718b179"
+
+[[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/minecraft/worldgen/template_pool/cook_additions_1_pool.json"
 hash = "becc6172ebb3230ff228939c6503eb7eeb55c2bbf6e15e2f3d93593456df6ba6"
 
@@ -8081,7 +8185,7 @@ hash = "94cc38ac81f8eccde47011cf3bbcf7d27db0da98c0750a38879127cc16f7b158"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/neoforge/loot_modifiers/global_loot_modifiers.json"
-hash = "f5da4196de374d28131242a9de4e593adae2a354fefdca77d9ff0484a6740430"
+hash = "7783a0709687b52b67573ef3cbc94556d9b6a334f2cac9d7ab1f06df0aa12bac"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/netherexp/advancement/nether/soul_sand_valley/big_brain_time.json"
@@ -8092,8 +8196,112 @@ file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/advancement/qu
 hash = "e822193272a2d48f037f2aa85b79cd1d67cb08e72abfbc4d63d99e3009bd0aef"
 
 [[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_decrees/onnika/aeronaut.json"
+hash = "da8951c3ef3505771f5b43f42a5d950baa01b22ff36215c10a252e5dcdbc7396"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_decrees/onnika/arcanist.json"
+hash = "08072e074dbed247d971d601baf86a3af7cff463ce96060a4e471fdbef75a695"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_decrees/onnika/carpenter.json"
+hash = "e90004c19e123d80366dee328498e976e0ca6823f41fc86528219ac4ace522d8"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_decrees/onnika/chef.json"
+hash = "1423219871b651bec9b617f18de3ea14f8efb8a8a89dc499b4fe351e4209fbf4"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_decrees/onnika/engineer.json"
+hash = "0d03270a16e5eb043b33f6231635e1044051b5ffe0e31bec39bc79b7d02e82a3"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_decrees/onnika/skyfarer.json"
+hash = "875ee4850c1dd87d39db918bbdf918565aa3d45db6159cfed49e45396d87f7c4"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_decrees/onnika/warden.json"
+hash = "6eb0f33a721817ad616ebfeb4ee4ac9300377643c5a750fddf7ae659b404ff84"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_pools/onnika/onnika_aeronaut_objs.json"
+hash = "7ae8be507fb031c9854349c2d876f837621cd2b418c77e6b44e33c87af991946"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_pools/onnika/onnika_aeronaut_rews.json"
+hash = "2d4b108199c84b5f9ad57dbd11e7bafc2ea662e8c20f968571435d7147f326d1"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_pools/onnika/onnika_arcanist_objs.json"
+hash = "581e7ae7210244c1cb5114e07b4af9d552df5def0b32bbff684cd598a660aaef"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_pools/onnika/onnika_arcanist_rews.json"
+hash = "f9c48d47d10d3f41f6bb474b12c2e3d355ab58f97ceeab96323ed19317c9345a"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_pools/onnika/onnika_chef_objs.json"
+hash = "9dd9e0752e00efcde3ccaf5080e3d5cdc3f602c5244c45b8ccdd49759a97d4f8"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_pools/onnika/onnika_chef_rews.json"
+hash = "7ada78d90cba0f328d5b74267cbdec9ce86100a587b1dcbeb2a368fb955f80b9"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_pools/onnika/onnika_engineer_objs.json"
+hash = "a184f9525da0be6b5f10b4db6fa230298ccca94db14eeb76c57d766b31f381c5"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_pools/onnika/onnika_engineer_rews.json"
+hash = "2ca473b48f007591fb81c572ae56baadf0bb46f6d4820d4467ee4ffcb27542d2"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_pools/onnika/onnika_skyfarer_objs.json"
+hash = "ba3d6e14dbf35ca89a0f22d95e2879c37d1a04413318fc314ccec04ec6ee7432"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_pools/onnika/onnika_skyfarer_rews.json"
+hash = "c63b4b011094296778d6f2cb986d2d5519b661b7468a27211103e1e0a45030cf"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_pools/onnika/onnika_warden_objs.json"
+hash = "40105dfebf8eeeb42d638866627b39661df7a087e258d5f6cb5170671b26c820"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_pools/onnika/onnika_warden_rews.json"
+hash = "110f97f1ed96cc26ea647f5cc281612834e2c6701a91c7254563f4376d45028c"
+
+[[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/function/quest_book.mcfunction"
 hash = "6dc695223aad9377dc4c177887927bcb75c408f2ee1d13d47b2e2063e9ee2fac"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/goblin_trades/goblin_trader/common.json"
+hash = "01f52c7e93756df1bf05e198cc786ad94a9f4116a736502687117f60d8c093db"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/goblin_trades/goblin_trader/rare.json"
+hash = "43d66a7ab89e4cc1a7744f9e75af0aa2448942cfae2290d4525918930d5ab07a"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/goblin_trades/goblin_trader/uncommon.json"
+hash = "9d680e1cef406d5bd31d7a55c8b6d989a82fcfd7825422fe483479eeadcf5ce8"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/goblin_trades/vein_goblin_trader/common.json"
+hash = "dcbe2edfb55f9121ab1a89aa0feeebe75249aee6a338e0f77dff528a0d2125be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/goblin_trades/vein_goblin_trader/uncommon.json"
+hash = "efa521f1a40e22bbc84efbbc92219a7ef1cb567a1f1920b85e0ba8f3d36d24c1"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/loot_modifiers/airship_parts_early.json"
+hash = "f0345fca9628777f47f886fa0ef279d9e264be8898b4705b7f4063d70d6a6e74"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/loot_modifiers/airship_parts_late.json"
+hash = "bbafa7be6c8245821af53d820c92b9c553c3633db0f854acc487a02cdcd6fa2b"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/loot_modifiers/parity/dungeon_backpack.json"
@@ -8140,8 +8348,164 @@ file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/loot_modifiers
 hash = "25c295b4325251f4f7aaf0c805edca0076541c01d6bcbd8a4d5f31d51cf0b012"
 
 [[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/loot_table/chests/airship_parts_early.json"
+hash = "0c5e39501f7b6b78b0cc4d0eda8b42bdcd7995c5ae8b970d3b3eb3f39df91272"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/loot_table/chests/airship_parts_late.json"
+hash = "a5427fe58106f1294511a8afcbe6331d0bab804cc01d1777fcd634835a4eaf4b"
+
+[[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/loot_table/chests/travel_supplies.json"
 hash = "c285839178ce0ca65b1725fc849a71ed282c0c97e9993a7aea0dbc30b0edfffd"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/crushing/aether_ambrosium_ore.json"
+hash = "afa0aa71383b3cb10bbb31a72e793346be6b6dbe6f31445514144bb12a15e810"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/crushing/aether_zanite_ore.json"
+hash = "08130f1b683c1b400a634b02080468fb76e69b051cfca219e9c3a1041dc21704"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/crushing/aethersdelight_arkenium_ore.json"
+hash = "cc2caf1545547c6563ca531634ec63d3b50abe3991d8c0b17d4d9ec7ff5e5bbe"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/crushing/deep_aether_skyjade_ore.json"
+hash = "7b6534144cc8ec635a12d137693f2bfed9edd0096547686513e46dcf06c47928"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/crushing/netherexp_fossil_fuel_ore.json"
+hash = "3b67f3b3f7c0940ea70a9b39efa0f22dca5235866f2fadf711b35873d48243ea"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/crushing/netherexp_fossil_ore.json"
+hash = "9d858a997dbae37875d753be6125fddba6318fd73cf6568c834f6723619a0057"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/crushing/netherexp_silt_flint_ore.json"
+hash = "1c0290f193b67e31135d854282c2839b3fd85e8284882098cc24d692f2ba3e4a"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/crushing/phantasm_cirite_iron_ore.json"
+hash = "94727dc666df403d137c1e1b678fbb5846bba2dbdf3bc67c8e43f49fdb09c087"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/cutting/deep_aether_cooked_aerglow_fish.json"
+hash = "71590b9785b6e4d1334d30b17c8903f2b6136ca7b0632f3dbcee65b2a3f96d76"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/cutting/deep_aether_cooked_quail.json"
+hash = "21257765e144fe57835695c157bc797d66752ed58b32c3e88cc140ef99cb7668"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/cutting/deep_aether_raw_aerglow_fish.json"
+hash = "8e89cdde635ddf898eac9b18bc7126731f3302ef06bd88792520aa89b52843f7"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/cutting/deep_aether_raw_quail.json"
+hash = "7b4404ecfd93780a579e71361457b7e36987dbaa7e775e1df109f7d3fb5c0865"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/cutting/deeperdarker_angler_fish.json"
+hash = "dcf3f64e2c3da6b1e40c89e54e7abd60b79a3d56799e0ccf22d7a222929694a6"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/cutting/deeperdarker_cooked_angler_fish.json"
+hash = "8a5cbd11a53fbd3c24e5569490cca602e5bf81990d5c7cf4a6535b819d93ed0e"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/cutting/naturalist_anglerfish.json"
+hash = "37eadf9e3d83fcaa4fd57ba27c1953fc432b71022e2de27711b4e1dfe2dfc560"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/cutting/naturalist_bass.json"
+hash = "237d9a25c5136ac5d7a5dd73579dffc77d9fd0d53bc3a47d09999e0ff4803c6d"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/cutting/naturalist_blobfish.json"
+hash = "c086f29308a61dccf4251d5c348e5eef91e78e9279c94dc89494ebaad1c664ba"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/cutting/naturalist_bushmeat.json"
+hash = "7428ba87c479929afb1d7f78b6f9f44eaa4eb8944975479b24798208c91d9f7c"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/cutting/naturalist_catfish.json"
+hash = "53bd74cff2dbf53641db6d8804bdd20c96464911b54415aa5cb40d35ffef120f"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/cutting/naturalist_cooked_anglerfish.json"
+hash = "0b21621c31b0e48eba463a830113a473c3f7ae55afe2a4bf896a62951a965927"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/cutting/naturalist_cooked_bass.json"
+hash = "31c07a4aca5f278ffb3991b48b28766245616c837bf3964c50591fb3b5f25555"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/cutting/naturalist_cooked_blobfish.json"
+hash = "5a8c09a98f5f29c8c448c45ba377eb10c2ead34c0860642e6c13802dfb43dafc"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/cutting/naturalist_cooked_catfish.json"
+hash = "1646b9da4dcf4b60a4f321e55fe5e0a5c4977bc9532bc197c270d997f9df3b84"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/cutting/naturalist_cooked_drumstick.json"
+hash = "c4233367f4d53ba6a090b0179ed23706371a1b4236bc40180e593f98793260bd"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/cutting/naturalist_cooked_duck.json"
+hash = "6bb45c8bea5922500a1987abea448b1ba95ee908620c28e3a60fec794d6f18ff"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/cutting/naturalist_cooked_piranha.json"
+hash = "63b08d49e620569111ca0023dc93ad7447323242044c8a3631de2abf7653a65f"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/cutting/naturalist_cooked_venison.json"
+hash = "3d765c06825af00fd23fd877b71e1910fab8c4987c71630eed0abf0b803a5c14"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/cutting/naturalist_drumstick.json"
+hash = "44bb43dfa8e131caf003461f2ecfc10d258625043c86ad961d63d04c44fc72b9"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/cutting/naturalist_duck.json"
+hash = "c481697b0522e3fff1edf8481e0998d9f6d01aaaf286adb0ea617376c4152a4a"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/cutting/naturalist_mammoth_meat.json"
+hash = "6950c510420f346bdeb3d15189a47f8ddeff5ecefc1c4373e3d42536e0a8986e"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/cutting/naturalist_piranha.json"
+hash = "067fbf1013c7296aeb2faa29d6f11c8c730c63d56c79887df4c86228fc395ce7"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/cutting/naturalist_venison.json"
+hash = "a9d5d7d83844344cb697fdfe7489cbc8653c7ae1a354f03393ce07333855a65d"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/cutting/netherexp_cooked_hogham.json"
+hash = "93dcc42abdc0022a183b2b5f0270424b2aaf396ee94f0a92a8f262855c496a4b"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/cutting/netherexp_hogham.json"
+hash = "0dfaaa86f08273b94939082995ee948ef404660621a9fdaad87183e0a9bdd859"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/cutting/phantasm_behemoth_meat.json"
+hash = "f664f5fececa3e89775365a1305ed6e452019dbeba0c93d2281abaaf2c209594"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/cutting/twilightforest_cooked_meef.json"
+hash = "5e1445e798643949b5af7d3d3fa0d17d6b8c039930320ef43b01c37418ba1c9c"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/cutting/twilightforest_raw_meef.json"
+hash = "056772b46da906169288caa2cf40e63faf8641cecd35b42107ffbcaa59357014"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/tags/block/none.json"

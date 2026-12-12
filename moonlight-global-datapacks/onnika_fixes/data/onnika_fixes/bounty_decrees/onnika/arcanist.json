@@ -1,0 +1,16 @@
+{
+  "linkedProfessions": [
+    "librarian"
+  ],
+  "objectives": [
+    "onnika_arcanist_objs",
+    "_all_objs"
+  ],
+  "rewards": [
+    "onnika_arcanist_rews",
+    "_all_rews"
+  ],
+  "requires": [
+    "irons_spellbooks"
+  ]
+}

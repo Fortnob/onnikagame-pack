@@ -11,6 +11,8 @@
     "onnika_fixes:parity/fortress_backpack_gold",
     "onnika_fixes:parity/stronghold_resonarium",
     "onnika_fixes:parity/stronghold_library_spells",
-    "onnika_fixes:travel_supplies"
+    "onnika_fixes:travel_supplies",
+    "onnika_fixes:airship_parts_early",
+    "onnika_fixes:airship_parts_late"
   ]
 }

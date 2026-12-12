@@ -1,0 +1,89 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "hybrid_aquatic:blobfish",
+      "required": false
+    },
+    {
+      "id": "hybrid_aquatic:pleco",
+      "required": false
+    },
+    {
+      "id": "hybrid_aquatic:hagfish",
+      "required": false
+    },
+    {
+      "id": "hybrid_aquatic:clam",
+      "required": false
+    },
+    {
+      "id": "hybrid_aquatic:mussel",
+      "required": false
+    },
+    {
+      "id": "cataclysm:lionfish",
+      "required": false
+    },
+    {
+      "id": "crittersandcompanions:koi_fish",
+      "required": false
+    },
+    {
+      "id": "seadwellers:snatcherfish",
+      "required": false
+    },
+    {
+      "id": "seadwellers:mussel",
+      "required": false
+    },
+    {
+      "id": "starcatcher:starcaught_fish",
+      "required": false
+    },
+    {
+      "id": "starcatcher_delight:starcaught_fillet_common",
+      "required": false
+    },
+    {
+      "id": "starcatcher_delight:starcaught_fillet_uncommon",
+      "required": false
+    },
+    {
+      "id": "starcatcher_delight:starcaught_fillet_rare",
+      "required": false
+    },
+    {
+      "id": "starcatcher_delight:starcaught_fillet_epic",
+      "required": false
+    },
+    {
+      "id": "starcatcher_delight:starcaught_fillet_legendary",
+      "required": false
+    },
+    {
+      "id": "oceansdelight:tentacles",
+      "required": false
+    },
+    {
+      "id": "oceansdelight:cut_tentacles",
+      "required": false
+    },
+    {
+      "id": "oceansdelight:guardian_tail",
+      "required": false
+    },
+    {
+      "id": "oceansdelight:elder_guardian_slice",
+      "required": false
+    },
+    {
+      "id": "quark:crab_leg",
+      "required": false
+    },
+    {
+      "id": "twilightdelight:helmet_crab_claw",
+      "required": false
+    }
+  ]
+}

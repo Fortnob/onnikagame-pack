@@ -1,0 +1,110 @@
+{
+  "requires": [
+    "aether"
+  ],
+  "content": {
+    "ambrosium": {
+      "type": "item",
+      "content": "aether:ambrosium_shard",
+      "amount": {
+        "min": 4,
+        "max": 32
+      },
+      "unitWorth": 80,
+      "rarity": "COMMON"
+    },
+    "zanite": {
+      "type": "item",
+      "content": "aether:zanite_gemstone",
+      "amount": {
+        "min": 2,
+        "max": 12
+      },
+      "unitWorth": 300,
+      "rarity": "UNCOMMON"
+    },
+    "golden_amber": {
+      "type": "item",
+      "content": "aether:golden_amber",
+      "amount": {
+        "min": 4,
+        "max": 24
+      },
+      "unitWorth": 120,
+      "rarity": "COMMON"
+    },
+    "aechor_petal": {
+      "type": "item",
+      "content": "aether:aechor_petal",
+      "amount": {
+        "min": 2,
+        "max": 12
+      },
+      "unitWorth": 200,
+      "rarity": "COMMON"
+    },
+    "swet_ball": {
+      "type": "item",
+      "content": "aether:swet_ball",
+      "amount": {
+        "min": 4,
+        "max": 16
+      },
+      "unitWorth": 120,
+      "rarity": "COMMON"
+    },
+    "blue_berry": {
+      "type": "item",
+      "content": "aether:blue_berry",
+      "amount": {
+        "min": 8,
+        "max": 48
+      },
+      "unitWorth": 40,
+      "rarity": "COMMON"
+    },
+    "skyroot": {
+      "type": "item",
+      "content": "aether:skyroot_planks",
+      "amount": {
+        "min": 16,
+        "max": 64
+      },
+      "unitWorth": 15,
+      "rarity": "COMMON"
+    },
+    "cockatrice": {
+      "type": "entity",
+      "content": "aether:cockatrice",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 550,
+      "rarity": "COMMON",
+      "timeMult": 6.0
+    },
+    "zephyr": {
+      "type": "entity",
+      "content": "aether:zephyr",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 800,
+      "rarity": "UNCOMMON",
+      "timeMult": 6.0
+    },
+    "whirlwind": {
+      "type": "entity",
+      "content": "aether:whirlwind",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 500,
+      "rarity": "UNCOMMON",
+      "timeMult": 6.0
+    }
+  }
+}

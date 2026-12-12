@@ -1,0 +1,17 @@
+{
+  "linkedProfessions": [
+    "weaponsmith",
+    "fletcher"
+  ],
+  "objectives": [
+    "onnika_warden_objs",
+    "_all_objs"
+  ],
+  "rewards": [
+    "onnika_warden_rews",
+    "_all_rews"
+  ],
+  "requires": [
+    "twilightforest"
+  ]
+}

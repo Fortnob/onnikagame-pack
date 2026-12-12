@@ -1,0 +1,68 @@
+{
+  "requires": [
+    "aeronautics",
+    "simulated"
+  ],
+  "content": {
+    "goggles": {
+      "type": "item",
+      "content": "aeronautics:aviators_goggles",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1500,
+      "rarity": "UNCOMMON"
+    },
+    "honey_glue": {
+      "type": "item",
+      "content": "simulated:honey_glue",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 1300,
+      "rarity": "UNCOMMON"
+    },
+    "rope": {
+      "type": "item",
+      "content": "simulated:rope_coupling",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 280,
+      "rarity": "COMMON"
+    },
+    "assembler": {
+      "type": "item",
+      "content": "simulated:physics_assembler",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3500,
+      "rarity": "RARE"
+    },
+    "smart_propeller": {
+      "type": "item",
+      "content": "aeronautics:smart_propeller",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 6000,
+      "rarity": "EPIC"
+    },
+    "levitite": {
+      "type": "item",
+      "content": "aeronautics:levitite",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 1000,
+      "rarity": "RARE"
+    }
+  }
+}

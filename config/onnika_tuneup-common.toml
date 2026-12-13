@@ -164,3 +164,7 @@
 	#keep some only in the old folder, so those structures never generate (Hybrid Aquatic's whale falls).
 	#With this on, a structure file that isn't found is looked for in the old folder too.
 	oldStructureFolder = true
+	#Traveler's Titles shows a waystone's name within 30 blocks of the stone. For a waystone that came with a
+	#structure, the name shows anywhere in the whole structure and a few blocks around it instead. Waystones
+	#players place keep the 30 blocks. The host works out each area once and sends it to everyone.
+	waystoneAreas = true

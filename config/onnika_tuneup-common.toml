@@ -155,3 +155,12 @@
 	#load on other threads, and a chunk added mid-walk crashed the server. With this on, those notes are
 	#taken on the server thread.
 	hollowmarchLoadsOnServerThread = true
+	#Road Architect also keeps a second, smaller height cache in front of the regions. It counts each
+	#entry at about a fifth of its real size, so its 32 MB limit really held about 170 MB, all of it copies
+	#of heights the loaded regions already have. With this on, the limit is counted at real size. Applies
+	#to worlds opened after the change.
+	roadFrontCacheTrim = true
+	#Minecraft 1.21 moved structure files from a "structures" folder to "structure". A few mods still
+	#keep some only in the old folder, so those structures never generate (Hybrid Aquatic's whale falls).
+	#With this on, a structure file that isn't found is looked for in the old folder too.
+	oldStructureFolder = true

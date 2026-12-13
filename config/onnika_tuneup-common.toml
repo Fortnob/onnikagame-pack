@@ -168,3 +168,9 @@
 	#structure, the name shows anywhere in the whole structure and a few blocks around it instead. Waystones
 	#players place keep the 30 blocks. The host works out each area once and sends it to everyone.
 	waystoneAreas = true
+	#Phantasm's Dreaming Den never generated and Acidburnt Abysses covered nearly all the End highlands, because
+	#of how Phantasm and Biolith (inside Quark) share out the highlands. Phantasm's own biome switches are off in
+	#phantasm.json, and with this on both biomes are placed by TerraBlender instead, each a bit more common than
+	#the plain highlands. Turning this off with those switches still off leaves the End without them.
+	#Only End terrain generated afterwards changes. Takes effect when the game starts.
+	phantasmEndBiomes = true

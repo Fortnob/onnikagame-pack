@@ -24,14 +24,16 @@
       "force_main_island": true,
 
       // DEAMING DEN
+      // OnnikaGame: both biomes are off here and placed by the Tune-Up mod through TerraBlender instead.
+      // With them on, Biolith left Dreaming Den out of the End and gave nearly all the highlands to Acidburnt Abysses.
       "dreaming_den": {
-        "generate": true,
+        "generate": false,
         "generation_weight": 1.5
       },
 
       // ACIDBURNT ABYSSES
       "acidburnt_abysses": {
-        "generate": true,
+        "generate": false,
         // Fabric's biome API prioritizes biomes added first, so this one having a higher weight is only to balance that
         "generation_weight": 2.5
       }

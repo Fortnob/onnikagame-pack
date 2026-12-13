@@ -1,0 +1,69 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "aeronautics:wooden_propeller"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Thrust\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>A propeller on a spinning shaft pushes the ship. Spin it faster for more thrust, and reverse the engine to go backwards.</p>",
+      "<p>To turn, run a propeller on each side and change their speeds, or point one with a swivel bearing. Redstone links and the Linked Typewriter let you do it from the deck.</p>"
+    ],
+    "groups": {
+      "Sky and Steam": {
+        "position": [
+          -208,
+          -468
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_air_engine"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "aeronautics:for_every_action"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 80
+    },
+    "reward2": {
+      "type": "heracles:item",
+      "item": {
+        "id": "create:redstone_link",
+        "count": 4
+      }
+    },
+    "bag": {
+      "type": "heracles:loottable",
+      "title": "Airship parts",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "aeronautics:white_envelope"
+        }
+      },
+      "loot_table": "onnika_fixes:quest/skyandsteam_medium"
+    }
+  }
+}

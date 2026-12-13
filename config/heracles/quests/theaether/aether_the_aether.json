@@ -43,6 +43,17 @@
       "type": "heracles:xp",
       "xptype": "POINTS",
       "amount": 20
+    },
+    "bag": {
+      "type": "heracles:loottable",
+      "title": "Aether haul",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "aether:golden_parachute"
+        }
+      },
+      "loot_table": "onnika_fixes:quest/theaether_small"
     }
   }
 }

@@ -45,6 +45,17 @@
       "type": "heracles:xp",
       "xptype": "POINTS",
       "amount": 60
+    },
+    "bag": {
+      "type": "heracles:loottable",
+      "title": "Workshop parts",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "create:andesite_alloy"
+        }
+      },
+      "loot_table": "onnika_fixes:quest/create_medium"
     }
   }
 }

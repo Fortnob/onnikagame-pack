@@ -1,0 +1,74 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "simulated:physics_assembler"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Your First Airship\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>This path builds one small airship, start to finish. Nothing about it is fixed: any shape that holds its balloon up will fly.</p>",
+      "<p>You need a deck, a balloon made of envelope blocks, a hot air burner under it, a Physics Assembler to make it all one ship, and an engine and propeller to push it along.</p>",
+      "<p>Look at any of these parts in JEI and hold W over it to watch how it works.</p>"
+    ],
+    "groups": {
+      "Sky and Steam": {
+        "position": [
+          -368,
+          -468
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_ss_welcome"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:check"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 40
+    },
+    "reward2": {
+      "type": "heracles:item",
+      "item": {
+        "id": "create:andesite_alloy",
+        "count": 8
+      }
+    },
+    "reward3": {
+      "type": "heracles:item",
+      "item": {
+        "id": "create:andesite_casing",
+        "count": 2
+      }
+    },
+    "bag": {
+      "type": "heracles:loottable",
+      "title": "Airship parts",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "aeronautics:white_envelope"
+        }
+      },
+      "loot_table": "onnika_fixes:quest/skyandsteam_medium"
+    }
+  }
+}

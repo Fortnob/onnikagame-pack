@@ -1,0 +1,69 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "simulated:red_portable_engine"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Power on Board\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>A Portable Engine burns ordinary fuel and turns a shaft, so it can go on the ship itself. It runs in either direction and can be fed by a hopper or funnel.</p>",
+      "<p>A Blaze Cake superheats it for more power.</p>"
+    ],
+    "groups": {
+      "Sky and Steam": {
+        "position": [
+          -240,
+          -468
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_air_assemble"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "simulated:steamless_engine"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 45
+    },
+    "reward2": {
+      "type": "heracles:item",
+      "item": {
+        "id": "aeronautics:wooden_propeller",
+        "count": 1
+      }
+    },
+    "bag": {
+      "type": "heracles:loottable",
+      "title": "Airship parts",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "aeronautics:white_envelope"
+        }
+      },
+      "loot_table": "onnika_fixes:quest/skyandsteam_medium"
+    }
+  }
+}

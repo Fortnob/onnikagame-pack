@@ -53,6 +53,17 @@
         "id": "aether:cold_aercloud",
         "count": 8
       }
+    },
+    "bag": {
+      "type": "heracles:loottable",
+      "title": "Big airship parts",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "aeronautics:white_envelope"
+        }
+      },
+      "loot_table": "onnika_fixes:quest/skyandsteam_large"
     }
   }
 }

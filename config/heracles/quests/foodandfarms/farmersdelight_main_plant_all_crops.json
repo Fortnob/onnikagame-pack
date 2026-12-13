@@ -52,6 +52,17 @@
         "id": "minecraft:golden_carrot",
         "count": 8
       }
+    },
+    "bag": {
+      "type": "heracles:loottable",
+      "title": "Big farm supplies",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "farmersdelight:cooking_pot"
+        }
+      },
+      "loot_table": "onnika_fixes:quest/foodandfarms_large"
     }
   }
 }

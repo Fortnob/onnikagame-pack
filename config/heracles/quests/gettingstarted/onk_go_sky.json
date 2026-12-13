@@ -1,0 +1,73 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "aeronautics:white_envelope"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Where Next: The Sky\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Anything you build can fly. Wool balloons, a hot air burner and a couple of propellers turn a wooden deck into an airship.</p>",
+      "<p>The Sky and Steam chapter starts with a short path to your first one. You need Create's andesite alloy first.</p>"
+    ],
+    "groups": {
+      "Getting Started": {
+        "position": [
+          -240,
+          -252
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_lookup"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:check"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 40
+    },
+    "reward2": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:white_wool",
+        "count": 16
+      }
+    },
+    "reward3": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:stick",
+        "count": 8
+      }
+    },
+    "bag": {
+      "type": "heracles:loottable",
+      "title": "Supplies",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bundle"
+        }
+      },
+      "loot_table": "onnika_fixes:quest/gettingstarted_medium"
+    }
+  }
+}

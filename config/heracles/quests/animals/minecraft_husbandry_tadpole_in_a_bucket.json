@@ -43,6 +43,17 @@
       "type": "heracles:xp",
       "xptype": "POINTS",
       "amount": 15
+    },
+    "bag": {
+      "type": "heracles:loottable",
+      "title": "Animal supplies",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:lead"
+        }
+      },
+      "loot_table": "onnika_fixes:quest/animals_small"
     }
   }
 }

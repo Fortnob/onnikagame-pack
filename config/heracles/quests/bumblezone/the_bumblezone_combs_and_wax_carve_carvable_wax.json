@@ -43,6 +43,17 @@
       "type": "heracles:xp",
       "xptype": "POINTS",
       "amount": 15
+    },
+    "bag": {
+      "type": "heracles:loottable",
+      "title": "Hive haul",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:honeycomb"
+        }
+      },
+      "loot_table": "onnika_fixes:quest/bumblezone_small"
     }
   }
 }

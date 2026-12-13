@@ -50,6 +50,17 @@
         "id": "minecraft:diamond",
         "count": 4
       }
+    },
+    "bag": {
+      "type": "heracles:loottable",
+      "title": "Huge spoils",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:nether_star"
+        }
+      },
+      "loot_table": "onnika_fixes:quest/bosses_huge"
     }
   }
 }

@@ -51,6 +51,17 @@
         "id": "create:blaze_cake",
         "count": 2
       }
+    },
+    "bag": {
+      "type": "heracles:loottable",
+      "title": "Airship parts",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "aeronautics:white_envelope"
+        }
+      },
+      "loot_table": "onnika_fixes:quest/skyandsteam_medium"
     }
   }
 }

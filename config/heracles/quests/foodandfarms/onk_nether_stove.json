@@ -3,7 +3,7 @@
     "icon": {
       "type": "heracles:item",
       "item": {
-        "id": "mynethersdelight:nether_stove"
+        "id": "mynethersdelight:nether_bricks_stove"
       }
     },
     "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
@@ -35,7 +35,7 @@
   "tasks": {
     "task1": {
       "type": "heracles:item",
-      "item": "mynethersdelight:nether_stove",
+      "item": "mynethersdelight:nether_bricks_stove",
       "amount": 1,
       "collection": "AUTOMATIC"
     }
@@ -45,6 +45,17 @@
       "type": "heracles:xp",
       "xptype": "POINTS",
       "amount": 60
+    },
+    "bag": {
+      "type": "heracles:loottable",
+      "title": "Farm supplies",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "farmersdelight:cooking_pot"
+        }
+      },
+      "loot_table": "onnika_fixes:quest/foodandfarms_medium"
     }
   }
 }

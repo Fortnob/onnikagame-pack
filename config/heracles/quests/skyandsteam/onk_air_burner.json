@@ -1,0 +1,70 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "aeronautics:adjustable_burner"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Hot Air\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>A Hot Air Burner is made from iron sheets, andesite alloy, redstone and a block of coal. Put it under the balloon's opening.</p>",
+      "<p>Give it a redstone signal and it fills the balloon from the top down. The panel on its side sets the most it will put out, and a weaker signal turns it down.</p>",
+      "<p>Lift weakens the higher you go, so a ship settles at the height where lift and weight balance.</p>"
+    ],
+    "groups": {
+      "Sky and Steam": {
+        "position": [
+          -304,
+          -468
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_air_envelope"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "aeronautics:head_in_the_clouds"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 80
+    },
+    "reward2": {
+      "type": "heracles:item",
+      "item": {
+        "id": "simulated:physics_assembler",
+        "count": 1
+      }
+    },
+    "bag": {
+      "type": "heracles:loottable",
+      "title": "Airship parts",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "aeronautics:white_envelope"
+        }
+      },
+      "loot_table": "onnika_fixes:quest/skyandsteam_medium"
+    }
+  }
+}

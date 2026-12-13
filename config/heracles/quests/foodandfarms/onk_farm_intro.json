@@ -48,6 +48,17 @@
         "id": "farmersdelight:straw",
         "count": 8
       }
+    },
+    "bag": {
+      "type": "heracles:loottable",
+      "title": "Farm supplies",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "farmersdelight:cooking_pot"
+        }
+      },
+      "loot_table": "onnika_fixes:quest/foodandfarms_small"
     }
   }
 }

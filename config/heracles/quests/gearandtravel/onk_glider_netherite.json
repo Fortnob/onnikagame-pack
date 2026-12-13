@@ -45,6 +45,17 @@
       "type": "heracles:xp",
       "xptype": "POINTS",
       "amount": 200
+    },
+    "bag": {
+      "type": "heracles:loottable",
+      "title": "Big travel kit",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "travelersbackpack:standard"
+        }
+      },
+      "loot_table": "onnika_fixes:quest/gearandtravel_large"
     }
   }
 }

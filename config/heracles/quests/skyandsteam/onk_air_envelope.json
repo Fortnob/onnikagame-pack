@@ -1,0 +1,77 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "aeronautics:white_envelope"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"A Balloon\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Envelope blocks are made from wool and sticks. Build them into a closed shell: the hollow inside is what holds the hot air, and a bigger hollow lifts more.</p>",
+      "<p>Leave one opening at the bottom for the burner. The shell has to be airtight, so check the corners. A shaft can run through it if you case it in envelope.</p>",
+      "<p>Right-click one with dye to paint it.</p>"
+    ],
+    "groups": {
+      "Sky and Steam": {
+        "position": [
+          -336,
+          -468
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_air_start"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:item",
+      "item": "#aeronautics:shaftless_envelope",
+      "amount": 32,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 45
+    },
+    "reward2": {
+      "type": "heracles:item",
+      "item": {
+        "id": "create:iron_sheet",
+        "count": 4
+      }
+    },
+    "reward3": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:coal_block",
+        "count": 2
+      }
+    },
+    "bag": {
+      "type": "heracles:loottable",
+      "title": "Airship parts",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "aeronautics:white_envelope"
+        }
+      },
+      "loot_table": "onnika_fixes:quest/skyandsteam_medium"
+    }
+  }
+}

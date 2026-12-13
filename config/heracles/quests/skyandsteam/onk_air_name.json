@@ -1,0 +1,69 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "simulated:white_nameplate"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Christening\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Every ship deserves a name. Write one on a nameplate, put it on your ship and it will carry that name from then on.</p>",
+      "<p>Flying villages in the sky are worth a visit now that you can reach them.</p>"
+    ],
+    "groups": {
+      "Sky and Steam": {
+        "position": [
+          -176,
+          -468
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_air_propeller"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "simulated:i_declare_thee"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 120
+    },
+    "reward2": {
+      "type": "heracles:item",
+      "item": {
+        "id": "aeronautics:aviators_goggles",
+        "count": 1
+      }
+    },
+    "bag": {
+      "type": "heracles:loottable",
+      "title": "Big airship parts",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "aeronautics:white_envelope"
+        }
+      },
+      "loot_table": "onnika_fixes:quest/skyandsteam_large"
+    }
+  }
+}

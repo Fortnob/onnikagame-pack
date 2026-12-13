@@ -1,0 +1,67 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "simulated:honey_glue"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Lift Off\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Place the Physics Assembler on your ship. Mark everything that belongs to the ship with Super Glue or Honey Glue, then hold right-click on the assembler's lever and pull it.</p>",
+      "<p>The whole thing becomes one ship and floats as long as the burner keeps the balloon full. Any Physics Assembler can take it apart again.</p>",
+      "<p>Tick this once your ship is in the air.</p>"
+    ],
+    "groups": {
+      "Sky and Steam": {
+        "position": [
+          -272,
+          -468
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_air_burner"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:check"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 80
+    },
+    "reward2": {
+      "type": "heracles:item",
+      "item": {
+        "id": "simulated:red_portable_engine",
+        "count": 1
+      }
+    },
+    "bag": {
+      "type": "heracles:loottable",
+      "title": "Airship parts",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "aeronautics:white_envelope"
+        }
+      },
+      "loot_table": "onnika_fixes:quest/skyandsteam_medium"
+    }
+  }
+}

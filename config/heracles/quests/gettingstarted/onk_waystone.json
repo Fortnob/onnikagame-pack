@@ -50,6 +50,17 @@
         "id": "waystones:warp_dust",
         "count": 2
       }
+    },
+    "bag": {
+      "type": "heracles:loottable",
+      "title": "Supplies",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bundle"
+        }
+      },
+      "loot_table": "onnika_fixes:quest/gettingstarted_medium"
     }
   }
 }

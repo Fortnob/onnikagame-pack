@@ -52,6 +52,17 @@
         "id": "create:andesite_alloy",
         "count": 4
       }
+    },
+    "bag": {
+      "type": "heracles:loottable",
+      "title": "Workshop parts",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "create:andesite_alloy"
+        }
+      },
+      "loot_table": "onnika_fixes:quest/create_medium"
     }
   }
 }

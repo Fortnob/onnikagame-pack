@@ -44,6 +44,17 @@
       "type": "heracles:xp",
       "xptype": "POINTS",
       "amount": 15
+    },
+    "bag": {
+      "type": "heracles:loottable",
+      "title": "Tackle box",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:fishing_rod"
+        }
+      },
+      "loot_table": "onnika_fixes:quest/fishing_small"
     }
   }
 }

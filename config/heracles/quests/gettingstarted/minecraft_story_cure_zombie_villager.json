@@ -45,6 +45,17 @@
       "type": "heracles:xp",
       "xptype": "POINTS",
       "amount": 45
+    },
+    "bag": {
+      "type": "heracles:loottable",
+      "title": "Supplies",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "minecraft:bundle"
+        }
+      },
+      "loot_table": "onnika_fixes:quest/gettingstarted_medium"
     }
   }
 }

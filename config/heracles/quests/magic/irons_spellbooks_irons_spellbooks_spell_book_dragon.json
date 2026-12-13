@@ -52,6 +52,17 @@
         "id": "irons_spellbooks:arcane_essence",
         "count": 8
       }
+    },
+    "bag": {
+      "type": "heracles:loottable",
+      "title": "Big arcane supplies",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "irons_spellbooks:arcane_essence"
+        }
+      },
+      "loot_table": "onnika_fixes:quest/magic_large"
     }
   }
 }

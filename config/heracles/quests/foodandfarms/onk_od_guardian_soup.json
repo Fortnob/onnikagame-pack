@@ -43,6 +43,17 @@
       "type": "heracles:xp",
       "xptype": "POINTS",
       "amount": 60
+    },
+    "bag": {
+      "type": "heracles:loottable",
+      "title": "Farm supplies",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "farmersdelight:cooking_pot"
+        }
+      },
+      "loot_table": "onnika_fixes:quest/foodandfarms_medium"
     }
   }
 }

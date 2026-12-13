@@ -45,6 +45,17 @@
       "type": "heracles:xp",
       "xptype": "POINTS",
       "amount": 200
+    },
+    "bag": {
+      "type": "heracles:loottable",
+      "title": "Big twilight haul",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "twilightforest:naga_scale"
+        }
+      },
+      "loot_table": "onnika_fixes:quest/twilightforest_large"
     }
   }
 }

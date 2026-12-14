@@ -1,17 +1,17 @@
 {
 	"durabilityOverlap": {
-		"gold": 24,
-		"diamond": 156,
-		"copper": 42,
-		"iron": 72,
-		"netherite": 384
+		"gold": 48,
+		"diamond": 312,
+		"copper": 84,
+		"iron": 144,
+		"netherite": 768
 	},
 	"rangeOverlap": {
-		"gold": 17,
-		"diamond": 21,
-		"copper": 10,
-		"iron": 12,
-		"netherite": 26
+		"gold": 22,
+		"diamond": 28,
+		"copper": 12,
+		"iron": 18,
+		"netherite": 36
 	},
 	"damageOverlap": {
 		"gold": 1,

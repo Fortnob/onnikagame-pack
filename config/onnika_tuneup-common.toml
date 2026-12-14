@@ -174,3 +174,7 @@
 	#the plain highlands. Turning this off with those switches still off leaves the End without them.
 	#Only End terrain generated afterwards changes. Takes effect when the game starts.
 	phantasmEndBiomes = true
+	#A paraglider worn in the cape slot opens. The Gliders mod allows the cape slot but only ever looks in the back and glider slots.
+	gliderCapeSlot = true
+	#Players, animals and anything else aboard an airship are never hidden by Entity Culling, which loses track of where they are and can leave them invisible.
+	showShipRiders = true

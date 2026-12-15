@@ -1,0 +1,4 @@
+# Keys set once for every player. Each line: binding id, new key, then keys it may be moved off besides its default.
+# A binding the player has moved elsewhere, or a key something else already uses, is left alone.
+keybinds.bettercombat.feint key.keyboard.unknown key.keyboard.grave.accent
+key.toms_storage.open_terminal key.keyboard.grave.accent

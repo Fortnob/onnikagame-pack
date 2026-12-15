@@ -53,3 +53,8 @@
 	shareLogsWithHost = true
 	#Say in chat, once each time you join, that this game is sharing its log with the host.
 	announceLogSharing = false
+
+[hud]
+	#Beside the hotbar, show worn things that wear out (a paraglider or gloves in an accessory slot, an elytra
+	#or glider in the chest slot) with their durability bar.
+	showWornDurability = true

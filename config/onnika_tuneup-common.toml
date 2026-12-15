@@ -106,7 +106,7 @@
 	dynamicLightsWithoutLock = true
 	#When you host, keep the warnings and lag reports that visiting players' games send (if theirs have
 	#shareLogsWithHost on) in logs/players/, one file per player.
-	keepPlayerLogs = false
+	keepPlayerLogs = true
 	#A physics assembler builds a ship in the tick its lever is pulled, and a big ship stopped the game for
 	#half a second or more. With this on, the ship's blocks are worked out over the next second, a few
 	#milliseconds a tick, and the ship then lifts off as before with a much shorter pause.
@@ -178,3 +178,7 @@
 	gliderCapeSlot = true
 	#Players, animals and anything else aboard an airship are never hidden by Entity Culling, which loses track of where they are and can leave them invisible.
 	showShipRiders = true
+	#Gliding in the rain never brings lightning down on the player. The Gliders mod strikes a glider after ten seconds in rain.
+	gliderNoLightning = true
+	#Every glider flies in the Nether instead of burning through half its durability every two seconds. Without the Nether Upgrade it wears faster there; with it, at the Overworld rate.
+	glidersInNether = true

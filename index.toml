@@ -6435,7 +6435,7 @@ hash = "183f7bcbc15af22fb2aa882af16da9299f333e9c87f04aa25679112adb309590"
 
 [[files]]
 file = "config/starcatcher-server.toml"
-hash = "b795a4088b4d40964dfb05da88252a32999f8fb41e969104e06b70a0a2e95473"
+hash = "0e0315cee4788257e82ca351874135586ede074db608cac637b43b8f893fa998"
 
 [[files]]
 file = "config/structure_layout_optimizer.jsonc"

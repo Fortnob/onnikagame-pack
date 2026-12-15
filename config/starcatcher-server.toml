@@ -80,4 +80,4 @@ enable_rod_durability = false
 #Allows players to use a keybind to open the guide without having the item
 allow_guide_keybind = true
 #Disables the vanilla rod, it can still be used for crafting
-disable_vanilla_rod = true
+disable_vanilla_rod = false

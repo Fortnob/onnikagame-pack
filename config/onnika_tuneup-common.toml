@@ -69,7 +69,7 @@
 	relicChecksOncePerTick = true
 	#With this on, a slow tick's log line also lists where the server spent that time (it looks at the
 	#server's work every few milliseconds while a tick runs long). Meant for tracking down hitches.
-	explainSlowTicks = false
+	explainSlowTicks = true
 	#Elysium API lets data packs change a block's basic properties and hooks three of the most-used block
 	#checks to do it, building a throwaway object on every call. While new land loads (flying, Distant
 	#Horizons) that came to several GB of garbage a minute and made the game wait for memory. With this on,

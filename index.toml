@@ -294,7 +294,7 @@ hash = "1096282a21ab701190580689026d2a82936806e119e375fd64d0b11a2d4ac846"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "344f60b484783b5df938df5e04fa654804e958dd7094f213d8fdc8c032e5d5be"
+hash = "bcb1cb935d534fbd90d30879c7c147f1d72656d7fd93a6ffdfebe72f7e343941"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -1670,7 +1670,7 @@ hash = "59a8f784524a4d3e7d972c9979e314a94df9e9a3fde8ed6aded6c951cea18d65"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "9576b311c77575569d0593e1c3de3331a14136f19c16f770a81c339cf6475a94"
+hash = "edb80f51f82ced50ef7c5ad27ac8a1b4988446f9223a4f37280b492ab02ea5f5"
 
 [[files]]
 file = "config/fancytabsections-client.toml"
@@ -5870,7 +5870,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "2e46a2d7c4e6da516c1a5944535cecb8dbb1447517062691e23e17c937e33714"
+hash = "33d64e15e9ff7c4b221ccf936f37e883236e1541d16c36d0b91cd8376fa289e1"
 preserve = true
 
 [[files]]
@@ -5987,7 +5987,7 @@ hash = "3ee86b7d3db0c11d9e4288110804777e598f49a8445fa63d7fbec00f74a0f92f"
 
 [[files]]
 file = "config/libtooltips-client.toml"
-hash = "16f3c870c09819d23fdf138f630852ed523a8a92c0101ab215d78fa38f3412a0"
+hash = "3d22c035f212734ebac6ce02312424a0e16a075a9e0b6d1a46d4cf17ff580b36"
 
 [[files]]
 file = "config/lithium.properties"
@@ -6035,7 +6035,7 @@ hash = "c3516a4b53c902c0533869f7e0a83401a5273d75d4c92eab77a24ddb8f3374b8"
 
 [[files]]
 file = "config/moonlight-client.toml"
-hash = "70bf06a1baa99b6c6edbe9a324ccfe5f92536ba4eebee90523dfddd22554d07a"
+hash = "ff882ce9fa798be0764a564b0cdfd753b6d0dd0a8307700a34569bfd998a3adf"
 
 [[files]]
 file = "config/moonlight-common.toml"
@@ -6119,7 +6119,7 @@ hash = "c2308655ca1492bd6d8c1991adaddb977f1ac4a253b1d361d634db52d1f9210c"
 
 [[files]]
 file = "config/onnika_tuneup-common.toml"
-hash = "af96af482f3c0d16790d2ce7c94d7464017106a53a01487972043e228b62aa81"
+hash = "c82431474c8fcd5cb8e341f0fa894379d93b479ae546f5a55c7411560c1f0cc1"
 
 [[files]]
 file = "config/onnika_tuneup/quiet_advancements.txt"
@@ -6131,7 +6131,7 @@ hash = "9037e801784c5d10420d23445e1086e8ac39480bce15eef4b73d9b519a373561"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "7f79afb9679db01407dee1733d84caaaec5ec3d3cc4951f26c72c8047cb1c9fc"
+hash = "9f298d15c45818d171a945e6fa3862b01244a5d3d571dbc74fe7622e9bacdeaf"
 
 [[files]]
 file = "config/packforge.json"
@@ -6215,7 +6215,7 @@ hash = "a012247b58dd061928e5b69c7b2d44c3ab0fd1c3c1880e47d0260b3bacb1adb6"
 
 [[files]]
 file = "config/rsls.properties"
-hash = "b487ac64233636805f47b828a46943f3038e66066b2226e0e12c04ea5893f699"
+hash = "cd05a1eb7676ff64ccbeedbea2164c8eadbe0aa4512aa327acc9fdf6db92cc74"
 
 [[files]]
 file = "config/sable-client.toml"
@@ -6255,11 +6255,11 @@ hash = "2d6d13001c969cb509a900b7f8959bf62e0a32e974a93353704a8a18160036dd"
 
 [[files]]
 file = "config/selling_bin-client.toml"
-hash = "638b02fb58f2a76cc7f281fd8e40129ff47f758ee9bc3e735b2fcfade03e204a"
+hash = "4d2801b160336628f4d487e91f3ffc5e3b625c394ff7ee302dcfd5c5bf6391fa"
 
 [[files]]
 file = "config/selling_bin-server.toml"
-hash = "4066c5339cd925118e1a307727a9e37386a325fd257bdbd8f9298655571c95cd"
+hash = "f65cc7b799fd149a93958cb051c6e15ab4d0c8a89aa56f2fc622ec70050d4c5f"
 
 [[files]]
 file = "config/sereneseasons/fertility.toml"
@@ -6431,11 +6431,11 @@ hash = "76959e1ea37c9e92f87fe0a60c121fe2614dcce62219de9b18d463ce3751b754"
 
 [[files]]
 file = "config/starcatcher-client.toml"
-hash = "5ba2d3e0170f957bf94c8dc06f83a1a92e0b256fd7e04011c0f57a6d32cdf2c8"
+hash = "183f7bcbc15af22fb2aa882af16da9299f333e9c87f04aa25679112adb309590"
 
 [[files]]
 file = "config/starcatcher-server.toml"
-hash = "75114670961e5718333a66834ba0d8063315e3faa2603d1bdd30eefdec1fb44e"
+hash = "b795a4088b4d40964dfb05da88252a32999f8fb41e969104e06b70a0a2e95473"
 
 [[files]]
 file = "config/structure_layout_optimizer.jsonc"
@@ -6727,7 +6727,7 @@ hash = "d985bfc68899c91aa642736400472f6ab876dedaaef4b8c31f38b52d48de633d"
 
 [[files]]
 file = "config/zfastnoise.mixin.properties"
-hash = "56d32e3df82cc5c108f2914b8c91d1f6da7aca65fa2310af1268e45103ab1b2b"
+hash = "bc95ded553671ad806fd9b5936b3fc0e7ccdab055d2a6967fb0053c388da83b4"
 
 [[files]]
 file = "data/fabricDefaultResourcePacks.dat"
@@ -7004,6 +7004,11 @@ metafile = true
 [[files]]
 file = "mods/configurable-3-5-3-1-21-1-neoforge.pw.toml"
 hash = "8c20f9e16e11efbf1a567bff001f423a324f39898f9b5fda7d555dd6bdf257d6"
+metafile = true
+
+[[files]]
+file = "mods/continuityneoforge-3-0-15-1-21-1.pw.toml"
+hash = "c823836a134840abe4530c3821e1acbf622da66e8d9fd5863516015fb3be1bea"
 metafile = true
 
 [[files]]
@@ -7678,7 +7683,7 @@ metafile = true
 
 [[files]]
 file = "mods/onnika_tuneup-0.1.0.jar"
-hash = "f37c41c1de0891fde610508367549ebd09e2b412d77a5fce9c85065ae6812602"
+hash = "38961d4c142268dcf55363a85ed1c38f12d1097eb9af205436c3653f4c448084"
 
 [[files]]
 file = "mods/overflowingbars-v21-1-1-1-21-1-neoforge.pw.toml"
@@ -9726,6 +9731,14 @@ hash = "b14a5665742a88b3bc1706dd70476b055d4f57973063c5e170024dd4a72ba09a"
 file = "options.txt"
 hash = "af6d7eb0a933fba518e3e0dcf618fb3cff151af734e756404b504e2ab36f3e16"
 preserve = true
+
+[[files]]
+file = "resourcepacks/Clean Connected Glass [1.20-26.x].zip"
+hash = "240b53ef8c6bd5179cd8871776ce30ac8e36e4febd16df445bb228ef004dfcc1"
+
+[[files]]
+file = "resourcepacks/Connected-Paths 1.21-1.21.3 v3.2.zip"
+hash = "22eb28676615250211553768034f0f8a73987dde801bfdf1dff714e4822d9d2e"
 
 [[files]]
 file = "resourcepacks/Create_Style_for_Refined_Storage (1).zip"

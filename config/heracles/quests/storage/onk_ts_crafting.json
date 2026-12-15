@@ -3,19 +3,20 @@
     "icon": {
       "type": "heracles:item",
       "item": {
-        "id": "refinedstorage:external_storage"
+        "id": "toms_storage:crafting_terminal"
       }
     },
     "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
-    "title": "\"Storing externally\"",
+    "title": "\"Craft From Storage\"",
     "subtitle": "\"\"",
     "description": [
-      "<p>Use an External Storage to provide the network with storage from an external block like a chest</p>"
+      "<p>A Crafting Terminal is a Storage Terminal with a crafting grid. Recipes can take their ingredients straight from storage.</p>",
+      "<p>Look up a recipe in the item list and use its + button to fill the grid from what you have stored.</p>"
     ],
     "groups": {
       "Storage": {
         "position": [
-          -144,
+          -208,
           -292
         ]
       }
@@ -29,20 +30,22 @@
     "repeatable": false,
     "autoClaimRewards": false
   },
-  "dependencies": [],
+  "dependencies": [
+    "onk_ts_terminal"
+  ],
   "tasks": {
     "task1": {
-      "type": "heracles:advancement",
-      "advancements": [
-        "refinedstorage:storing_externally"
-      ]
+      "type": "heracles:item",
+      "item": "toms_storage:crafting_terminal",
+      "amount": 1,
+      "collection": "AUTOMATIC"
     }
   },
   "rewards": {
     "reward1": {
       "type": "heracles:xp",
       "xptype": "POINTS",
-      "amount": 15
+      "amount": 100
     },
     "bag": {
       "type": "heracles:loottable",
@@ -53,7 +56,7 @@
           "id": "minecraft:chest"
         }
       },
-      "loot_table": "onnika_fixes:quest/storage_small"
+      "loot_table": "onnika_fixes:quest/storage_medium"
     }
   }
 }

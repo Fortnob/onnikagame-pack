@@ -51,15 +51,15 @@
         },
         {
           "type": "minecraft:item",
-          "name": "refinedstorage:silicon",
+          "name": "minecraft:glowstone_dust",
           "weight": 10,
           "functions": [
             {
               "function": "minecraft:set_count",
               "count": {
                 "type": "minecraft:uniform",
-                "min": 2,
-                "max": 4
+                "min": 4,
+                "max": 8
               }
             }
           ]
@@ -101,22 +101,37 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "refinedstorage:quartz_enriched_iron",
+          "name": "toms_storage:inventory_cable",
           "weight": 10,
           "functions": [
             {
               "function": "minecraft:set_count",
               "count": {
                 "type": "minecraft:uniform",
-                "min": 6,
-                "max": 10
+                "min": 8,
+                "max": 16
               }
             }
           ]
         },
         {
           "type": "minecraft:item",
-          "name": "refinedstorage:basic_processor",
+          "name": "toms_storage:trim",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 4,
+                "max": 8
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:comparator",
           "weight": 10,
           "functions": [
             {
@@ -125,21 +140,6 @@
                 "type": "minecraft:uniform",
                 "min": 2,
                 "max": 3
-              }
-            }
-          ]
-        },
-        {
-          "type": "minecraft:item",
-          "name": "refinedstorage:1k_storage_part",
-          "weight": 10,
-          "functions": [
-            {
-              "function": "minecraft:set_count",
-              "count": {
-                "type": "minecraft:uniform",
-                "min": 1,
-                "max": 2
               }
             }
           ]
@@ -158,6 +158,21 @@
               }
             }
           ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:ender_pearl",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
         }
       ]
     },
@@ -166,12 +181,7 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "refinedstorage:4k_storage_part",
-          "weight": 10
-        },
-        {
-          "type": "minecraft:item",
-          "name": "refinedstorage:improved_processor",
+          "name": "minecraft:diamond",
           "weight": 10,
           "functions": [
             {
@@ -182,12 +192,23 @@
         },
         {
           "type": "minecraft:item",
-          "name": "refinedstorage:construction_core",
+          "name": "toms_storage:inventory_connector",
           "weight": 10
         },
         {
           "type": "minecraft:item",
-          "name": "refinedstorage:advanced_processor",
+          "name": "create:item_vault",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "toms_storage:wireless_terminal",
           "weight": 10
         }
       ]

@@ -1178,7 +1178,7 @@ hash = "a1d7ce1bf07d787b9468423697c89a096ed7198d2b74dd55f47b709adf76352a"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
-hash = "6e0f4700bccb82491e731d2bae6a7e6c1846148006b8da631783b6e90bb56c34"
+hash = "4208c3abf49af61443123f82502000080c6463ec390eb3645a6b5f3695228a90"
 
 [[files]]
 file = "config/dhturbo-common.toml"
@@ -1734,7 +1734,7 @@ hash = "02941cb74d4016b874dc5a907fd26a8c3053387ad070c2eadeaa33e45926a1bb"
 
 [[files]]
 file = "config/heracles/group_settings.json"
-hash = "9fd56ec06297718d721cdadec0579407f00f6ee84ceaae5513609b8f222dcccd"
+hash = "2718f61d4aee1074fecebcf747a57dfadf809ca6cecbd364809d6adbaf8490cb"
 
 [[files]]
 file = "config/heracles/groups.txt"
@@ -4921,112 +4921,64 @@ file = "config/heracles/quests/skyandsteam/simulated_you_spin_me_right_round.jso
 hash = "b21fb4b6d204035400849daa5567c692be28af9b939ab2cabf4b894cd88eb38f"
 
 [[files]]
-file = "config/heracles/quests/storage/refinedstorage_autocrafting.json"
-hash = "f3ff82b536d616b7065f8d37c8a89594a1ecae1e92e744b18bc9561d8cb196a4"
+file = "config/heracles/quests/storage/onk_ts_adv_wireless.json"
+hash = "a2599448c13c0594f2d6f9d47000b5d30340840386ddaf0de66c193a02762f83"
 
 [[files]]
-file = "config/heracles/quests/storage/refinedstorage_autocrafting_on_demand.json"
-hash = "778a80d63dd432bff422090199994f0c0f8b9ff18c27bd3375f514ac0c006e82"
+file = "config/heracles/quests/storage/onk_ts_cabinet.json"
+hash = "d29cee8b8ae8e59a0fe394f816d24b5db56832beece039499230d9ab1a5b5014"
 
 [[files]]
-file = "config/heracles/quests/storage/refinedstorage_better_than_a_barrel.json"
-hash = "ded3459c0adb044c58ab3e3cd7d80aac646b4a798460b255e0feef0590c8f0d2"
+file = "config/heracles/quests/storage/onk_ts_cable.json"
+hash = "be19ada3eb3c3df82ebb250b2506b345e8ad5ed957f31901082af99673d66cd7"
 
 [[files]]
-file = "config/heracles/quests/storage/refinedstorage_conditional_connecting.json"
-hash = "d842d99b0a887113e60f4bbe796640ab6f92b80504283befb09946b75593be3f"
+file = "config/heracles/quests/storage/onk_ts_configurator.json"
+hash = "a02a26e2a45cb1ef5f70d1e4a604f463fd7dfda164deed7626b9c70c84e38247"
 
 [[files]]
-file = "config/heracles/quests/storage/refinedstorage_connecting.json"
-hash = "0d834fb10a698c81b0da4e831369269c66e32fecfdd17b676aa34557ec3bdbd2"
+file = "config/heracles/quests/storage/onk_ts_connector.json"
+hash = "5dda41081a61420ee1017c8a689859c735c881601e7714b9e09590ed6389beec"
 
 [[files]]
-file = "config/heracles/quests/storage/refinedstorage_construction.json"
-hash = "6b6f665b02940c5b0be36a0fb54fb3cbab7776280cc10b2ffcda837f20130f38"
+file = "config/heracles/quests/storage/onk_ts_crafting.json"
+hash = "22f84b2ef70d68d993e91d489d7623a6e4006257f014b42075ce6bd4eec3154b"
 
 [[files]]
-file = "config/heracles/quests/storage/refinedstorage_destruction.json"
-hash = "7207d0f1a7b6dc958f9a8906dbc96997496754c8bd31b4a1b457a33aada5f5e5"
+file = "config/heracles/quests/storage/onk_ts_filter.json"
+hash = "dd4d787c44919926eaf4688cbef3917695601b704e4f21529d441eb58db66874"
 
 [[files]]
-file = "config/heracles/quests/storage/refinedstorage_detecting.json"
-hash = "d75ab8519b4002bb7bfbc3998ac6d48044962e5d6aed40e73aab9b7e47a4b95d"
+file = "config/heracles/quests/storage/onk_ts_hopper.json"
+hash = "69f69922756581f171add879b8d5763e247225853a255234d1bca53b798611ab"
 
 [[files]]
-file = "config/heracles/quests/storage/refinedstorage_drives.json"
-hash = "8a8409a5fe16f041bcd5a0d8704c25ced7ccabbc73dcccf488103c5441580bb1"
+file = "config/heracles/quests/storage/onk_ts_interface.json"
+hash = "40381e8536cfe842b53f9f68e715f6a48e776605acb09bfce4d49c8a903a9847"
 
 [[files]]
-file = "config/heracles/quests/storage/refinedstorage_exporting.json"
-hash = "46f0aa12799efb0a440e2f03adb28932c5e1119570170146754d4a8e5a975eda"
+file = "config/heracles/quests/storage/onk_ts_level_emitter.json"
+hash = "7b02f87ceacccd89385dbdb361b80ff53a705005ede5de0c991bb723ad2999c9"
 
 [[files]]
-file = "config/heracles/quests/storage/refinedstorage_importing.json"
-hash = "b53b493696bd8cca6cb27ce0dae4418f05d9c9969f238b4dfb0ca78b1b60f4a2"
+file = "config/heracles/quests/storage/onk_ts_on_the_move.json"
+hash = "c08329bd24a1831d5b9b7c422bada5a9d2d5a46b762872b7ab4df8bf3b99d469"
 
 [[files]]
-file = "config/heracles/quests/storage/refinedstorage_interface_to_the_world.json"
-hash = "adf1d1795bd0340f2af699df028b3e4bd430f3ef3399bc817b210450d1f343f9"
+file = "config/heracles/quests/storage/onk_ts_start.json"
+hash = "dcf2696ade81144808236c667b5917ffd1b4f0ad7d1b05fee65f34ca2dc655b9"
 
 [[files]]
-file = "config/heracles/quests/storage/refinedstorage_interfacing_with_disks.json"
-hash = "746225277da952638ab6569290113818116c84716cc1e1327f90d9b626d66d4d"
+file = "config/heracles/quests/storage/onk_ts_terminal.json"
+hash = "b2e4ecf1f1bd7f13180e5d3e5da2e2758ff2181bc09fb4e779a5cb14abc52ee8"
 
 [[files]]
-file = "config/heracles/quests/storage/refinedstorage_managing_patterns.json"
-hash = "7fd02970bd24f220d84c9f4152e5cac3059b6a0235029d4e0f4e195c76fa6fc6"
+file = "config/heracles/quests/storage/onk_ts_trim.json"
+hash = "acb67cfa9951b09fe3f800886bd4deb025ab76a9dc5507fcc193a99ffa525f57"
 
 [[files]]
-file = "config/heracles/quests/storage/refinedstorage_monitoring.json"
-hash = "97090182a6234f1ae474aba4cdb8037c10efddf0f2e02a74948e8c0519dc5f9f"
-
-[[files]]
-file = "config/heracles/quests/storage/refinedstorage_no_cables_required.json"
-hash = "9697a7aa9cf0e3a7294746a5d48c8ba3a1834aa01e420433d3a71025bd00d321"
-
-[[files]]
-file = "config/heracles/quests/storage/refinedstorage_portable_storage.json"
-hash = "a4dfe0d86b27107a5ce1273cf87432a35fb79899ad4f713f47507bd5f57fb960"
-
-[[files]]
-file = "config/heracles/quests/storage/refinedstorage_root.json"
-hash = "6538cb55e8241f0be2aed35a67b45598bca9eb8d6df27cb78c15c0eecd4cd8a8"
-
-[[files]]
-file = "config/heracles/quests/storage/refinedstorage_security.json"
-hash = "e4f2755137bedcbc54891f5bc93bdf5bc54ba775a199cd0b1176c3bb233b37b8"
-
-[[files]]
-file = "config/heracles/quests/storage/refinedstorage_storing_externally.json"
-hash = "a661c9c699df33f47b243b9c41334be794b270af342343e8bc70eddd643dfe7b"
-
-[[files]]
-file = "config/heracles/quests/storage/refinedstorage_storing_fluids.json"
-hash = "6d829c245bf9f71f70c5012325879da817d2be8ce73190c621a9be08f9776976"
-
-[[files]]
-file = "config/heracles/quests/storage/refinedstorage_storing_items.json"
-hash = "2fae147492bada8b964442f317d231111b18bf6c5028e53f8700b6cceb1eccc7"
-
-[[files]]
-file = "config/heracles/quests/storage/refinedstorage_upgrading.json"
-hash = "6ecf3ae2477b05ec710e12b6d4f4323b9d086d7b48e9383ef8075dd2d7775f5d"
-
-[[files]]
-file = "config/heracles/quests/storage/refinedstorage_upgrading_your_grid.json"
-hash = "5161b19c5058e44560427ffd1955fed1d555f47459053cb4574100ece6a01664"
-
-[[files]]
-file = "config/heracles/quests/storage/refinedstorage_viewing_your_storage.json"
-hash = "024ae4a79bf645444fb481c7452747e4e44d81310378c0c3db7bfae2e49d5969"
-
-[[files]]
-file = "config/heracles/quests/storage/refinedstorage_wireless.json"
-hash = "99a62491adf2e3a6093f93b26ede1f37dcf16d94053ac2b73058771c43a4ed9a"
-
-[[files]]
-file = "config/heracles/quests/storage/refinedstorage_wireless_monitoring.json"
-hash = "e852d3e3a4a9871aca616e685405407ba1f96f5b63c29c11ac7428f806b3a818"
+file = "config/heracles/quests/storage/onk_ts_wireless.json"
+hash = "16d03d9df98ad59dcf997f260004014fc4f0d6fcb0a3ab6fe014580f5f4f63c3"
 
 [[files]]
 file = "config/heracles/quests/theaether/aether_black_moa.json"
@@ -6122,6 +6074,10 @@ file = "config/onnika_tuneup-common.toml"
 hash = "c82431474c8fcd5cb8e341f0fa894379d93b479ae546f5a55c7411560c1f0cc1"
 
 [[files]]
+file = "config/onnika_tuneup-resourcepacks.txt"
+hash = "1f7e5e38fd0f471fe93f06003fe9aba0489bcc618f4932bf83c1e41c49e759a5"
+
+[[files]]
 file = "config/onnika_tuneup/quiet_advancements.txt"
 hash = "f20875d2d2fd61a0491ccc06f120ba75ea114faf521a1ccaaf977618d8ccc510"
 
@@ -6176,14 +6132,6 @@ hash = "774274e780bee5bf90b8114e59429b5b3a26222b4dca7d8df8b1dd438b33a003"
 [[files]]
 file = "config/quark-common.toml"
 hash = "c5a7862c151f2e4dc681f6c7c222a4c0aec429b38f4841ae40860d3b28791e70"
-
-[[files]]
-file = "config/refinedschematics-common.toml"
-hash = "4502bef407cdfb04f45ac1da3516bdc52014420e80fbc44b195ff061332cd953"
-
-[[files]]
-file = "config/refinedstorage-common.toml"
-hash = "3ce9ae9bc14104e1c7ba2d7fb88b9724cba0977aefb066a505f292de21e90225"
 
 [[files]]
 file = "config/relics.yaml"
@@ -7102,6 +7050,11 @@ hash = "8a43867b1e6b2adff7e885bd9f4a68e4258a105c662c49d0940a35ec669eee09"
 metafile = true
 
 [[files]]
+file = "mods/createcontraptionterminals-1-21-1-4-0.pw.toml"
+hash = "5202c9f73de136be6476d50f7875e18d3506e9edd6e94a71818179b58da66b56"
+metafile = true
+
+[[files]]
 file = "mods/createcrossflow-1-0-0.pw.toml"
 hash = "590abdc7ec7337b535d38e6af84017287088ea2863568f840ae768475b69d474"
 metafile = true
@@ -7683,7 +7636,7 @@ metafile = true
 
 [[files]]
 file = "mods/onnika_tuneup-0.1.0.jar"
-hash = "38961d4c142268dcf55363a85ed1c38f12d1097eb9af205436c3653f4c448084"
+hash = "d9dd0405847fee99f643483cf25b7f110b67e6739d2ca2f0d518e50d5f5be824"
 
 [[files]]
 file = "mods/overflowingbars-v21-1-1-1-21-1-neoforge.pw.toml"
@@ -7786,21 +7739,6 @@ hash = "4744139780dca21106e6b818da2d769280e8196b8293b149743a04179022201c"
 metafile = true
 
 [[files]]
-file = "mods/refinedschematics-1-21-1-1-0-0.pw.toml"
-hash = "37955132bcf94c52adce63c70bb10218407a74173643496fcb9e188a141cc1ef"
-metafile = true
-
-[[files]]
-file = "mods/refinedstorage-jei-integration-neoforge-1-0-0.pw.toml"
-hash = "275fec43bccc28017fa45afa86d99227829b60c6603e570208fc2b277eb7c36e"
-metafile = true
-
-[[files]]
-file = "mods/refinedstorage-neoforge-2-0-9.pw.toml"
-hash = "b2435d5bdc1f8e5dd22b2399c8c3b90078877de29a2fffdb5591a5a123ccdc11"
-metafile = true
-
-[[files]]
 file = "mods/relics-1-21-1-0-12-13.pw.toml"
 hash = "001e9ed3b8c3a16f5fe045935cf66bb2cc30953248fcc8d4a83050f62468b417"
 metafile = true
@@ -7843,11 +7781,6 @@ metafile = true
 [[files]]
 file = "mods/rsls-neoforge-1-1-18.pw.toml"
 hash = "02ac2c7c0bcbe2e29832b10105476c71f074423aa17908a758d2d2d65c89f54b"
-metafile = true
-
-[[files]]
-file = "mods/rspolymorph-neoforge-1-21-1-1-3-0.pw.toml"
-hash = "77ddfcb662dd65bf8af21c3b4126725d8cb35ce45d08a1955479ecd12407264a"
 metafile = true
 
 [[files]]
@@ -8078,6 +8011,11 @@ metafile = true
 [[files]]
 file = "mods/toastbegone-neoforge-1-21-1-2-0.pw.toml"
 hash = "e6b078737873ad56e06b70522cae6c511a56cccd7a516fb81111f703e80bb7fe"
+metafile = true
+
+[[files]]
+file = "mods/toms-storage-1-21-2-4-2.pw.toml"
+hash = "b2d547fd43991a87da5d46187d747d4805eb71c489528eb0bccd981f68b08c85"
 metafile = true
 
 [[files]]
@@ -8373,7 +8311,7 @@ hash = "51961fcb50588009eb0ff421f4f427873c038d2b4324d8ae33a93a25c17a7510"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/c/tags/item/hidden_from_recipe_viewers.json"
-hash = "6930f785893b99d8d3e015b4be10f82cd3756e042927958b40e7ecab5799743c"
+hash = "1669397b31d725d4100855958ba3900612887a381bab5288091a6ddafe71fdc4"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/cataclysm/loot_table/archeology/cursed_pyramid.json"
@@ -9313,19 +9251,19 @@ hash = "714510fa428d384366f3e0b4378839cfc30a528ee078f30928c85960a981c4a5"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/loot_table/quest/storage_huge.json"
-hash = "e261d3304288809a8d67b770c58c9aafc8e11893078b2ba72993f4d39e0cdfc4"
+hash = "d58d6ce7afc0bcd27c37693c14fd5fc5514e2044fce34cc21ab51cb89463cf41"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/loot_table/quest/storage_large.json"
-hash = "07e2e0f1c73017a28a90510d897e99daa9962a7d7a8cf5f0a80b827c17bf1197"
+hash = "a6f30ce1067207d7912acac8d8771b4e85ef4a601fe4021388a0e37a5ab1d74e"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/loot_table/quest/storage_medium.json"
-hash = "4a930739fa0809f6773a5e7d77a212085afcb07f66f746550417d43d446407be"
+hash = "c7da23395237f60cc3635fb6cf714c138d1e7a4899fbae82b5eb4c41a198fcd1"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/loot_table/quest/storage_small.json"
-hash = "b5b73faa47c72ff5bb778cebea0da8ab2221a2560bd8afdaf7df53a51b6d8b65"
+hash = "68b8c8dd82376006a9d9075e50a53fef40c1596e468e2f958900ad5bd5c82fdc"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/loot_table/quest/theaether_huge.json"
@@ -9612,10 +9550,6 @@ file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/tags/worldgen/
 hash = "376be1068c358a5b516147d4a8409e8593e23e0edf1ff7668c73516b4aa3b315"
 
 [[files]]
-file = "moonlight-global-datapacks/onnika_fixes/data/refinedstorage/recipe/wrench.json"
-hash = "cf84b8b9d5f2e8f6872ac49a810ee40cfadd9321b77aed50aed59d9d4ebe818a"
-
-[[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/relics/loot_modifiers/relic_loot.json"
 hash = "fdff033cccf4f4c564f32ca5b207ae836fa7c9bab6d87d5060c38529db9403a0"
 
@@ -9741,10 +9675,6 @@ file = "resourcepacks/Connected-Paths 1.21-1.21.3 v3.2.zip"
 hash = "22eb28676615250211553768034f0f8a73987dde801bfdf1dff714e4822d9d2e"
 
 [[files]]
-file = "resourcepacks/Create_Style_for_Refined_Storage (1).zip"
-hash = "2000718c3b8c34ed0b4a88e753ae3346f8f8eb5b99204234b96e6e3c48bdfc6c"
-
-[[files]]
 file = "resourcepacks/EnderEyes_26.3_v3.1.zip"
 hash = "6679cd913ccb4f5d78d56026366dcfb1ae829c74f498080aae471b73cd0e344a"
 
@@ -9755,6 +9685,10 @@ hash = "955aa1d4cb897b6dd44d1378418b1c552fb6c68ced5004c710dbe2168bc7542e"
 [[files]]
 file = "resourcepacks/LowOnFire v26.2§8.zip"
 hash = "25fc89fedc6d47fe2480a60910c65c8fd8b50121aaab919933e47cc6ba730a67"
+
+[[files]]
+file = "resourcepacks/Re-Simple-Storage.zip"
+hash = "36eff606d39fd0d8622cd6b7fafc821260d3ec64a10893791e5e692495b72d3a"
 
 [[files]]
 file = "resourcepacks/Simple Grass Flowers v2.0.0.zip"

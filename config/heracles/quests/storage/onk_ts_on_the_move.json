@@ -3,20 +3,21 @@
     "icon": {
       "type": "heracles:item",
       "item": {
-        "id": "refinedstorage:importer"
+        "id": "create:item_vault"
       }
     },
     "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
-    "title": "\"Importing\"",
+    "title": "\"Storage on the Move\"",
     "subtitle": "\"\"",
     "description": [
-      "<p>Get resources into the storage network with an Importer</p>"
+      "<p>A Storage Terminal keeps working on a Create contraption. Put one on a train or a moving cart with chests or vaults, and it shows everything the contraption carries.</p>",
+      "<p>Hold W over a Storage Terminal in the item list to watch how.</p>"
     ],
     "groups": {
       "Storage": {
         "position": [
-          -304,
-          -132
+          -240,
+          -324
         ]
       }
     }
@@ -29,20 +30,19 @@
     "repeatable": false,
     "autoClaimRewards": false
   },
-  "dependencies": [],
+  "dependencies": [
+    "onk_ts_terminal"
+  ],
   "tasks": {
     "task1": {
-      "type": "heracles:advancement",
-      "advancements": [
-        "refinedstorage:importing"
-      ]
+      "type": "heracles:check"
     }
   },
   "rewards": {
     "reward1": {
       "type": "heracles:xp",
       "xptype": "POINTS",
-      "amount": 15
+      "amount": 40
     },
     "bag": {
       "type": "heracles:loottable",
@@ -53,7 +53,7 @@
           "id": "minecraft:chest"
         }
       },
-      "loot_table": "onnika_fixes:quest/storage_small"
+      "loot_table": "onnika_fixes:quest/storage_medium"
     }
   }
 }

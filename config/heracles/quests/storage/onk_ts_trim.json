@@ -3,14 +3,15 @@
     "icon": {
       "type": "heracles:item",
       "item": {
-        "id": "refinedstorage:autocrafting_upgrade"
+        "id": "toms_storage:trim"
       }
     },
     "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
-    "title": "\"Autocrafting on demand\"",
+    "title": "\"Filling the Gaps\"",
     "subtitle": "\"\"",
     "description": [
-      "<p>Use an Autocrafting Upgrade in an Interface, Exporter or Constructor to autocraft resources on demand</p>"
+      "<p>Inventory Trim carries the network across a gap between chests, so they don't all have to touch. Build it in like any other block.</p>",
+      "<p>A Paint Kit makes trim and framed cable look like the blocks around them.</p>"
     ],
     "groups": {
       "Storage": {
@@ -30,21 +31,21 @@
     "autoClaimRewards": false
   },
   "dependencies": [
-    "refinedstorage_autocrafting"
+    "onk_ts_connector"
   ],
   "tasks": {
     "task1": {
-      "type": "heracles:advancement",
-      "advancements": [
-        "refinedstorage:autocrafting_on_demand"
-      ]
+      "type": "heracles:item",
+      "item": "toms_storage:trim",
+      "amount": 4,
+      "collection": "AUTOMATIC"
     }
   },
   "rewards": {
     "reward1": {
       "type": "heracles:xp",
       "xptype": "POINTS",
-      "amount": 15
+      "amount": 20
     },
     "bag": {
       "type": "heracles:loottable",

@@ -3,20 +3,21 @@
     "icon": {
       "type": "heracles:item",
       "item": {
-        "id": "refinedstorage:disk_interface"
+        "id": "toms_storage:adv_wireless_terminal"
       }
     },
     "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
-    "title": "\"Interfacing with disks\"",
+    "title": "\"Storage in Your Pocket\"",
     "subtitle": "\"\"",
     "description": [
-      "<p>Craft a Disk Interface to transfer resources between the storage network and storage disks</p>"
+      "<p>An Advanced Wireless Terminal is linked to one terminal: sneak and right-click the terminal with it. After that it opens that terminal from anywhere in range, as long as the terminal's chunk is loaded.</p>",
+      "<p>A beacon within 8 blocks of the terminal stretches the range to the whole dimension, and a stronger beacon to every dimension. You can also set a key for it in Controls.</p>"
     ],
     "groups": {
       "Storage": {
         "position": [
-          -304,
-          -164
+          -144,
+          -292
         ]
       }
     }
@@ -30,32 +31,32 @@
     "autoClaimRewards": false
   },
   "dependencies": [
-    "refinedstorage_drives"
+    "onk_ts_wireless"
   ],
   "tasks": {
     "task1": {
-      "type": "heracles:advancement",
-      "advancements": [
-        "refinedstorage:interfacing_with_disks"
-      ]
+      "type": "heracles:item",
+      "item": "toms_storage:adv_wireless_terminal",
+      "amount": 1,
+      "collection": "AUTOMATIC"
     }
   },
   "rewards": {
     "reward1": {
       "type": "heracles:xp",
       "xptype": "POINTS",
-      "amount": 15
+      "amount": 150
     },
     "bag": {
       "type": "heracles:loottable",
-      "title": "Storage parts",
+      "title": "Big storage parts",
       "icon": {
         "type": "heracles:item",
         "item": {
           "id": "minecraft:chest"
         }
       },
-      "loot_table": "onnika_fixes:quest/storage_small"
+      "loot_table": "onnika_fixes:quest/storage_large"
     }
   }
 }

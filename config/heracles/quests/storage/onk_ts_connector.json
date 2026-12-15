@@ -3,20 +3,21 @@
     "icon": {
       "type": "heracles:item",
       "item": {
-        "id": "refinedstorage:64b_fluid_storage_disk"
+        "id": "toms_storage:inventory_connector"
       }
     },
     "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
-    "title": "\"Storing fluids\"",
+    "title": "\"Join the Chests\"",
     "subtitle": "\"\"",
     "description": [
-      "<p>Craft a Fluid Storage Disk and put it in your Disk Drive</p>"
+      "<p>An Inventory Connector joins every chest, barrel or vault touching it, and every one touching those, into one store.</p>",
+      "<p>It takes a diamond, an ender pearl and a comparator. One connector runs the whole network.</p>"
     ],
     "groups": {
       "Storage": {
         "position": [
           -272,
-          -164
+          -292
         ]
       }
     }
@@ -30,21 +31,28 @@
     "autoClaimRewards": false
   },
   "dependencies": [
-    "refinedstorage_drives"
+    "onk_ts_start"
   ],
   "tasks": {
     "task1": {
-      "type": "heracles:advancement",
-      "advancements": [
-        "refinedstorage:storing_fluids"
-      ]
+      "type": "heracles:item",
+      "item": "toms_storage:inventory_connector",
+      "amount": 1,
+      "collection": "AUTOMATIC"
     }
   },
   "rewards": {
     "reward1": {
       "type": "heracles:xp",
       "xptype": "POINTS",
-      "amount": 15
+      "amount": 40
+    },
+    "reward2": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:glowstone_dust",
+        "count": 4
+      }
     },
     "bag": {
       "type": "heracles:loottable",
@@ -55,7 +63,7 @@
           "id": "minecraft:chest"
         }
       },
-      "loot_table": "onnika_fixes:quest/storage_small"
+      "loot_table": "onnika_fixes:quest/storage_medium"
     }
   }
 }

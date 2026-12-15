@@ -3,20 +3,20 @@
     "icon": {
       "type": "heracles:item",
       "item": {
-        "id": "refinedstorage:crafting_grid"
+        "id": "toms_storage:filing_cabinet"
       }
     },
     "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
-    "title": "\"Upgrading your Grid\"",
+    "title": "\"Odds and Ends\"",
     "subtitle": "\"\"",
     "description": [
-      "<p>Upgrade your Grid to a Crafting Grid to get crafting abilities</p>"
+      "<p>A Filing Cabinet keeps many versions of the same item apart: enchanted books, damaged tools, filled maps. It joins the network like any chest.</p>"
     ],
     "groups": {
       "Storage": {
         "position": [
-          -240,
-          -164
+          -304,
+          -260
         ]
       }
     }
@@ -30,21 +30,21 @@
     "autoClaimRewards": false
   },
   "dependencies": [
-    "refinedstorage_viewing_your_storage"
+    "onk_ts_start"
   ],
   "tasks": {
     "task1": {
-      "type": "heracles:advancement",
-      "advancements": [
-        "refinedstorage:upgrading_your_grid"
-      ]
+      "type": "heracles:item",
+      "item": "toms_storage:filing_cabinet",
+      "amount": 1,
+      "collection": "AUTOMATIC"
     }
   },
   "rewards": {
     "reward1": {
       "type": "heracles:xp",
       "xptype": "POINTS",
-      "amount": 15
+      "amount": 40
     },
     "bag": {
       "type": "heracles:loottable",
@@ -55,7 +55,7 @@
           "id": "minecraft:chest"
         }
       },
-      "loot_table": "onnika_fixes:quest/storage_small"
+      "loot_table": "onnika_fixes:quest/storage_medium"
     }
   }
 }

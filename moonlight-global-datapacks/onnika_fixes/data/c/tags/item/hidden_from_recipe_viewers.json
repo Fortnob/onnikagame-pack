@@ -164,10 +164,6 @@
     {
       "id": "quark:black_framed_glass_pane",
       "required": false
-    },
-    {
-      "id": "refinedstorage:wrench",
-      "required": false
     }
   ]
 }

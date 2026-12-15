@@ -1,0 +1,7 @@
+# Resource packs switched on for every player, once each; turning one off afterwards sticks.
+# One pack id per line, lowest first. Packs in the resourcepacks folder are "file/<zip name>".
+mod/continuity:resourcepacks/default
+mod/continuity:resourcepacks/glass_pane_culling_fix
+file/Clean Connected Glass [1.20-26.x].zip
+file/Connected-Paths 1.21-1.21.3 v3.2.zip
+file/Re-Simple-Storage.zip

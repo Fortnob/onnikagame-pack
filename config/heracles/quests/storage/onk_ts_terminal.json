@@ -3,20 +3,21 @@
     "icon": {
       "type": "heracles:item",
       "item": {
-        "id": "refinedstorage:destructor"
+        "id": "toms_storage:storage_terminal"
       }
     },
     "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
-    "title": "\"Destruction\"",
+    "title": "\"See It All\"",
     "subtitle": "\"\"",
     "description": [
-      "<p>Get blocks from in the world into the storage network with a Destructor</p>"
+      "<p>Put a Storage Terminal against the connector or against any chest in the network. It shows everything stored, with a search box and sorting.</p>",
+      "<p>Click an item to take it out. Shift-click items in your inventory to put them away, and they go wherever there's room.</p>"
     ],
     "groups": {
       "Storage": {
         "position": [
-          -272,
-          -132
+          -240,
+          -292
         ]
       }
     }
@@ -30,21 +31,21 @@
     "autoClaimRewards": false
   },
   "dependencies": [
-    "refinedstorage_importing"
+    "onk_ts_connector"
   ],
   "tasks": {
     "task1": {
-      "type": "heracles:advancement",
-      "advancements": [
-        "refinedstorage:destruction"
-      ]
+      "type": "heracles:item",
+      "item": "toms_storage:storage_terminal",
+      "amount": 1,
+      "collection": "AUTOMATIC"
     }
   },
   "rewards": {
     "reward1": {
       "type": "heracles:xp",
       "xptype": "POINTS",
-      "amount": 15
+      "amount": 40
     },
     "bag": {
       "type": "heracles:loottable",
@@ -55,7 +56,7 @@
           "id": "minecraft:chest"
         }
       },
-      "loot_table": "onnika_fixes:quest/storage_small"
+      "loot_table": "onnika_fixes:quest/storage_medium"
     }
   }
 }

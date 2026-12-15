@@ -3,20 +3,20 @@
     "icon": {
       "type": "heracles:item",
       "item": {
-        "id": "refinedstorage:storage_monitor"
+        "id": "toms_storage:basic_inventory_hopper"
       }
     },
     "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
-    "title": "\"Better than a barrel\"",
+    "title": "\"Moving Items On\"",
     "subtitle": "\"\"",
     "description": [
-      "<p>Craft a Storage Monitor to view, insert or extract resources in a storage network</p>"
+      "<p>A Basic Inventory Hopper moves one kind of item between the network and the block it faces. Right-click it with an item to choose which, and sneak-click with an empty hand to clear it.</p>"
     ],
     "groups": {
       "Storage": {
         "position": [
-          -272,
-          -292
+          -240,
+          -228
         ]
       }
     }
@@ -29,20 +29,22 @@
     "repeatable": false,
     "autoClaimRewards": false
   },
-  "dependencies": [],
+  "dependencies": [
+    "onk_ts_interface"
+  ],
   "tasks": {
     "task1": {
-      "type": "heracles:advancement",
-      "advancements": [
-        "refinedstorage:better_than_a_barrel"
-      ]
+      "type": "heracles:item",
+      "item": "toms_storage:basic_inventory_hopper",
+      "amount": 1,
+      "collection": "AUTOMATIC"
     }
   },
   "rewards": {
     "reward1": {
       "type": "heracles:xp",
       "xptype": "POINTS",
-      "amount": 15
+      "amount": 40
     },
     "bag": {
       "type": "heracles:loottable",
@@ -53,7 +55,7 @@
           "id": "minecraft:chest"
         }
       },
-      "loot_table": "onnika_fixes:quest/storage_small"
+      "loot_table": "onnika_fixes:quest/storage_medium"
     }
   }
 }

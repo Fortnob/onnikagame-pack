@@ -3,20 +3,21 @@
     "icon": {
       "type": "heracles:item",
       "item": {
-        "id": "refinedstorage:upgrade"
+        "id": "toms_storage:item_filter"
       }
     },
     "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
-    "title": "\"Upgrading\"",
+    "title": "\"Filters\"",
     "subtitle": "\"\"",
     "description": [
-      "<p>Craft an Upgrade to improve various devices</p>"
+      "<p>An Item Filter holds a list of items. Give it to a chest through the Inventory Configurator and only those items go in.</p>",
+      "<p>A Tag Filter matches a whole kind of item (every log, every ore). A Polymorphic Filter only lets in items that are already in that chest.</p>"
     ],
     "groups": {
       "Storage": {
         "position": [
-          -112,
-          -292
+          -176,
+          -260
         ]
       }
     }
@@ -29,20 +30,22 @@
     "repeatable": false,
     "autoClaimRewards": false
   },
-  "dependencies": [],
+  "dependencies": [
+    "onk_ts_configurator"
+  ],
   "tasks": {
     "task1": {
-      "type": "heracles:advancement",
-      "advancements": [
-        "refinedstorage:upgrading"
-      ]
+      "type": "heracles:item",
+      "item": "toms_storage:item_filter",
+      "amount": 1,
+      "collection": "AUTOMATIC"
     }
   },
   "rewards": {
     "reward1": {
       "type": "heracles:xp",
       "xptype": "POINTS",
-      "amount": 15
+      "amount": 40
     },
     "bag": {
       "type": "heracles:loottable",
@@ -53,7 +56,7 @@
           "id": "minecraft:chest"
         }
       },
-      "loot_table": "onnika_fixes:quest/storage_small"
+      "loot_table": "onnika_fixes:quest/storage_medium"
     }
   }
 }

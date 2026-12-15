@@ -3,20 +3,20 @@
     "icon": {
       "type": "heracles:item",
       "item": {
-        "id": "refinedstorage:cable"
+        "id": "toms_storage:wireless_terminal"
       }
     },
     "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
-    "title": "\"Connecting\"",
+    "title": "\"A Longer Reach\"",
     "subtitle": "\"\"",
     "description": [
-      "<p>Use Cable to connect devices with each other, or place devices against each other</p>"
+      "<p>A Wireless Terminal lets you use a terminal you're looking at from a distance, so you don't have to walk up to it.</p>"
     ],
     "groups": {
       "Storage": {
         "position": [
-          -208,
-          -260
+          -176,
+          -292
         ]
       }
     }
@@ -29,20 +29,22 @@
     "repeatable": false,
     "autoClaimRewards": false
   },
-  "dependencies": [],
+  "dependencies": [
+    "onk_ts_crafting"
+  ],
   "tasks": {
     "task1": {
-      "type": "heracles:advancement",
-      "advancements": [
-        "refinedstorage:connecting"
-      ]
+      "type": "heracles:item",
+      "item": "toms_storage:wireless_terminal",
+      "amount": 1,
+      "collection": "AUTOMATIC"
     }
   },
   "rewards": {
     "reward1": {
       "type": "heracles:xp",
       "xptype": "POINTS",
-      "amount": 15
+      "amount": 80
     },
     "bag": {
       "type": "heracles:loottable",
@@ -53,7 +55,7 @@
           "id": "minecraft:chest"
         }
       },
-      "loot_table": "onnika_fixes:quest/storage_small"
+      "loot_table": "onnika_fixes:quest/storage_medium"
     }
   }
 }

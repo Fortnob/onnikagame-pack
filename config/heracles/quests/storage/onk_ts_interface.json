@@ -3,20 +3,21 @@
     "icon": {
       "type": "heracles:item",
       "item": {
-        "id": "refinedstorage:wireless_autocrafting_monitor"
+        "id": "toms_storage:inventory_interface"
       }
     },
     "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
-    "title": "\"Wireless monitoring\"",
+    "title": "\"Create Can Reach In Too\"",
     "subtitle": "\"\"",
     "description": [
-      "<p>Check the status of your autocrafting tasks wirelessly with a Wireless Autocrafting Monitor</p>"
+      "<p>An Inventory Interface touching the network acts like one chest holding everything stored.</p>",
+      "<p>Point a Create funnel, chute or belt at it and finished goods go straight into storage, or pull from it to feed a machine.</p>"
     ],
     "groups": {
       "Storage": {
         "position": [
-          -208,
-          -100
+          -272,
+          -228
         ]
       }
     }
@@ -30,21 +31,21 @@
     "autoClaimRewards": false
   },
   "dependencies": [
-    "refinedstorage_wireless"
+    "onk_ts_trim"
   ],
   "tasks": {
     "task1": {
-      "type": "heracles:advancement",
-      "advancements": [
-        "refinedstorage:wireless_monitoring"
-      ]
+      "type": "heracles:item",
+      "item": "toms_storage:inventory_interface",
+      "amount": 1,
+      "collection": "AUTOMATIC"
     }
   },
   "rewards": {
     "reward1": {
       "type": "heracles:xp",
       "xptype": "POINTS",
-      "amount": 15
+      "amount": 60
     },
     "bag": {
       "type": "heracles:loottable",
@@ -55,7 +56,7 @@
           "id": "minecraft:chest"
         }
       },
-      "loot_table": "onnika_fixes:quest/storage_small"
+      "loot_table": "onnika_fixes:quest/storage_medium"
     }
   }
 }

@@ -3,20 +3,21 @@
     "icon": {
       "type": "heracles:item",
       "item": {
-        "id": "refinedstorage:grid"
+        "id": "toms_storage:storage_terminal"
       }
     },
     "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
-    "title": "\"Viewing your storage\"",
+    "title": "\"Everything in One Place\"",
     "subtitle": "\"\"",
     "description": [
-      "<p>Craft a Grid to interact with your storage</p>"
+      "<p>Tom's Simple Storage doesn't hold any items itself. It joins the chests, barrels and Create item vaults you already have into one store, and a terminal lets you search and take from all of it at once.</p>",
+      "<p>Nothing has to be moved into it. Build it around the storage you have.</p>"
     ],
     "groups": {
       "Storage": {
         "position": [
-          -240,
-          -196
+          -304,
+          -292
         ]
       }
     }
@@ -29,22 +30,24 @@
     "repeatable": false,
     "autoClaimRewards": false
   },
-  "dependencies": [
-    "refinedstorage_storing_items"
-  ],
+  "dependencies": [],
   "tasks": {
     "task1": {
-      "type": "heracles:advancement",
-      "advancements": [
-        "refinedstorage:viewing_your_storage"
-      ]
+      "type": "heracles:check"
     }
   },
   "rewards": {
     "reward1": {
       "type": "heracles:xp",
       "xptype": "POINTS",
-      "amount": 15
+      "amount": 10
+    },
+    "reward2": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:chest",
+        "count": 4
+      }
     },
     "bag": {
       "type": "heracles:loottable",

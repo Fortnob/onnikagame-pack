@@ -3,20 +3,21 @@
     "icon": {
       "type": "heracles:item",
       "item": {
-        "id": "refinedstorage:constructor"
+        "id": "toms_storage:level_emitter"
       }
     },
     "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
-    "title": "\"Construction\"",
+    "title": "\"Keeping Count\"",
     "subtitle": "\"\"",
     "description": [
-      "<p>Get blocks from the storage network into the world with a Constructor</p>"
+      "<p>A Level Emitter gives a redstone signal when you have more, or less, of an item than the number you set.</p>",
+      "<p>Use it to switch a Create machine on when stock runs low and off again when there's enough.</p>"
     ],
     "groups": {
       "Storage": {
         "position": [
-          -112,
-          -196
+          -208,
+          -228
         ]
       }
     }
@@ -30,21 +31,21 @@
     "autoClaimRewards": false
   },
   "dependencies": [
-    "refinedstorage_exporting"
+    "onk_ts_hopper"
   ],
   "tasks": {
     "task1": {
-      "type": "heracles:advancement",
-      "advancements": [
-        "refinedstorage:construction"
-      ]
+      "type": "heracles:item",
+      "item": "toms_storage:level_emitter",
+      "amount": 1,
+      "collection": "AUTOMATIC"
     }
   },
   "rewards": {
     "reward1": {
       "type": "heracles:xp",
       "xptype": "POINTS",
-      "amount": 15
+      "amount": 40
     },
     "bag": {
       "type": "heracles:loottable",
@@ -55,7 +56,7 @@
           "id": "minecraft:chest"
         }
       },
-      "loot_table": "onnika_fixes:quest/storage_small"
+      "loot_table": "onnika_fixes:quest/storage_medium"
     }
   }
 }

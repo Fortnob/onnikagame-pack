@@ -42,7 +42,7 @@
     "backgroundOpacity": 100
   },
   "Storage": {
-    "icon": "refinedstorage:controller",
+    "icon": "toms_storage:storage_terminal",
     "iconEnabled": true,
     "background": "",
     "backgroundOpacity": 100

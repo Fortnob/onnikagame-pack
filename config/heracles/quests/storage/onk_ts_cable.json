@@ -3,20 +3,21 @@
     "icon": {
       "type": "heracles:item",
       "item": {
-        "id": "refinedstorage:security_manager"
+        "id": "toms_storage:inventory_cable"
       }
     },
     "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
-    "title": "\"Security\"",
+    "title": "\"Further Away\"",
     "subtitle": "\"\"",
     "description": [
-      "<p>Secure your storage network with a Security Manager and a Security Card</p>"
+      "<p>For storage across the base, run Inventory Cable from the network and put an Inventory Cable Connector on the end, facing the chest you want to add.</p>",
+      "<p>Framed cable does the same and can be painted.</p>"
     ],
     "groups": {
       "Storage": {
         "position": [
-          -176,
-          -292
+          -240,
+          -260
         ]
       }
     }
@@ -29,20 +30,28 @@
     "repeatable": false,
     "autoClaimRewards": false
   },
-  "dependencies": [],
+  "dependencies": [
+    "onk_ts_trim"
+  ],
   "tasks": {
     "task1": {
-      "type": "heracles:advancement",
-      "advancements": [
-        "refinedstorage:security"
-      ]
+      "type": "heracles:item",
+      "item": "toms_storage:inventory_cable",
+      "amount": 8,
+      "collection": "AUTOMATIC"
+    },
+    "task2": {
+      "type": "heracles:item",
+      "item": "toms_storage:inventory_cable_connector",
+      "amount": 1,
+      "collection": "AUTOMATIC"
     }
   },
   "rewards": {
     "reward1": {
       "type": "heracles:xp",
       "xptype": "POINTS",
-      "amount": 15
+      "amount": 40
     },
     "bag": {
       "type": "heracles:loottable",
@@ -53,7 +62,7 @@
           "id": "minecraft:chest"
         }
       },
-      "loot_table": "onnika_fixes:quest/storage_small"
+      "loot_table": "onnika_fixes:quest/storage_medium"
     }
   }
 }

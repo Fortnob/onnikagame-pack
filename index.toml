@@ -6075,7 +6075,7 @@ hash = "b09968ed6cae2e187b25b0b0f192b2dfa33ae089b7bdea76b7c9103054d40f5b"
 
 [[files]]
 file = "config/onnika_tuneup-common.toml"
-hash = "5bbf2e565f1f41e52d5781f49091b53f560c9e26d5ccdd6810fd503aae84effa"
+hash = "a6e86777feaa2985f655d2df7c3b175676dc12061bbd9cf63d95ddaf9e014981"
 
 [[files]]
 file = "config/onnika_tuneup-keys.txt"
@@ -7126,6 +7126,11 @@ hash = "43fd783bb044921667089732fe9a98d0c0d4d721245fb576234fc649f8a62960"
 metafile = true
 
 [[files]]
+file = "mods/diegesis-neoforge-1-21-1-1-0-0-beta-27.pw.toml"
+hash = "d9f7b7befab2ecd602381f776e2d97c438d38b075bb24add8bf184a43f2948ae"
+metafile = true
+
+[[files]]
 file = "mods/distanthorizons-3-4-1-1-21-1-fabric-neoforge.pw.toml"
 hash = "1bf90e95d670daa3ef3f00ed3629674f380d932df274ab03e50fcd1b3a8ddfa6"
 metafile = true
@@ -7318,6 +7323,11 @@ metafile = true
 [[files]]
 file = "mods/handcrafted-neoforge-1-21-1-4-0-3.pw.toml"
 hash = "a0577c04a4c88876126c07269d232179e80a6791d91b04106cfe7e87330213fb"
+metafile = true
+
+[[files]]
+file = "mods/handson-delight-neoforge-1-21-1-1-10-0.pw.toml"
+hash = "d39e0d6e6b4de16c2b46af4d3994e7d85a1723cd46a5d1ebe80fe19d2195d139"
 metafile = true
 
 [[files]]

@@ -219,3 +219,13 @@
 	#loading and generating chunks all the way: the game stopped for minutes. With this on, a check longer than 32
 	#blocks is answered "not clear" without reading the blocks.
 	dinoPathChecksStayNear = true
+	#Enchantments taken out of the game. One listed here is not loaded, so it cannot be rolled, found, given or
+	#shown in JEI. Saved items lose it as they load: a tool keeps its other enchantments and an enchanted book that
+	#held nothing else becomes a plain book. Read when a world is opened.
+	#Replant is here because right-clicking a grown crop already harvests and replants it.
+	retiredEnchantments = ["enchantmod:replant"]
+	#Neruina stops a mob that threw an error and tells every player who joins how many it is holding, for good.
+	#With this on, mobs held for an error this mod has since fixed (villagers and their seats on a village airship)
+	#leave that list when the world starts and tick again when they next load. A mob dropped from the list with
+	#Neruina's own clear command is set ticking again too.
+	wakeSuspendedMobs = true

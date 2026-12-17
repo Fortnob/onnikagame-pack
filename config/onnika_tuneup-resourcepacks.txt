@@ -4,4 +4,3 @@ mod/continuity:resourcepacks/default
 mod/continuity:resourcepacks/glass_pane_culling_fix
 file/Clean Connected Glass [1.20-26.x].zip
 file/Connected-Paths 1.21-1.21.3 v3.2.zip
-file/Re-Simple-Storage.zip

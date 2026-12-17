@@ -1,0 +1,8 @@
+name = "carbasa-1.6-multi"
+filename = "carbasa-1.6-multi.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rhp0NLn7/versions/SEv1inkF/carbasa-1.6-multi.jar"
+hash-format = "sha512"
+hash = "16fba2d67646ae603c0c7f7f5f29c32c88326b8a7bdc38b537daf06913e2be080023798595fdd0ad1360693fe9c982f4348c70b76e6cce29e2b787b11f0b42c4"

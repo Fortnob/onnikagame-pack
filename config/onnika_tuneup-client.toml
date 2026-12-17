@@ -30,6 +30,10 @@
 	#The box also stays between the minimap and the status effect icons: long lines wrap onto more
 	#lines, and the box shrinks if it still would not fit.
 	keepJadeClear = true
+	#At the automatic GUI scale a 1440p screen is 240 GUI pixels tall, and an inventory screen drawn taller than
+	#that (the crafting terminal of Tom's Simple Storage is 256) runs off the top and bottom. With this on, the
+	#GUI scale drops one step while such a screen is open so all of it shows, and goes back when it closes.
+	fitTallScreens = true
 
 [quests]
 	#Odyssey Quests shows a "Discover Quests!" toast after joining a world until the quest book has been

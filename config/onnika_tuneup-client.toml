@@ -27,6 +27,8 @@
 	#Jade's block info box sits at the top of the screen, where advancement plaques and toasts (quest
 	#toasts too) also appear. Plaques take the very top of the screen and the box moves down below one,
 	#the same way it already moves below a boss bar. Toasts move down while they would cover either.
+	#The box also stays between the minimap and the status effect icons: long lines wrap onto more
+	#lines, and the box shrinks if it still would not fit.
 	keepJadeClear = true
 
 [quests]

@@ -2,7 +2,7 @@
 	#Multiplier for lift force. Lower = weaker lift.
 	# Default: 0.16
 	# Range: 0.0 ~ 10.0
-	liftTuning = 0.16
+	liftTuning = 0.192
 	#Multiplier for face-normal drag. (Drag on wings based on their angle of attack, will effect how strong control surfaces are). Lower = weaker Drag
 	# Default: 0.35
 	# Range: 0.0 ~ 10.0

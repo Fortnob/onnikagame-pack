@@ -215,3 +215,7 @@
 	#panel to the size of its balloon once it is lit, shared between the burners under it, until a player sets the
 	#panel by hand. Burners that came with a structure or were placed earlier are left as they are.
 	burnersFitBalloon = true
+	#A dinosaur from Archie's Dinosaurs near an assembled ship could check a straight line millions of blocks long,
+	#loading and generating chunks all the way: the game stopped for minutes. With this on, a check longer than 32
+	#blocks is answered "not clear" without reading the blocks.
+	dinoPathChecksStayNear = true

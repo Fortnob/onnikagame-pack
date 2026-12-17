@@ -1,0 +1,62 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "ec_ad:amber"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Amber\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Something fell from the sky long ago and left scorched craters all over the Overworld. Amber ore sits in and around them. The old rib cage fossils in deserts and badlands hide a block of raw amber too.</p>",
+      "<p>Dinosaurs pay attention to anyone carrying amber, so keep a piece on you while you look for them.</p>"
+    ],
+    "groups": {
+      "Dinosaurs": {
+        "position": [
+          -336,
+          -292
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_dino_start"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:item",
+      "item": "ec_ad:amber",
+      "amount": 4,
+      "collection": "AUTOMATIC"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 45
+    },
+    "bag": {
+      "type": "heracles:loottable",
+      "title": "Dinosaur supplies",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "ec_ad:amber"
+        }
+      },
+      "loot_table": "onnika_fixes:quest/dinosaurs_medium"
+    }
+  }
+}

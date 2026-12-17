@@ -1,6 +1,11 @@
 {
   "replace": false,
   "values": [
+    "minecraft:slime_block",
+    {
+      "id": "#aeronautics:envelope",
+      "required": false
+    },
     {
       "id": "galosphere:stranded_membrane_block",
       "required": false

@@ -164,6 +164,18 @@
     {
       "id": "quark:black_framed_glass_pane",
       "required": false
+    },
+    {
+      "id": "yo_hooks:iron_hook_head",
+      "required": false
+    },
+    {
+      "id": "yo_hooks:gold_hook_head",
+      "required": false
+    },
+    {
+      "id": "yo_hooks:copper_hook_head",
+      "required": false
     }
   ]
 }

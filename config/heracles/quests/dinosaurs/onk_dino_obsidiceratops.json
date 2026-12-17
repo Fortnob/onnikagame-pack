@@ -1,0 +1,70 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "ec_ad:obsidiceratops_egg"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Obsidiceratops\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>The Obsidiceratops lives in crimson forests and soul sand valleys and drinks lava. It is calm while it is full and dangerous when its lava runs low.</p>",
+      "<p>Tame it while it is calm by feeding it magma blocks, 14 to 25 of them. Its lava has to stay high the whole time or you lose your progress.</p>",
+      "<p>A tame one can be saddled and ridden, holds up to 15 buckets of lava and has a chest's worth of storage. Blowing an Obsidian Horn near a wild one stuns it for a moment.</p>"
+    ],
+    "groups": {
+      "Dinosaurs": {
+        "position": [
+          -272,
+          -292
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_dino_therimoss"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "ec_ad:tame_obsidiceratops"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 120
+    },
+    "reward2": {
+      "type": "heracles:item",
+      "item": {
+        "id": "ec_ad:obsidian_horn",
+        "count": 2
+      }
+    },
+    "bag": {
+      "type": "heracles:loottable",
+      "title": "Dinosaur supplies",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "ec_ad:amber"
+        }
+      },
+      "loot_table": "onnika_fixes:quest/dinosaurs_medium"
+    }
+  }
+}

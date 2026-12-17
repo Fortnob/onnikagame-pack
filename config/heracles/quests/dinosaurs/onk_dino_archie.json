@@ -1,0 +1,69 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "ec_ad:guidebook"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Archie\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Archie is a dinosaur tracker who turns up near players in the places dinosaurs live. Talk to him and he will follow you, fight beside you and tell you where to find each kind.</p>",
+      "<p>He trades too. He pays well for amber and dinosaur parts. Once you have beaten a kind he sells its parts, and once you have tamed one he sells its eggs.</p>"
+    ],
+    "groups": {
+      "Dinosaurs": {
+        "position": [
+          -368,
+          -260
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_dino_start"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "ec_ad:root"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 30
+    },
+    "reward2": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:emerald",
+        "count": 4
+      }
+    },
+    "bag": {
+      "type": "heracles:loottable",
+      "title": "Dinosaur supplies",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "ec_ad:amber"
+        }
+      },
+      "loot_table": "onnika_fixes:quest/dinosaurs_small"
+    }
+  }
+}

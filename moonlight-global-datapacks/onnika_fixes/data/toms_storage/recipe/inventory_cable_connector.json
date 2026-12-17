@@ -1,0 +1,31 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " qP",
+    "CcE",
+    " DP"
+  ],
+  "key": {
+    "P": {
+      "item": "create:andesite_alloy"
+    },
+    "c": {
+      "tag": "c:chests"
+    },
+    "D": {
+      "item": "create:electron_tube"
+    },
+    "C": {
+      "item": "toms_storage:inventory_cable"
+    },
+    "E": {
+      "tag": "c:ender_pearls"
+    },
+    "q": {
+      "tag": "c:gems/quartz"
+    }
+  },
+  "result": {
+    "id": "toms_storage:inventory_cable_connector"
+  }
+}

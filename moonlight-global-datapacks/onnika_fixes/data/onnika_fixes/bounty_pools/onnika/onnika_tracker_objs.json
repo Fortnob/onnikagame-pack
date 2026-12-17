@@ -1,0 +1,121 @@
+{
+  "requires": [
+    "ec_ad"
+  ],
+  "content": {
+    "amber": {
+      "type": "item",
+      "content": "ec_ad:amber",
+      "amount": {
+        "min": 2,
+        "max": 12
+      },
+      "unitWorth": 400,
+      "rarity": "COMMON"
+    },
+    "coral_stew": {
+      "type": "item",
+      "content": "ec_ad:coral_stew",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 300,
+      "rarity": "COMMON"
+    },
+    "raptor_talon": {
+      "type": "item",
+      "content": "ec_ad:raptor_talon",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 1200,
+      "rarity": "UNCOMMON"
+    },
+    "mossy_claw": {
+      "type": "item",
+      "content": "ec_ad:mossy_claw",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 1400,
+      "rarity": "UNCOMMON"
+    },
+    "lush_core": {
+      "type": "item",
+      "content": "ec_ad:lush_core",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 1600,
+      "rarity": "UNCOMMON"
+    },
+    "obsidian_horn": {
+      "type": "item",
+      "content": "ec_ad:obsidian_horn",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 2000,
+      "rarity": "RARE"
+    },
+    "coral_rib": {
+      "type": "item",
+      "content": "ec_ad:coral_rib",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 2000,
+      "rarity": "RARE"
+    },
+    "sculkraptor": {
+      "type": "entity",
+      "content": "ec_ad:sculkraptor",
+      "amount": {
+        "min": 2,
+        "max": 5
+      },
+      "unitWorth": 1200,
+      "rarity": "UNCOMMON",
+      "timeMult": 6.0
+    },
+    "therimoss": {
+      "type": "entity",
+      "content": "ec_ad:therimoss",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 2500,
+      "rarity": "UNCOMMON",
+      "timeMult": 6.0
+    },
+    "lushsaur": {
+      "type": "entity",
+      "content": "ec_ad:lushsaur",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 2500,
+      "rarity": "UNCOMMON",
+      "timeMult": 6.0
+    },
+    "obsidiceratops": {
+      "type": "entity",
+      "content": "ec_ad:obsidiceratops",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 3500,
+      "rarity": "RARE",
+      "timeMult": 6.0
+    }
+  }
+}

@@ -1,0 +1,8 @@
+name = "dhturbo-neoforge-1.21.1-1.6.6"
+filename = "dhturbo-neoforge-1.21.1-1.6.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hPK04GEA/versions/rL4As338/dhturbo-neoforge-1.21.1-1.6.6.jar"
+hash-format = "sha512"
+hash = "abc9dbbe70559bde18257943d979cd9835306094d764494002c31edfae7c96067a4fef7f55c07a3f93a609cf172ac72d12ab71a02f1af37702251617b0a09520"

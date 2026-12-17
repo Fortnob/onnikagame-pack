@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PtP",
+    "tct",
+    "PEP"
+  ],
+  "key": {
+    "P": {
+      "item": "create:andesite_alloy"
+    },
+    "c": {
+      "tag": "c:chests"
+    },
+    "t": {
+      "tag": "minecraft:trapdoors"
+    },
+    "E": {
+      "tag": "c:ender_pearls"
+    }
+  },
+  "result": {
+    "id": "toms_storage:inventory_interface"
+  }
+}

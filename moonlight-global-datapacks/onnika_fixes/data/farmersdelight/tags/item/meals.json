@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "ec_ad:coral_stew",
+      "required": false
+    }
+  ]
+}

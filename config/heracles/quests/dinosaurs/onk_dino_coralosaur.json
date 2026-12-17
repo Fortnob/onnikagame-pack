@@ -1,0 +1,69 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "ec_ad:coral_rib"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Coralosaur\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Coralosaurs sleep buried in the sand under warm oceans. Look for a steady stream of bubbles rising straight out of the sea floor; the head is under there.</p>",
+      "<p>Feed it Coral Stew until it accepts you. The stew is a bowl with tube, bubble and fire coral. A tame one gives off bubbles you can breathe from, and once saddled it can tow boats on leads and carry chests.</p>"
+    ],
+    "groups": {
+      "Dinosaurs": {
+        "position": [
+          -272,
+          -324
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_dino_therimoss"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "ec_ad:tame_coralosaur"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 80
+    },
+    "reward2": {
+      "type": "heracles:item",
+      "item": {
+        "id": "ec_ad:coral_rib",
+        "count": 2
+      }
+    },
+    "bag": {
+      "type": "heracles:loottable",
+      "title": "Dinosaur supplies",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "ec_ad:amber"
+        }
+      },
+      "loot_table": "onnika_fixes:quest/dinosaurs_medium"
+    }
+  }
+}

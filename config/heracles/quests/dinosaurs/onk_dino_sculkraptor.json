@@ -1,0 +1,70 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "ec_ad:raptor_talon"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Sculkraptors\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Sculkraptors hunt in packs in the Deep Dark. One on its own backs off, but a group screams, spits poison and marks you for the Warden and the other Deep Dark mobs.</p>",
+      "<p>They cannot be tamed in the wild. Find a nest, beat the pack guarding it and take the egg, then keep the egg somewhere dark until it hatches. Each nest has only one good egg.</p>",
+      "<p>If a Warden appears, the Sculksaur may follow it. Leave that one alone until you are ready for it.</p>"
+    ],
+    "groups": {
+      "Dinosaurs": {
+        "position": [
+          -304,
+          -324
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_dino_amber"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "ec_ad:kill_sculkraptor"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 80
+    },
+    "reward2": {
+      "type": "heracles:item",
+      "item": {
+        "id": "ec_ad:ooze_tipped_arrow",
+        "count": 8
+      }
+    },
+    "bag": {
+      "type": "heracles:loottable",
+      "title": "Dinosaur supplies",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "ec_ad:amber"
+        }
+      },
+      "loot_table": "onnika_fixes:quest/dinosaurs_medium"
+    }
+  }
+}

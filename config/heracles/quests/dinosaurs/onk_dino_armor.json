@@ -1,0 +1,99 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "ec_ad:therimoss_chestplate"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Dinosaur Armor\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>The same parts also make armor, one set for each kind, and a full set gives a bonus. Therimoss armor makes you hungry more slowly, Lushsaur armor hides you while you sneak, Coralosaur armor helps underwater, Obsidiceratops armor lets you walk on lava and Chorusoatl armor slows your fall and lets you teleport a short way.</p>",
+      "<p>Make any dinosaur chestplate to finish this quest.</p>",
+      "<p>Each kind also has an amber totem, which you can only set down after earning that kind's Master advancement. For most kinds that means spotting, beating and taming one and making its whole set of armor.</p>"
+    ],
+    "groups": {
+      "Dinosaurs": {
+        "position": [
+          -240,
+          -260
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_dino_weapons"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "option1": {
+          "type": "heracles:item",
+          "item": "ec_ad:therimoss_chestplate",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "option2": {
+          "type": "heracles:item",
+          "item": "ec_ad:lushsaur_chestplate",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "option3": {
+          "type": "heracles:item",
+          "item": "ec_ad:coralosaur_chestplate",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "option4": {
+          "type": "heracles:item",
+          "item": "ec_ad:obsidiceratops_chestplate",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "option5": {
+          "type": "heracles:item",
+          "item": "ec_ad:chorusoatl_chestplate",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "option6": {
+          "type": "heracles:item",
+          "item": "ec_ad:sculksaur_chestplate",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 120
+    },
+    "bag": {
+      "type": "heracles:loottable",
+      "title": "Big dinosaur supplies",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "ec_ad:amber"
+        }
+      },
+      "loot_table": "onnika_fixes:quest/dinosaurs_large"
+    }
+  }
+}

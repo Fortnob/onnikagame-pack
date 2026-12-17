@@ -142,7 +142,7 @@ hash = "ebfaf174afce9599015f0cb0d4202cf052bb752271e59251a4745ca570ff43ec"
 
 [[files]]
 file = "config/adorablehamsterpets/announcements.json"
-hash = "9d44022c878aaae2696bf3c968114557e087952518724bad4033be2784b855d1"
+hash = "7a6e25fdddbfe12dbc71fc894329ac3af5b1b1f857e4c6d34cb6de76f0996467"
 
 [[files]]
 file = "config/adorablehamsterpets/items.toml"
@@ -174,7 +174,7 @@ hash = "fd62cd8e457626effcd6029290667201e182b317b67dd12d9d58bfb902f25539"
 
 [[files]]
 file = "config/adorablehamsterpets/ui.toml"
-hash = "081acd6de762dad2ae8535d6f7301f7ef296d50d8396a1417a239e95ffcbf21f"
+hash = "e29beac8ff2298f3c92b50dc10a799dd444cc732251f8ec8700388d623b50479"
 
 [[files]]
 file = "config/adorablehamsterpets/worldgen.toml"
@@ -262,7 +262,7 @@ hash = "3f0d92c8abaf95a68ff79bb2ef9169fd598500070de7e5a616b755f9c5123e6f"
 
 [[files]]
 file = "config/almostunified/unification/materials.json"
-hash = "67a585f5eddc00a59b221c9dc19c6008c6fd2061d0e98b08f7709181b8a5edb1"
+hash = "c30fca646aa5abf1d0ed724a2c55fad6704d0706889d79dcdd7e9d90815ae66c"
 
 [[files]]
 file = "config/alterna-client.toml"
@@ -287,6 +287,14 @@ hash = "f03f621102c5c92fae11d028dc0a72d304d402d3366b3bf96022d20f92db3678"
 [[files]]
 file = "config/appleskin-client.toml"
 hash = "7127a276c7305371397053cd8d0833e6825c828850626e4067b9fed1430ed217"
+
+[[files]]
+file = "config/astemirlib_re/client.toml"
+hash = "94b5c9f62b1b4a34d27edfa90ca932d42755566dddf078f73f87d32824fb7bac"
+
+[[files]]
+file = "config/astemirlib_re/post_processing.json"
+hash = "b920b47c4219d000a97cecdaa69263d9015029e8f053d148056944374c423524"
 
 [[files]]
 file = "config/asynclocator.toml"
@@ -954,7 +962,7 @@ hash = "a83db10f4450e21761559465b75388c115d3f0d899b368e1124f380d49b737a8"
 
 [[files]]
 file = "config/cataclysm-common.toml"
-hash = "61926b9ce81d6d44ac25e367b67e5642235fa026e6dddd6be54e0c2965570cc7"
+hash = "b555ff06e16eb08ba39887402d3e4544b0bd0beb3ecb94d4d2ea0d89f614e7c7"
 
 [[files]]
 file = "config/cataclysm_spellbooks-server.toml"
@@ -966,7 +974,7 @@ hash = "f3c207ac4d16cfc31e0b224d0925d7066a0d25d58f418127dce58e74b9c1fa1d"
 
 [[files]]
 file = "config/caverns_and_chasms-common.toml"
-hash = "fa2e5b5e2849107e3393ac5407f3bd61c956a7eba33b2e5067e4dab8be5a26c9"
+hash = "113016185a469c0083b3029a159d1753ea9ac185a87fa6e71f1090c105f1ed4e"
 
 [[files]]
 file = "config/chefsdelight-common.toml"
@@ -1613,6 +1621,10 @@ file = "config/easymagic-server.toml"
 hash = "b2860a71cdc35a6f3cee847622a7085c35d3691f26ca7b4c84098e14bc4369dc"
 
 [[files]]
+file = "config/ec_ad/server_config.json"
+hash = "2664fc30634647992d848d3c7ef6526aeffffb8de6e149c97d3bb543abfcb130"
+
+[[files]]
 file = "config/elysium_api-common.toml"
 hash = "16f20138c12aa11227fccc5bd370bd25eaee5e18e611f8a49fc06ed9b59dc6bf"
 
@@ -1662,7 +1674,7 @@ hash = "6bccd9a5af80821fe4b83ea397da43adac0b8511bfb7d3b297c038f2b69da8f1"
 
 [[files]]
 file = "config/everycomp-entries.toml"
-hash = "b32133ad1223432b12dded1724cfdf14c460ecd10ab0b00126071d38078dd472"
+hash = "a6c99ab3e11d7f2f8982bb07d724217a32175eb465561995b33a71941011584a"
 
 [[files]]
 file = "config/everycomp-hazardous.toml"
@@ -1702,7 +1714,7 @@ hash = "9b9525f6baadc8312819ae21ad8688b20fb887e0e2bec4bceece4cbb296196b8"
 
 [[files]]
 file = "config/fml.toml"
-hash = "cc59fb1039726fda3ab1eb69b06d9b9aebb7496604ea579cfb735bc5377e7825"
+hash = "07c546de707ca14a8e3e0f3ae2de289ba0e52f486af6f627d098ceb044b72173"
 
 [[files]]
 file = "config/fzzy_config/keybinds.toml"
@@ -1730,19 +1742,23 @@ hash = "8a29fd7537bbc20e2b9fae3da4e23b23a50f33aabfbefe934ffa50d83643c62c"
 
 [[files]]
 file = "config/guardvillagers-common.toml"
-hash = "53e4eb8d95f37fd088f30ba9c506349e6657b46ba6f81a48d478b3232c988d00"
+hash = "faf1300635740baa683d4fa7f4a5fc9a5a300aaf8dd972e067e391cd31e17748"
 
 [[files]]
 file = "config/guardvillagers-startup.toml"
 hash = "02941cb74d4016b874dc5a907fd26a8c3053387ad070c2eadeaa33e45926a1bb"
 
 [[files]]
+file = "config/handson_delight.properties"
+hash = "64e58f9079fb498dd605740f998902131ce283324af474611d3b777409c6ff98"
+
+[[files]]
 file = "config/heracles/group_settings.json"
-hash = "2718f61d4aee1074fecebcf747a57dfadf809ca6cecbd364809d6adbaf8490cb"
+hash = "4676ea1578d4ce6b2b58e6870eef1589f4d331892baff25ca156efdf15d13974"
 
 [[files]]
 file = "config/heracles/groups.txt"
-hash = "8ba804dacb7d96baa750cb9a58a6f61c0520c8bb74fecbf71d8c1871c14f5b49"
+hash = "b56775cc097635a1847774030e55198e7981dece4e13c1ed0c5fc51f38c5afcd"
 
 [[files]]
 file = "config/heracles/quests/adventure/artifacts_amateur_archaeologist.json"
@@ -3833,6 +3849,50 @@ file = "config/heracles/quests/create/onk_tesla_coil.json"
 hash = "6857ee2d2c797f20b0edb9f6843e7eb17566af626086e763dea843e5ddae2896"
 
 [[files]]
+file = "config/heracles/quests/dinosaurs/onk_dino_amber.json"
+hash = "5b2653d81f4f4daf51b35678074ad51d070e33eaec9257624ee7b21ed5e50213"
+
+[[files]]
+file = "config/heracles/quests/dinosaurs/onk_dino_archie.json"
+hash = "7583a2cffed5edf7799dd8b1217d887daf16dc806774868c08a53d5e08b72231"
+
+[[files]]
+file = "config/heracles/quests/dinosaurs/onk_dino_armor.json"
+hash = "eded31e6a68f6b352ece43dd76ad2225c16eca5688456fc2e4a39556a63d6e70"
+
+[[files]]
+file = "config/heracles/quests/dinosaurs/onk_dino_chorusoatl.json"
+hash = "e33234fec0286c4c0569f6742494672b87409f89f296030022aa1cf27982eca9"
+
+[[files]]
+file = "config/heracles/quests/dinosaurs/onk_dino_coralosaur.json"
+hash = "a8a1df3ab191c67e12f86ab4d617b8b22227646e5d5716f15d22e90f0213812d"
+
+[[files]]
+file = "config/heracles/quests/dinosaurs/onk_dino_lushsaur.json"
+hash = "7f412d009c2cedd8658872052dca5fcbbb8a71c65b2f91ad4a1c1e450b7a39cd"
+
+[[files]]
+file = "config/heracles/quests/dinosaurs/onk_dino_obsidiceratops.json"
+hash = "90eb126be331bb559fac4209a33e686bb88441b7c7de4b853ec1e17098005024"
+
+[[files]]
+file = "config/heracles/quests/dinosaurs/onk_dino_sculkraptor.json"
+hash = "58d0763312a8668576fd7e0e27116e94c5c8a2efdcbd568abcbd1cf473108046"
+
+[[files]]
+file = "config/heracles/quests/dinosaurs/onk_dino_start.json"
+hash = "cac60cfd11d2c4a703e0730f91097b99d88f6c094991043fdd0685ed499e8bae"
+
+[[files]]
+file = "config/heracles/quests/dinosaurs/onk_dino_therimoss.json"
+hash = "8197c75e29e1bd2a53ed7bbe17ae9335db2bd9cc929774f226b547dd5f3a650e"
+
+[[files]]
+file = "config/heracles/quests/dinosaurs/onk_dino_weapons.json"
+hash = "27df4ce35a4853c2c55b8b7fa71956b7b87329439f9f286c9fa9c84d68112213"
+
+[[files]]
 file = "config/heracles/quests/fishing/hybrid_aquatic_argonaut.json"
 hash = "2acf1d48f015642a3c8215810dfbe43a89e855082c72cb39cea0ef5ac3e741e0"
 
@@ -5867,7 +5927,7 @@ hash = "3741bb54a4535fb5a00fb0ee1f4386f3dd17834aebdf9e89c21fcd3307109709"
 
 [[files]]
 file = "config/jade/jade.json"
-hash = "f9f68a1557cdfab8394d2f4b54a2756d96451dcdddea4f5e04cb912b516ffa05"
+hash = "1b9faa0637ce35640b258cb9a6ede6d7fbe23f3138e1f3e04167caef4f204ecc"
 
 [[files]]
 file = "config/jade/plugins.json"
@@ -5899,7 +5959,7 @@ hash = "2e5119684366f75bc8a6df871381c6094a812cadd0d5ed0547405b5f1353f9e1"
 
 [[files]]
 file = "config/jei/client/ingredient-list-mod-sort-order.ini"
-hash = "fdb33628032979c911aa916df9199590593825af0bcee1b4125c20b4d4ec885f"
+hash = "6e3b7dd6f336b71fd1822a6d7b6a116af79863488d8604001aaa1ae53e842118"
 
 [[files]]
 file = "config/jei/client/ingredient-list-type-sort-order.ini"
@@ -5907,7 +5967,7 @@ hash = "aaedaa69261189fe705dbaf3c137be4c3e5228361f5d5fb3d90f51cebce1f117"
 
 [[files]]
 file = "config/jei/client/recipe-category-sort-order.ini"
-hash = "31732f1d4a2d5ee57f5e1d68c44b18cafa76c9913bf7803dde37dbe5c0db203b"
+hash = "0339e72191093f13a103e3957b97e84477560af7b0089243729a9cb16f095c7d"
 
 [[files]]
 file = "config/jei/server/world/default/jei-server.ini"
@@ -6075,7 +6135,7 @@ hash = "b09968ed6cae2e187b25b0b0f192b2dfa33ae089b7bdea76b7c9103054d40f5b"
 
 [[files]]
 file = "config/onnika_tuneup-common.toml"
-hash = "a6e86777feaa2985f655d2df7c3b175676dc12061bbd9cf63d95ddaf9e014981"
+hash = "1c55277019f034041d39e88777dbf7ddf404aad406f6cce4de909940bd6df874"
 
 [[files]]
 file = "config/onnika_tuneup-keys.txt"
@@ -6347,7 +6407,7 @@ hash = "2d67b7f4db0dd16c2f6f7399f4a8d375444bb82ae0406da710ac04bba35ec251"
 
 [[files]]
 file = "config/sound_physics_aeronautics/soundphysics.properties"
-hash = "7bc290bc37a0b53d705accd699891622bd19e16de9013974b4ab15af34cde6fc"
+hash = "b88e0f0367bf1fc6ee4718da37a636d62fd186447bd4aefa1f7be79d926c7697"
 
 [[files]]
 file = "config/sounds/chat.json"
@@ -6807,6 +6867,11 @@ hash = "a29918d79206bede1da7397d79eef54323fd73efb8d4f7a828143ecc816e9ef3"
 metafile = true
 
 [[files]]
+file = "mods/astemirlib-re-1-21-1-forge-1-5-3-snapshot.pw.toml"
+hash = "a7aee2f70e865936f61adf1310dfa1f655078baacd68eb27ea52b5b2d1f3fff2"
+metafile = true
+
+[[files]]
 file = "mods/async-locator-refined-neoforge-1-21-1-1-6-0.pw.toml"
 hash = "01ecc8b95d6abf55a8980557f88475192dfb83866ff2559e36f049ba2022ecd1"
 metafile = true
@@ -6882,8 +6947,8 @@ hash = "6ebc30318aa89cae61aaf383435d9f17ae7376db8b0df345cd913e1f9c8b8f18"
 metafile = true
 
 [[files]]
-file = "mods/blueprint-1-21-1-8-2-4.pw.toml"
-hash = "3359a4a39495c0648f9c9b0fc6cbad831237d9bcc96ab5ad79f9e4de26f6386a"
+file = "mods/blueprint-1-21-1-8-2-5.pw.toml"
+hash = "129d84e68a83c7aa040facf09dbfdec2eda8efa8542d645e1730f087c22713b6"
 metafile = true
 
 [[files]]
@@ -6917,8 +6982,8 @@ hash = "d96dcd4f7b99cedde5e73c39c829e9a2234f8bf0d9bd6d44c5045091ef8b0f39"
 metafile = true
 
 [[files]]
-file = "mods/caverns-and-chasms-1-21-1-3-0-1.pw.toml"
-hash = "cd4300e01bac0aad1299dd45b77cc063a73aee18dbf85a73ffe580a8148c5f9e"
+file = "mods/caverns-and-chasms-1-21-1-3-1-0.pw.toml"
+hash = "876a6ede08da928ccef3bcb0312c91815b93dcb59d77fc2222a625bfb76efd76"
 metafile = true
 
 [[files]]
@@ -7121,8 +7186,8 @@ hash = "669f6a5a093487b42ad95c7f3b37dd0edfd9df129382ce126c8d864064c89ffd"
 metafile = true
 
 [[files]]
-file = "mods/dhturbo-neoforge-1-21-1-1-6-5.pw.toml"
-hash = "43fd783bb044921667089732fe9a98d0c0d4d721245fb576234fc649f8a62960"
+file = "mods/dhturbo-neoforge-1-21-1-1-6-6.pw.toml"
+hash = "a825b2e3e1e51f5143eeafc2f124993c690abb699f2128319055a7976ddb3ad3"
 metafile = true
 
 [[files]]
@@ -7161,6 +7226,11 @@ hash = "ac79e49e1fdbeb1afe749048d794c172d5a959bef3a9bcf34bb5af8b112b07be"
 metafile = true
 
 [[files]]
+file = "mods/ec-ad-neoforge-1-21-1-1-0-9.pw.toml"
+hash = "a6ccafff3502cbb205e50f3a9656d3b01c62427b77e47c9f536e7be7f382681b"
+metafile = true
+
+[[files]]
 file = "mods/elysiumapi-1-21-1-2-0-1.pw.toml"
 hash = "0537f5bce4fb45c026320b4b900fd88c61f3f5bd0a49d133a49dd4221e77e9ec"
 metafile = true
@@ -7191,8 +7261,8 @@ hash = "bdcacde51356a37ba376c096c1c0ea4dfbb32d9c35a1c76c2b5f840e2d90cf3b"
 metafile = true
 
 [[files]]
-file = "mods/entity-texture-features-7-2-9-1-21-neoforge.pw.toml"
-hash = "f06f87513bf105e6855daa17dcee6f53035a4a0702b6e3b6529d53e67cb15fd8"
+file = "mods/entity-texture-features-7-2-10-1-21-neoforge.pw.toml"
+hash = "dae82131dc3c5c230a9aed911a5f5ffda169ca56620e3b69735995555e238f69"
 metafile = true
 
 [[files]]
@@ -7316,8 +7386,8 @@ hash = "73791afef06fba930657f8ae030b7afb2db349d788466ef9562035dc69732dab"
 metafile = true
 
 [[files]]
-file = "mods/guardvillagers-2-4-13-1-21-1.pw.toml"
-hash = "a9dad9d390231717c6d9cc7da3dcbdf6c3118bda34eec6f18c95a2eb52c13068"
+file = "mods/guardvillagers-2-4-14-1-21-1.pw.toml"
+hash = "13e0468212af8bef99e16992a740acd458045ca8c05ff330cf98beb1539beab1"
 metafile = true
 
 [[files]]
@@ -7662,7 +7732,7 @@ metafile = true
 
 [[files]]
 file = "mods/onnika_tuneup-0.1.0.jar"
-hash = "a5e50fe7ca4e21c7ba67cce0dbc8e9d3bb266d19c5398addda5987abe481fb45"
+hash = "d27c7d63723b6ac05c898d90675eac6d965af3d41fe571e3a530b8d2526d298a"
 
 [[files]]
 file = "mods/overflowingbars-v21-1-1-1-21-1-neoforge.pw.toml"
@@ -7935,8 +8005,8 @@ hash = "a875c5dc8e31c4f7fefeb2d20026b2a8c9a3a2214feae0b49c18eccc26f2c8d5"
 metafile = true
 
 [[files]]
-file = "mods/sound-physics-aeronautics-2-0-1.pw.toml"
-hash = "267e4f5452c608ef196ad75c68b20a168bdff7b13c5050399f5411ae2ecd8838"
+file = "mods/sound-physics-aeronautics-2-0-2.pw.toml"
+hash = "17f2a4d6c3d00652e960fa597fa553fddffad0717f66ceafc79ada1be9065f09"
 metafile = true
 
 [[files]]
@@ -7965,8 +8035,8 @@ hash = "7f3fb629ea69833a49faae75927fff58434c9776a581ecd3acfa93990c76f0eb"
 metafile = true
 
 [[files]]
-file = "mods/starcatcher-5-1-neoforge-1-21-1.pw.toml"
-hash = "775bbeba6c2faa4cbf3ee0db7284906072dd89ad8885b895cc0995a4def531fe"
+file = "mods/starcatcher-5-4-neoforge-1-21-1.pw.toml"
+hash = "9bea898153cbe47b704993899422ed400cb83dc5dbfcb904592fcdf277f324c6"
 metafile = true
 
 [[files]]
@@ -8050,8 +8120,8 @@ hash = "798c9861f7353cadbd0b7867a02a4982df45f0908f49e29d413747267e85e2a2"
 metafile = true
 
 [[files]]
-file = "mods/travelersbackpack-neoforge-1-21-1-10-1-42.pw.toml"
-hash = "ffc5e2886589040a19390c38371fb77e96ef0d7c3ccdebfbfb80643eeb2154bb"
+file = "mods/travelersbackpack-neoforge-1-21-1-10-1-43.pw.toml"
+hash = "0779c2e8d58f3c13f596d12ed5d5b14be44cbe2a1f2716842016493fe301f471"
 metafile = true
 
 [[files]]
@@ -8304,6 +8374,10 @@ file = "moonlight-global-datapacks/onnika_fixes/data/artifacts/worldgen/placed_f
 hash = "ac851092f1ed786b166cb5f0a7fc1cd68dfb53a071557986dee1aabbaf53390b"
 
 [[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/blueprint/tags/trim_material/generates_overrides.json"
+hash = "7b2fcca30e4f38e037f7ebe7d3ff1d573ace3556c2a88df9b5b1e57f850fce3e"
+
+[[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/c/tags/item/drinks/milk.json"
 hash = "a0e49b57d49edf0426f5b739d64fe82b3c2354acb109f397ba730ce04ddf1eae"
 
@@ -8337,7 +8411,7 @@ hash = "51961fcb50588009eb0ff421f4f427873c038d2b4324d8ae33a93a25c17a7510"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/c/tags/item/hidden_from_recipe_viewers.json"
-hash = "1669397b31d725d4100855958ba3900612887a381bab5288091a6ddafe71fdc4"
+hash = "0ed5cba3d66515235cb3131544f7851e00276690adcf7b11b70f0cbf3a265b69"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/cataclysm/loot_table/archeology/cursed_pyramid.json"
@@ -8476,6 +8550,22 @@ file = "moonlight-global-datapacks/onnika_fixes/data/create_connected/loot_table
 hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
 
 [[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/ec_ad/tags/block/obsidiceratops_valid_spawn.json"
+hash = "2cd79b8fa9c3a4213c8f77fb3913679cd691e05b40548c23d31537d8566639a7"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/ec_ad/tags/worldgen/biome/spawns_coralosaurs.json"
+hash = "5e64a05bea59e5214b36c1803b5bf4473f31cf425d5e59afeaa6ec276e91bdc9"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/ec_ad/tags/worldgen/biome/spawns_lushsaurs.json"
+hash = "eb5a14dd7cab271ed99c8e09ced4d9090d2ff774e46bd157cd4f59b727677ecd"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/farmersdelight/tags/item/meals.json"
+hash = "03741e8ffbf03ac7b9d7785305d2fbf147f7f97c9c0149d1e47f151fe0a4a5ec"
+
+[[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/hollowmarch/loot_modifiers/dubious_luck_chaos.json"
 hash = "77494649e95bce5f29789ab535ffa9f3796a1f10f3dc4c369ac5a94fc57f9de2"
 
@@ -8530,6 +8620,14 @@ hash = "54cb7df3ab5c1023e0815c032bbbbbd2317ac855c7c3a5fad037f8143829b710"
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/hollowmarch/loot_table/entities/reaver.json"
 hash = "9c38d4dde6236ba5b45162d536bff1716d4ec7e28e4ec4594e8979c3d3762139"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/idas/integrated_structure_spawners/archmages_tower.json"
+hash = "ad8720d9c7437aa5cb7f0c9349c266e073ac15f4127f4d37b50b0478bbb6abfa"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/idas/integrated_structure_spawners/dread_citadel.json"
+hash = "bde3c7306646d2e191c25c33454b7dd0918e5e4a144bc2653a92fd2de0546639"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/idas/loot_table/chests/archmages_tower/archmages_tower.json"
@@ -8944,6 +9042,10 @@ file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_decrees
 hash = "875ee4850c1dd87d39db918bbdf918565aa3d45db6159cfed49e45396d87f7c4"
 
 [[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_decrees/onnika/tracker.json"
+hash = "db8da751c25c25fcdc8413501050f141f08ab6aae1a3e279f6e96bb9ae25c632"
+
+[[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_decrees/onnika/warden.json"
 hash = "6eb0f33a721817ad616ebfeb4ee4ac9300377643c5a750fddf7ae659b404ff84"
 
@@ -8988,6 +9090,14 @@ file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_pools/o
 hash = "c63b4b011094296778d6f2cb986d2d5519b661b7468a27211103e1e0a45030cf"
 
 [[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_pools/onnika/onnika_tracker_objs.json"
+hash = "dc615e494cde9e753891397c5176c316ca858f276f00d2322d40dbbdc1eda47f"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_pools/onnika/onnika_tracker_rews.json"
+hash = "db85f516bcc1cc8cd1e8aacae8914cd0a3ea87c6726e7b8d189d9bb12e900be3"
+
+[[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_pools/onnika/onnika_warden_objs.json"
 hash = "40105dfebf8eeeb42d638866627b39661df7a087e258d5f6cb5170671b26c820"
 
@@ -9021,7 +9131,7 @@ hash = "01f52c7e93756df1bf05e198cc786ad94a9f4116a736502687117f60d8c093db"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/goblin_trades/goblin_trader/rare.json"
-hash = "43d66a7ab89e4cc1a7744f9e75af0aa2448942cfae2290d4525918930d5ab07a"
+hash = "140a5397be983fae541a7e42c38f91108dd7a757697b352418cad19d399d7898"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/goblin_trades/goblin_trader/uncommon.json"
@@ -9089,7 +9199,7 @@ hash = "25c295b4325251f4f7aaf0c805edca0076541c01d6bcbd8a4d5f31d51cf0b012"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/loot_table/chests/airship_parts_early.json"
-hash = "0c5e39501f7b6b78b0cc4d0eda8b42bdcd7995c5ae8b970d3b3eb3f39df91272"
+hash = "02904d6c68db00b38923de984025632ba505da4c25f423ad32078d31fa8c3d38"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/loot_table/chests/airship_parts_late.json"
@@ -9097,7 +9207,7 @@ hash = "a5427fe58106f1294511a8afcbe6331d0bab804cc01d1777fcd634835a4eaf4b"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/loot_table/chests/travel_supplies.json"
-hash = "c285839178ce0ca65b1725fc849a71ed282c0c97e9993a7aea0dbc30b0edfffd"
+hash = "5e6b6d003fbe16a7dfb1bf0bced550380836e8d51c2dd32112342d6f8ef59fcd"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/loot_table/quest/adventure_huge.json"
@@ -9178,6 +9288,22 @@ hash = "59eae4d3d6dbd12af498fbf885f5810d6007fd38729809c69ad6e5113d8e5f85"
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/loot_table/quest/create_small.json"
 hash = "dd8d299ca5e503d3c15458efe068a8a044219bee52363561cfd6f9d668a8a57c"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/loot_table/quest/dinosaurs_huge.json"
+hash = "f6d0923bc0d13a35709ea9c243ec9d3c91c89101e5942500890c4dd1d1dc8430"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/loot_table/quest/dinosaurs_large.json"
+hash = "a4f3a6ca7f88879c0c881a3fe017954443936623c0dd54068a26b1aedcfccc1f"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/loot_table/quest/dinosaurs_medium.json"
+hash = "c0e6f922a4f9a0d3041a4c5fd9f55cb17b8c7b01e7e338b467e857261f2ae687"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/loot_table/quest/dinosaurs_small.json"
+hash = "151b45dd9470a6ac9e6e3ccb1aa2a16bea292bbda5826e69b5748f6dffdb2081"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/loot_table/quest/fishing_huge.json"
@@ -9370,6 +9496,30 @@ hash = "655271ac7b4346637a411289c907d5430ed12d606179d6c021c85c1f07e2fcb9"
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/loot_table/quest/twilightforest_small.json"
 hash = "6d0b77f1aba858445d2f6c527a5d7a7021f7de3c949099ec7d4129615977e533"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/neoforge/biome_modifier/ec_ad/lushsaur_spawns.json"
+hash = "b716a6683481bb39a89c8e8a80a1ee546df285f8e353f73ae8bd56eadbec9e67"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/neoforge/biome_modifier/ec_ad/obsidiceratops_spawn_costs.json"
+hash = "ae573541a627dea4533612c598c250986862b08b987244bda5ddce50a696c15a"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/neoforge/biome_modifier/ec_ad/obsidiceratops_spawns.json"
+hash = "409934bab319ef76707b1ade15fd281dabad0c79e4726549e43bf8414398d3b8"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/neoforge/biome_modifier/ec_ad/therimoss_spawns.json"
+hash = "5737282913b240560f05be7ad83d22c2573492407decc587414707bffe5923cf"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/conversion/starcatcher_gold_hook_from_gold_hook_head.json"
+hash = "6ad5505abac94a62e9a0d61f1107cffac219b61b86cfef62bed316a0c9d9c1c6"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/conversion/starcatcher_hook_from_iron_hook_head.json"
+hash = "344aff1bb2850bfcf2a864b35fb33dd028123df0c1b897c6310a3bb3683f543d"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/create_compat/silver_ingot_from_crushed_blasting.json"
@@ -9580,8 +9730,12 @@ file = "moonlight-global-datapacks/onnika_fixes/data/relics/loot_modifiers/relic
 hash = "fdff033cccf4f4c564f32ca5b207ae836fa7c9bab6d87d5060c38529db9403a0"
 
 [[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/sable/physics_block_properties/float.json"
+hash = "76a71b7dc1da28edb7d75850b3d9d53e2a3594c181c427c5a575c8a358c3d662"
+
+[[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/sable/tags/block/bouncy.json"
-hash = "a13b36b52a06dcfda7d21b8a49f0072e6aa2d03ffdd01b617e21bad76b836de2"
+hash = "3bb43529972b8ff814aed1d048191cb76993b6fab34d31da23c63735798bd847"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/sereneseasons/tags/block/autumn_crops.json"
@@ -9616,8 +9770,44 @@ file = "moonlight-global-datapacks/onnika_fixes/data/sereneseasons/tags/item/win
 hash = "429058ab63ae0ba0c6367919489ce69d5b10fadb389e9b0216f6565228f679fa"
 
 [[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/slimpatch/curios/entities/villagers.json"
+hash = "6ff980b86cc4877e6cbefcb31b0d7a92e01085ae482a2f36f9de0fa29691bbba"
+
+[[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/terralith/loot_table/village/desert/leatherworker.json"
 hash = "ad342d7cc5653cf6d911026c441464f4a7a78b3170225724a72b614802495e72"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/toms_storage/recipe/crafting_terminal.json"
+hash = "906a5d00630162d5b6bc69d26e3a9aff6aa42216f9c502ba6b275635356bfe97"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/toms_storage/recipe/inventory_cable.json"
+hash = "0def28aa90b3a845fdfc76f491e70f928dff27270bbdea494ec24a1dba7a7864"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/toms_storage/recipe/inventory_cable_connector.json"
+hash = "c7e71680a8a25fb33052528764ebd8b5a56113d7c05b5d2dd7a620f091bfaa25"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/toms_storage/recipe/inventory_connector.json"
+hash = "1c4d38a817cf8b69045ec0e52655b25df8cd896df0b5c30e238b591737d5598e"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/toms_storage/recipe/inventory_interface.json"
+hash = "f4371494aa5ea5c707f52c65b9775e4af5b5b82d337cff053e97085725ac333c"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/toms_storage/recipe/level_emitter.json"
+hash = "7cd2b66a1437a97ea8280807338b1f29e58e4f4168f86f1b322dcc6a935faf28"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/toms_storage/recipe/storage_terminal.json"
+hash = "05771feb17dfb4824ee5941991fdafce59f16a67d9fab9d92835de71fb838ea9"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/toms_storage/recipe/wireless_terminal.json"
+hash = "d62d74c542ffdbacfc40f8d2cb55414f4e30e0556e114b085122fe90aa7c128c"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/unusualend/loot_table/blocks/celestial_fluid.json"
@@ -9684,8 +9874,40 @@ file = "moonlight-global-datapacks/onnika_fixes/data/unusualend/recipe/warped_st
 hash = "7835d712b1d55988082689552ad3654e21a55d4523b5c871a419091d6b331988"
 
 [[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/yo_hooks/recipe/gold_grappling_hook.json"
+hash = "2f5acf547c7c9427f5810c0efc4880eb654fab5cee968510caa8e4ed2f464e40"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/yo_hooks/recipe/gold_hook_head.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/yo_hooks/recipe/gold_nugget_from_blasting.json"
+hash = "8b298cd616f28a3d81f32879f8d7d43dd4926fd664bd516b315e2c95e39cb6b5"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/yo_hooks/recipe/gold_nugget_from_smelting.json"
+hash = "ce4c76119a43a2d3b118ea1b5d6df2d49562ba40959f7231fb1b53207626fa2c"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/yo_hooks/recipe/iron_grappling_hook.json"
+hash = "16185db6be3d408ae5781a51de378f95bdefe61e95938df231a4db967478d5e8"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/yo_hooks/recipe/iron_hook_head.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/yo_hooks/recipe/iron_nugget_from_blasting.json"
+hash = "78c6a9383b00a61426e7296649b413d9a98efc4b0dcb91b4679376ab7fa954d4"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/yo_hooks/recipe/iron_nugget_from_smelting.json"
+hash = "d6bc014031e7a167e97a890a145c9f23fa286a09bf89c856aeb2a59e54cffa90"
+
+[[files]]
 file = "moonlight-global-datapacks/onnika_fixes/pack.mcmeta"
-hash = "b14a5665742a88b3bc1706dd70476b055d4f57973063c5e170024dd4a72ba09a"
+hash = "5c2c9c35eaebfa75c95ad0d28d840afe5d812e1b2b8d256f1945e107524956d4"
 
 [[files]]
 file = "options.txt"

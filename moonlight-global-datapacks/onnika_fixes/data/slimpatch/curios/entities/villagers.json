@@ -1,0 +1,17 @@
+{
+  "entities": [
+    "slimpatch:male_villager",
+    "slimpatch:female_villager"
+  ],
+  "slots": [
+    "head",
+    "necklace",
+    "back",
+    "body",
+    "belt",
+    "bracelet",
+    "hands",
+    "ring",
+    "charm"
+  ]
+}

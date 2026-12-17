@@ -1,0 +1,16 @@
+{
+  "linkedProfessions": [
+    "leatherworker"
+  ],
+  "objectives": [
+    "onnika_tracker_objs",
+    "_all_objs"
+  ],
+  "rewards": [
+    "onnika_tracker_rews",
+    "_all_rews"
+  ],
+  "requires": [
+    "ec_ad"
+  ]
+}

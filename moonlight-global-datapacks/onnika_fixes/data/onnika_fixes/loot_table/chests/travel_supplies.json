@@ -47,6 +47,16 @@
           "type": "minecraft:item",
           "name": "waystones:attuned_shard",
           "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "vc_gliders:paraglider_wood",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "yo_hooks:iron_grappling_hook",
+          "weight": 2
         }
       ]
     }

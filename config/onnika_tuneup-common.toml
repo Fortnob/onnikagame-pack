@@ -182,3 +182,26 @@
 	gliderNoLightning = true
 	#Every glider flies in the Nether instead of burning through half its durability every two seconds. Without the Nether Upgrade it wears faster there; with it, at the Overworld rate.
 	glidersInNether = true
+	#Sable: Sure Footing gave an item dropped on a ship the speed of the deck, worked out from the wrong place, so
+	#on a ship that was turning even slightly the item shot off at hundreds of blocks a tick and was gone. With this
+	#on it gets the deck's real speed and lands where it was dropped.
+	fixDroppedItemSpeed = true
+	#Sable Pathfinder failed on some of the searches villagers make for a bed or a job site near a ship, which froze
+	#each villager with an error in chat when a village airship was assembled. With this on those searches work.
+	fixVillagerShipSearch = true
+	#When the game hangs for a moment while you stand on a moving ship, the ship's whole movement arrives in one tick
+	#and Sable kept it as your speed, sending you hundreds of blocks into the sky. With this on you still follow the
+	#deck, without the speed.
+	capCarriedSpeed = true
+	#Assembling a ship left the saved data of some blocks, throttle levers among them, behind in the ground, and the
+	#game logged a failed block entity error each time that chunk loaded. With this on it is cleared.
+	clearMovedBlockData = true
+	#A chunk holding block data that can no longer be loaded is saved again without it, so the same error is not
+	#logged on every later load.
+	dropLeftoverBlockData = true
+	#A block update in ship space with no ship chunk behind it is skipped instead of ending the click that caused it
+	#with an error.
+	skipMissingShipChunks = true
+	#A visiting player sometimes only got the world's Xaero map id after dying, so their map opened on a different,
+	#empty copy at each login. With this on the id is sent again a few seconds after they join.
+	resendMapId = true

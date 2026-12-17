@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PCP",
+    "cGg",
+    "PCP"
+  ],
+  "key": {
+    "P": {
+      "item": "create:andesite_alloy"
+    },
+    "c": {
+      "item": "create:andesite_casing"
+    },
+    "C": {
+      "item": "minecraft:comparator"
+    },
+    "G": {
+      "tag": "c:dusts/glowstone"
+    },
+    "g": {
+      "tag": "c:glass_blocks/colorless"
+    }
+  },
+  "result": {
+    "id": "toms_storage:storage_terminal"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "ec_ad:chorusoatl_egg"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Chorusoatl\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Chorusoatls fly in flocks over the outer End islands. The flock defends itself together, so a fight with one is a fight with all of them.</p>",
+      "<p>Hold a Chorus Fruit as you walk up to one and it will stay put instead of flying off. Without one it warns you once and then attacks. Feed it the fruit away from its flock. Some refuse, screech and fly away, so bring plenty.</p>",
+      "<p>Saddle a tame one and you can fly.</p>"
+    ],
+    "groups": {
+      "Dinosaurs": {
+        "position": [
+          -240,
+          -292
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_dino_obsidiceratops"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "ec_ad:tame_chorusoatl"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 120
+    },
+    "reward2": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:saddle",
+        "count": 1
+      }
+    },
+    "bag": {
+      "type": "heracles:loottable",
+      "title": "Big dinosaur supplies",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "ec_ad:amber"
+        }
+      },
+      "loot_table": "onnika_fixes:quest/dinosaurs_large"
+    }
+  }
+}

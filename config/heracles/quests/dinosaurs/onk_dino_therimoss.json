@@ -1,0 +1,70 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "ec_ad:therimoss_egg"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Therimoss\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>The Therimoss is a huge, calm plant eater that wanders the jungle. It ignores you unless you offer it something big: a food pyramid 4 by 4 at the base, 20 blocks in all, made of melons, pumpkins, cakes, bamboo blocks, azalea leaves or mushroom blocks.</p>",
+      "<p>Once it starts eating, feed it bamboo until it accepts you. It can take a few tries. A tame one can be saddled and ridden, climbs trees and leaps into the canopy.</p>",
+      "<p>It does not like people cutting down its trees.</p>"
+    ],
+    "groups": {
+      "Dinosaurs": {
+        "position": [
+          -304,
+          -292
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_dino_amber"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "ec_ad:tame_therimoss"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 80
+    },
+    "reward2": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:saddle",
+        "count": 1
+      }
+    },
+    "bag": {
+      "type": "heracles:loottable",
+      "title": "Dinosaur supplies",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "ec_ad:amber"
+        }
+      },
+      "loot_table": "onnika_fixes:quest/dinosaurs_medium"
+    }
+  }
+}

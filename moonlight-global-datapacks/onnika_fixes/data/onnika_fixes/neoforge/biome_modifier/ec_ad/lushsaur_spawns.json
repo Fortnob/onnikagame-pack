@@ -1,0 +1,16 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#ec_ad:spawns_lushsaurs",
+  "spawners": {
+    "type": "ec_ad:lushsaur",
+    "weight": 5,
+    "minCount": 1,
+    "maxCount": 1
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ec_ad"
+    }
+  ]
+}

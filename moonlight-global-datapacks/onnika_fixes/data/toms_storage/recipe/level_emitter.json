@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " t ",
+    "PcP",
+    " H "
+  ],
+  "key": {
+    "P": {
+      "item": "create:andesite_alloy"
+    },
+    "c": {
+      "item": "toms_storage:inventory_cable"
+    },
+    "H": {
+      "item": "minecraft:comparator"
+    },
+    "t": {
+      "item": "minecraft:redstone_torch"
+    }
+  },
+  "result": {
+    "id": "toms_storage:level_emitter"
+  }
+}

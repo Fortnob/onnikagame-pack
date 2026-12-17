@@ -1,0 +1,65 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "ec_ad:guidebook"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Dinosaurs\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Six kinds of dinosaur live in the world, each in its own place: the Therimoss in jungles, the Lushsaur in lush caves, the Coralosaur under warm oceans, Sculkraptors in the Deep Dark, the Obsidiceratops in crimson forests and soul sand valleys, and the Chorusoatl on the outer End islands.</p>",
+      "<p>Archie's Guidebook covers each one: how to tame it, what it drops and what you can make from it. Craft one from a book, a cobblestone and some kelp.</p>",
+      "<p>A leatherworker brings dinosaur tracking work to village bounty boards.</p>"
+    ],
+    "groups": {
+      "Dinosaurs": {
+        "position": [
+          -368,
+          -292
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [],
+  "tasks": {
+    "task1": {
+      "type": "heracles:check"
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 10
+    },
+    "reward2": {
+      "type": "heracles:item",
+      "item": {
+        "id": "ec_ad:guidebook",
+        "count": 1
+      }
+    },
+    "bag": {
+      "type": "heracles:loottable",
+      "title": "Dinosaur supplies",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "ec_ad:amber"
+        }
+      },
+      "loot_table": "onnika_fixes:quest/dinosaurs_small"
+    }
+  }
+}

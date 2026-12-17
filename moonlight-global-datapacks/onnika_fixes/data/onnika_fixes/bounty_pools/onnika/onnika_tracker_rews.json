@@ -1,0 +1,127 @@
+{
+  "requires": [
+    "ec_ad"
+  ],
+  "content": {
+    "amber": {
+      "type": "item",
+      "content": "ec_ad:amber",
+      "amount": {
+        "min": 2,
+        "max": 8
+      },
+      "unitWorth": 450,
+      "rarity": "COMMON"
+    },
+    "coral_stew": {
+      "type": "item",
+      "content": "ec_ad:coral_stew",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 350,
+      "rarity": "COMMON"
+    },
+    "raw_amber": {
+      "type": "item",
+      "content": "ec_ad:raw_amber_block",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 1800,
+      "rarity": "UNCOMMON"
+    },
+    "raptor_talon": {
+      "type": "item",
+      "content": "ec_ad:raptor_talon",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 1300,
+      "rarity": "UNCOMMON"
+    },
+    "mossy_claw": {
+      "type": "item",
+      "content": "ec_ad:mossy_claw",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 1500,
+      "rarity": "UNCOMMON"
+    },
+    "lush_core": {
+      "type": "item",
+      "content": "ec_ad:lush_core",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 1700,
+      "rarity": "UNCOMMON"
+    },
+    "obsidian_horn": {
+      "type": "item",
+      "content": "ec_ad:obsidian_horn",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 2200,
+      "rarity": "RARE"
+    },
+    "coral_rib": {
+      "type": "item",
+      "content": "ec_ad:coral_rib",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 2200,
+      "rarity": "RARE"
+    },
+    "lush_mace": {
+      "type": "item",
+      "content": "ec_ad:lush_mace",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3000,
+      "rarity": "RARE"
+    },
+    "theri_claws": {
+      "type": "item",
+      "content": "ec_ad:theri_claw_iron",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 6000,
+      "rarity": "RARE"
+    },
+    "scorching_horn": {
+      "type": "item",
+      "content": "ec_ad:scorching_horn",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 5000,
+      "rarity": "EPIC"
+    },
+    "rib_bow": {
+      "type": "item",
+      "content": "ec_ad:rib_bow",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 8000,
+      "rarity": "EPIC"
+    }
+  }
+}

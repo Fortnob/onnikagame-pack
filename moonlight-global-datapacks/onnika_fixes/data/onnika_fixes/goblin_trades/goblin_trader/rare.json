@@ -32,6 +32,38 @@
       },
       "max_trades": 3,
       "experience": 0
+    },
+    {
+      "type": "goblintraders:basic",
+      "offer_item": {
+        "id": "vc_gliders:paraglider_wood",
+        "count": 1
+      },
+      "payment_item": {
+        "id": "minecraft:emerald",
+        "count": {
+          "min": 10,
+          "max": 14
+        }
+      },
+      "max_trades": 2,
+      "experience": 0
+    },
+    {
+      "type": "goblintraders:basic",
+      "offer_item": {
+        "id": "yo_hooks:iron_grappling_hook",
+        "count": 1
+      },
+      "payment_item": {
+        "id": "minecraft:emerald",
+        "count": {
+          "min": 10,
+          "max": 14
+        }
+      },
+      "max_trades": 2,
+      "experience": 0
     }
   ]
 }

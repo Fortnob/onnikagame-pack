@@ -34,9 +34,12 @@
     "c:buckets/honey"
   ],
   "ignored_tags": [],
-  "ignored_items": [],
+  "ignored_items": [
+    "clothesline:clothesline"
+  ],
   "ignored_recipe_types": [
-    "cucumber:shaped_tag"
+    "cucumber:shaped_tag",
+    "ec_ad:archie_trade"
   ],
   "ignored_recipe_ids": [],
   "recipe_viewer_hiding": true,

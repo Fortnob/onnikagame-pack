@@ -17,6 +17,12 @@
     "background": "",
     "backgroundOpacity": 100
   },
+  "Dinosaurs": {
+    "icon": "ec_ad:therimoss_egg",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
   "Fishing": {
     "icon": "minecraft:fishing_rod",
     "iconEnabled": true,

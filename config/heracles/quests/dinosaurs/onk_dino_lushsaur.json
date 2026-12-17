@@ -1,0 +1,70 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "ec_ad:lushsaur_egg"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Lushsaur\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Lushsaurs live in lush caves and turn invisible while they rest, so look carefully.</p>",
+      "<p>Keep offering it glow berries until it accepts you. It will not take them while it is hidden or keeping away from danger. A tame one stays visible and can be saddled, and its headbutt breaks blocks, so you can dig your own way through caves.</p>",
+      "<p>Feed it glow berries while riding for a short burst of speed.</p>"
+    ],
+    "groups": {
+      "Dinosaurs": {
+        "position": [
+          -304,
+          -260
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_dino_amber"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:advancement",
+      "advancements": [
+        "ec_ad:tame_lushsaur"
+      ]
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 80
+    },
+    "reward2": {
+      "type": "heracles:item",
+      "item": {
+        "id": "minecraft:glow_berries",
+        "count": 16
+      }
+    },
+    "bag": {
+      "type": "heracles:loottable",
+      "title": "Dinosaur supplies",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "ec_ad:amber"
+        }
+      },
+      "loot_table": "onnika_fixes:quest/dinosaurs_medium"
+    }
+  }
+}

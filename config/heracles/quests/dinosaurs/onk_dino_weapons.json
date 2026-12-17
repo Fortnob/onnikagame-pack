@@ -1,0 +1,116 @@
+{
+  "display": {
+    "icon": {
+      "type": "heracles:item",
+      "item": {
+        "id": "ec_ad:lush_mace"
+      }
+    },
+    "icon_background": "heracles:textures/gui/quest_backgrounds/default.png",
+    "title": "\"Dinosaur Weapons\"",
+    "subtitle": "\"\"",
+    "description": [
+      "<p>Every dinosaur drops its own part when beaten: Mossy Claws, Lush Cores, Coral Ribs, Raptor Talons, Obsidian Horns and Chorus Fossils. You can also shear claws off a tame Therimoss, and a young Lushsaur sheds its core when it grows up.</p>",
+      "<p>Make any one of the weapons: a Lush Mace from a Lush Core and two dripstone blocks, Theri Claws for sliding down walls, a Rib Bow that shoots straight underwater, a Chorus Scythe or a Sculk Bow.</p>"
+    ],
+    "groups": {
+      "Dinosaurs": {
+        "position": [
+          -272,
+          -260
+        ]
+      }
+    }
+  },
+  "settings": {
+    "individual_progress": false,
+    "hidden": "LOCKED",
+    "unlockNotification": false,
+    "showDependencyArrow": true,
+    "repeatable": false,
+    "autoClaimRewards": false
+  },
+  "dependencies": [
+    "onk_dino_lushsaur"
+  ],
+  "tasks": {
+    "task1": {
+      "type": "heracles:composite",
+      "amount": 1,
+      "tasks": {
+        "option1": {
+          "type": "heracles:item",
+          "item": "ec_ad:lush_mace",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "option2": {
+          "type": "heracles:item",
+          "item": "ec_ad:theri_claw_copper",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "option3": {
+          "type": "heracles:item",
+          "item": "ec_ad:theri_claw_iron",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "option4": {
+          "type": "heracles:item",
+          "item": "ec_ad:theri_claw_gold",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "option5": {
+          "type": "heracles:item",
+          "item": "ec_ad:theri_claw_diamond",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "option6": {
+          "type": "heracles:item",
+          "item": "ec_ad:theri_claw_netherite",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "option7": {
+          "type": "heracles:item",
+          "item": "ec_ad:rib_bow",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "option8": {
+          "type": "heracles:item",
+          "item": "ec_ad:chorus_scythe",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        },
+        "option9": {
+          "type": "heracles:item",
+          "item": "ec_ad:sculk_bow",
+          "amount": 1,
+          "collection": "AUTOMATIC"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "reward1": {
+      "type": "heracles:xp",
+      "xptype": "POINTS",
+      "amount": 60
+    },
+    "bag": {
+      "type": "heracles:loottable",
+      "title": "Dinosaur supplies",
+      "icon": {
+        "type": "heracles:item",
+        "item": {
+          "id": "ec_ad:amber"
+        }
+      },
+      "loot_table": "onnika_fixes:quest/dinosaurs_medium"
+    }
+  }
+}

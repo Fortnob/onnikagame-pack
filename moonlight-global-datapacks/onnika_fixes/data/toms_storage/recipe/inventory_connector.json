@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PCP",
+    "cDc",
+    "PEP"
+  ],
+  "key": {
+    "P": {
+      "item": "create:andesite_alloy"
+    },
+    "c": {
+      "tag": "c:chests"
+    },
+    "D": {
+      "item": "create:andesite_casing"
+    },
+    "C": {
+      "item": "minecraft:comparator"
+    },
+    "E": {
+      "tag": "c:ender_pearls"
+    }
+  },
+  "result": {
+    "id": "toms_storage:inventory_connector"
+  }
+}

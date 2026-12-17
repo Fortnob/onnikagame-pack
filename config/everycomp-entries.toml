@@ -34,6 +34,9 @@
 			waxed_weathered_copper_lantern = true
 			waxed_oxidized_copper_lantern = true
 
+		[types.lantern.ec_ad]
+			amber_lamp = true
+
 		[types.wood_type.aether]
 			skyroot = true
 

@@ -205,3 +205,13 @@
 	#A visiting player sometimes only got the world's Xaero map id after dying, so their map opened on a different,
 	#empty copy at each login. With this on the id is sent again a few seconds after they join.
 	resendMapId = true
+	#Right-clicking a Physics Assembler with Super Glue or Honey Glue in hand outlines the whole ship it is fixed to:
+	#everything built that touches, stopping at the ground, leaves of any kind and water. Right-clicking the assembler
+	#again glues what is outlined, at one use of glue per box. Sneaking drops the outline. Which blocks count as
+	#ground is the block tag onnika_tuneup:natural_ground.
+	glueWholeShip = true
+	#A hot air burner starts with its panel at 500 m3, and under a balloon smaller than that even the weakest signal
+	#fills the balloon, so a throttle cannot bring the ship down. With this on, a burner a player places sets its
+	#panel to the size of its balloon once it is lit, shared between the burners under it, until a player sets the
+	#panel by hand. Burners that came with a structure or were placed earlier are left as they are.
+	burnersFitBalloon = true

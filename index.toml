@@ -4826,11 +4826,11 @@ hash = "9fe3bff607dee2bd7a4fad0623e4e8395b9f2a86abe13e8ddf1fc7bef3560379"
 
 [[files]]
 file = "config/heracles/quests/skyandsteam/onk_air_assemble.json"
-hash = "e23850eeeba63840844b36fe991164f707db23fe578782377afcbd239733cfc3"
+hash = "06f7c958d49c725402a10bdab2d9597b5df5c0326da13e1a095ec259ac31dd8d"
 
 [[files]]
 file = "config/heracles/quests/skyandsteam/onk_air_burner.json"
-hash = "9ab6d3ef07ede50c12cd69288c4f4c799d0302e704e68ad9fd0b104bf2607d79"
+hash = "34b75c1d35a424e133baf09d52da6bd13330eea00f1ca2207dc0112fabbb263c"
 
 [[files]]
 file = "config/heracles/quests/skyandsteam/onk_air_engine.json"
@@ -6135,7 +6135,7 @@ hash = "37f4408aefbe826e0120b4cf1784ad549888229ab05693ec2caea560e2004476"
 
 [[files]]
 file = "config/onnika_tuneup-common.toml"
-hash = "1c55277019f034041d39e88777dbf7ddf404aad406f6cce4de909940bd6df874"
+hash = "0ef380765fa4797b105e0c932460cec63eaf1f418ec1b55daa20dacce86cd9d1"
 
 [[files]]
 file = "config/onnika_tuneup-keys.txt"
@@ -7732,7 +7732,7 @@ metafile = true
 
 [[files]]
 file = "mods/onnika_tuneup-0.1.0.jar"
-hash = "66760b66d88523ea816ef90c0889fcd109c74572660f67ccded194a8a3674aa1"
+hash = "3296215652a1113241ffd152fe4b4be7d668e2414ce122211ba985f7091af39e"
 
 [[files]]
 file = "mods/overflowingbars-v21-1-1-1-21-1-neoforge.pw.toml"
@@ -9772,6 +9772,10 @@ hash = "429058ab63ae0ba0c6367919489ce69d5b10fadb389e9b0216f6565228f679fa"
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/slimpatch/curios/entities/villagers.json"
 hash = "6ff980b86cc4877e6cbefcb31b0d7a92e01085ae482a2f36f9de0fa29691bbba"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/supplementaries/faucet_interactions/etcetera_rubber_from_logs.json"
+hash = "2696e890e9790647a1c87e0bbbb22416b52336a344620d97fffc14e618f5ea14"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/terralith/loot_table/village/desert/leatherworker.json"

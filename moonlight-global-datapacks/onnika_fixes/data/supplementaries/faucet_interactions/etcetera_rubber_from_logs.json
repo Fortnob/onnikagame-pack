@@ -1,0 +1,10 @@
+{
+  "target": {
+    "predicate_type": "minecraft:tag_match",
+    "tag": "etcetera:tap_rubber"
+  },
+  "item": {
+    "id": "minecraft:stick",
+    "count": 1
+  }
+}

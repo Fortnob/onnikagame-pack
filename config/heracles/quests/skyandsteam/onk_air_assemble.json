@@ -12,6 +12,7 @@
     "description": [
       "<p>Place the Physics Assembler on your ship. Mark everything that belongs to the ship with Super Glue or Honey Glue, then hold right-click on the assembler's lever and pull it.</p>",
       "<p>The whole thing becomes one ship and floats as long as the burner keeps the balloon full. Any Physics Assembler can take it apart again.</p>",
+      "<p>A block that was not glued stays behind in the world, and one left sitting on the deck holds the ship down. Break it and place it again on the ship: anything placed on a flying ship becomes part of it.</p>",
       "<p>Tick this once your ship is in the air.</p>"
     ],
     "groups": {

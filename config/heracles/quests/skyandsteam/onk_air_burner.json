@@ -12,6 +12,7 @@
     "description": [
       "<p>A Hot Air Burner is made from iron sheets, andesite alloy, redstone and a block of coal. Put it under the balloon's opening.</p>",
       "<p>Give it a redstone signal and it fills the balloon from the top down. The panel on its side sets the most it will put out, and a weaker signal turns it down.</p>",
+      "<p>Set the panel close to the size of the balloon's hollow, which Engineer's Goggles show when you look at the burner. Set much higher, even the weakest signal fills the balloon and a throttle cannot bring the ship down.</p>",
       "<p>Lift weakens the higher you go, so a ship settles at the height where lift and weight balance.</p>"
     ],
     "groups": {

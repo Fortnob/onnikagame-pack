@@ -4826,11 +4826,11 @@ hash = "9fe3bff607dee2bd7a4fad0623e4e8395b9f2a86abe13e8ddf1fc7bef3560379"
 
 [[files]]
 file = "config/heracles/quests/skyandsteam/onk_air_assemble.json"
-hash = "c5193d329841d5054f759a598a517a541beb3f75362042577a8b04e78775411a"
+hash = "e23850eeeba63840844b36fe991164f707db23fe578782377afcbd239733cfc3"
 
 [[files]]
 file = "config/heracles/quests/skyandsteam/onk_air_burner.json"
-hash = "4c80da0619531293cc20bed45a9aee95656eef68025e609d6f5551d0dbc9db2c"
+hash = "9ab6d3ef07ede50c12cd69288c4f4c799d0302e704e68ad9fd0b104bf2607d79"
 
 [[files]]
 file = "config/heracles/quests/skyandsteam/onk_air_engine.json"
@@ -7732,7 +7732,7 @@ metafile = true
 
 [[files]]
 file = "mods/onnika_tuneup-0.1.0.jar"
-hash = "c94d059bdecd5600352430490aa4957eea022f5a08bdb177735d730b4d404c96"
+hash = "66760b66d88523ea816ef90c0889fcd109c74572660f67ccded194a8a3674aa1"
 
 [[files]]
 file = "mods/overflowingbars-v21-1-1-1-21-1-neoforge.pw.toml"

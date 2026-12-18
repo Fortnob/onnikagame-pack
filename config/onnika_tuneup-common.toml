@@ -229,3 +229,8 @@
 	#leave that list when the world starts and tick again when they next load. A mob dropped from the list with
 	#Neruina's own clear command is set ticking again too.
 	wakeSuspendedMobs = true
+	#The sleeping bag of a worn Traveler's Backpack looked for floor at the player's spot in the world. On an airship
+	#that spot is air, because the ship's blocks are kept elsewhere, so the bag could not be laid. With this on it is
+	#laid on the ship's deck, pointing the way the player faces, and works like a bed on the ship. Sleeping in a bag on
+	#a ship leaves your spawn point where it was, as a bag on the ground does.
+	shipSleepingBags = true

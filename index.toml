@@ -6139,11 +6139,11 @@ hash = "d5f0ed8390618c769d9cb40a77df04779b7bbe636343b753c1ed6f92d325ae2b"
 
 [[files]]
 file = "config/onnika_tuneup-client.toml"
-hash = "79633c54d047ef5061219286a7456e1824a1c4a0a239c4cd2954638fa54d2c6d"
+hash = "c386447964809a3a4072a7732e727306644843df656a5a2fa53e73c297f39daa"
 
 [[files]]
 file = "config/onnika_tuneup-common.toml"
-hash = "3d7f8cd8955aba88a3aae5f4d30a8aa850665c7bc7106f22a233c6990fa141bc"
+hash = "32d85e1ce2aa36ec6877031d9741c01b70979c065204ffbb05ea1150b6a458fd"
 
 [[files]]
 file = "config/onnika_tuneup-keys.txt"
@@ -6351,7 +6351,7 @@ hash = "aaeeaedb8179a8e2404a468c0b62fee76dd5becb6c87d870f206733e20009991"
 
 [[files]]
 file = "config/simulated-server.toml"
-hash = "fbcf40465f120ceac12fdc297e8e196ca2774936406404165402d94009f0e53c"
+hash = "6a1498f9614abb2699e2b6d766759a8dca5b021e0da2145f6a6fd96c4ecaeb16"
 
 [[files]]
 file = "config/sleep_tight-client.toml"
@@ -7760,7 +7760,7 @@ metafile = true
 
 [[files]]
 file = "mods/onnika_tuneup-0.1.0.jar"
-hash = "dbafdf4ea749dd3a748f117862f8c8b1f98110996f854d99ab8c6b491231177c"
+hash = "0f3bb2e7ba311b7b9f3ff8597ed0e83b14694ec1634ab05964558b3ccce1e99d"
 
 [[files]]
 file = "mods/overflowingbars-v21-1-1-1-21-1-neoforge.pw.toml"

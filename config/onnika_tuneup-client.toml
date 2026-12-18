@@ -34,6 +34,10 @@
 	#that (the crafting terminal of Tom's Simple Storage is 256) runs off the top and bottom. With this on, the
 	#GUI scale drops one step while such a screen is open so all of it shows, and goes back when it closes.
 	fitTallScreens = true
+	#Status effect icons on a menu screen are put to the left of the menu. The Accessories side panel and the
+	#buttons beside a Tom's Simple Storage terminal are drawn there too, and the icons landed on top of them or
+	#under them. With this on the icons line up to the left of those instead.
+	effectIconsBesidePanels = true
 
 [quests]
 	#Odyssey Quests shows a "Discover Quests!" toast after joining a world until the quest book has been

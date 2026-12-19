@@ -48,7 +48,7 @@
 		# (EXPERIMENTAL) The maximum height of tooltips.  Set to 0 for no limit.
 		# Default: 0
 		# Range: > 0
-		max_tooltip_height = 0
+		max_tooltip_height = 4000
 		# (EXPERIMENTAL) If enabled, tooltips that are larger than the maximum height specified (or the screen if not specified) will be scrollable with the mouse wheel.
 		#Allowed Values: ALWAYS, WITH_KEYBIND, NEVER
 		enable_tooltip_scrolling = "NEVER"

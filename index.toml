@@ -6015,7 +6015,7 @@ hash = "24ff0a6e8d2d18678868edbb77056c1818dc0a02990e626f0d91c6d683c5b632"
 
 [[files]]
 file = "config/legendarytooltips.toml"
-hash = "3ee86b7d3db0c11d9e4288110804777e598f49a8445fa63d7fbec00f74a0f92f"
+hash = "c585b81cf4cbdb15d57618555efd70c0a984bb16ffd237b2d2b0939bc21a7e5b"
 
 [[files]]
 file = "config/libtooltips-client.toml"
@@ -7783,7 +7783,7 @@ metafile = true
 
 [[files]]
 file = "mods/onnika_tuneup-0.1.0.jar"
-hash = "704fe015e62a9607ddfb7c17a32d6403717705c64086ceec712d53dbd1c211c4"
+hash = "6329fcc8ef6f43d71bb12b59b03c3c64ad2caac17cb40e32433ed4f9efdb794a"
 
 [[files]]
 file = "mods/overflowingbars-v21-1-1-1-21-1-neoforge.pw.toml"

@@ -8336,6 +8336,11 @@ hash = "3c5864dd28d7346193d60adad3df0d101a611667ded0340a3fe87b9d6401915c"
 metafile = true
 
 [[files]]
+file = "mods/yungsbridges-1-21-1-neoforge-5-1-1.pw.toml"
+hash = "13a0f8b10a1b6af3f7c9940188d985cc98c32564faf4d4086e5e0f279df44bc7"
+metafile = true
+
+[[files]]
 file = "mods/yungsextras-1-21-1-neoforge-5-1-1.pw.toml"
 hash = "ad820ff8a6c1a311f3f9dd5fa41611c043b0dda294eaf0f95bc95e5e3e3c34b3"
 metafile = true

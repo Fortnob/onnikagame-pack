@@ -250,3 +250,8 @@
 	# Default: 0.08
 	# Range: 0.0 ~ 0.5
 	ropeSteady = 0.08
+	#How far apart YUNG's bridges stay, in blocks: a new bridge is left out when another stands closer. Without
+	#it a long straight river can get a bridge every few chunks. 0 lets them stand as close as YUNG's Bridges likes.
+	# Default: 160
+	# Range: 0 ~ 2048
+	bridgeSpacing = 160

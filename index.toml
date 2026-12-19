@@ -206,7 +206,7 @@ hash = "0e0c64630ba49df3aa2d3b1b2213b47c1bd1d4f42ea32d038cc7d2ad5151804e"
 
 [[files]]
 file = "config/aeronauticsdiscovery-common.toml"
-hash = "fee67e7c7e87831ffc81e5689b2958fcf013d6d08cf46f949e78a90fde69bca0"
+hash = "de1e7d04aa64cfff5a9d314ee2b1c3406e2778e6c8587d98be217c3497ebecc5"
 
 [[files]]
 file = "config/aeronauticsdiscovery-server.toml"
@@ -9785,6 +9785,26 @@ hash = "f74498097708215ee46031db7467ce3abed880ed8188eff156e81993d9787e31"
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/tags/worldgen/structure/road_stops.json"
 hash = "376be1068c358a5b516147d4a8409e8593e23e0edf1ff7668c73516b4aa3b315"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/realmrpg_balloons/loot_table/chests/common_balloon.json"
+hash = "ebb95cb127886c44366667ea44ef4bf55559189b8798ca869694bf2befeb22e0"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/realmrpg_balloons/loot_table/chests/epic_balloon.json"
+hash = "9ffaff460730a64a142bae2a61f329ce6a839e32bb5207515976fd0d60dabc3e"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/realmrpg_balloons/loot_table/chests/legendary_balloon.json"
+hash = "1a8138cd93bd347cdb93329ba75b8b556c26ab16766910ed4283ae73384ca221"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/realmrpg_balloons/loot_table/chests/rare_balloon.json"
+hash = "c3f43b66196eaba778a57b211a01b492beb3f0933040c59278ac1d79a0e5b26b"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/realmrpg_balloons/loot_table/chests/uncommon_balloon.json"
+hash = "4f668dd7ededcfadc5ab0cae35d456dfafcbdd5269429f6e09acb2bea09824cd"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/relics/loot_modifiers/relic_loot.json"

@@ -234,3 +234,8 @@
 	#laid on the ship's deck, pointing the way the player faces, and works like a bed on the ship. Sleeping in a bag on
 	#a ship leaves your spawn point where it was, as a bag on the ground does.
 	shipSleepingBags = true
+	#Sleep Tight counts nights slept in the same bed and gives a home bed its rewards. Any other bed started the
+	#count again, a Traveler's Backpack sleeping bag included, and so did the other half of two beds pushed together.
+	#With this on, a night in a sleeping bag leaves the count as it was, and a bed right beside your home bed, facing
+	#the same way, counts as your home bed and keeps building it.
+	homeBedFriendly = true

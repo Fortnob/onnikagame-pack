@@ -6151,7 +6151,7 @@ hash = "c386447964809a3a4072a7732e727306644843df656a5a2fa53e73c297f39daa"
 
 [[files]]
 file = "config/onnika_tuneup-common.toml"
-hash = "32d85e1ce2aa36ec6877031d9741c01b70979c065204ffbb05ea1150b6a458fd"
+hash = "302a92df0a8487315234475cd88ae5a6bab9e60a49f90e5b7f788d90f11d7f83"
 
 [[files]]
 file = "config/onnika_tuneup-keys.txt"
@@ -7028,8 +7028,8 @@ hash = "60271fbbb090578f4363d3e21aaa7b61752e6224de7482f1a673d2aaf1e923d2"
 metafile = true
 
 [[files]]
-file = "mods/chunksmith-4-9-0-1-21-1-neoforge.pw.toml"
-hash = "f6e3ea7815365ac2725d1580ee8990b515f37f339fbdd4303ad6f82477e557ad"
+file = "mods/chunksmith-5-1-1-1-21-1-neoforge.pw.toml"
+hash = "4e0b197e0b1fbf1496f518f9044c7c06ae5983d407b1a5918e4a0f12688fc667"
 metafile = true
 
 [[files]]
@@ -7783,7 +7783,7 @@ metafile = true
 
 [[files]]
 file = "mods/onnika_tuneup-0.1.0.jar"
-hash = "0f3bb2e7ba311b7b9f3ff8597ed0e83b14694ec1634ab05964558b3ccce1e99d"
+hash = "1ecb6ec96a965b67e88e3e77750c94135b147bff6f4e201221912fe14464e562"
 
 [[files]]
 file = "mods/overflowingbars-v21-1-1-1-21-1-neoforge.pw.toml"

@@ -243,3 +243,10 @@
 	#every tick, about 400 blocks each time, for as long as it lived, and a sea full of such fish held the server
 	#up. With this on, a fish that finds nothing waits 5 to 10 seconds before it looks again.
 	fishGrazeRest = true
+	#How quickly a load hanging from a rope under a ship (a winch platform, a crate) stops swinging and bobbing
+	#when the ship moves or stops: the part of the swing taken away each tick. Without it, a load on a long rope
+	#swings like a free pendulum for half a minute or more. Only loads lighter than half the ship are calmed, and
+	#only while the rope is pulled tight. 0 turns it off.
+	# Default: 0.08
+	# Range: 0.0 ~ 0.5
+	ropeSteady = 0.08

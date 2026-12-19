@@ -2,3 +2,4 @@
 # A binding the player has moved elsewhere, or a key something else already uses, is left alone.
 keybinds.bettercombat.feint key.keyboard.unknown key.keyboard.grave.accent
 key.toms_storage.open_terminal key.keyboard.grave.accent
+key.renderscale.options key.keyboard.unknown key.keyboard.o

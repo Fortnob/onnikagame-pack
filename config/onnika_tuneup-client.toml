@@ -68,3 +68,13 @@
 	#Beside the hotbar, show worn things that wear out (a paraglider or gloves in an accessory slot, an elytra
 	#or glider in the chest slot) with their durability bar.
 	showWornDurability = true
+
+[display]
+	#On a Mac with a Retina screen, the first time the game starts with RenderScale installed, set RenderScale's
+	#shader scale to this. The world is then drawn at this fraction of the screen's size while a shader pack is on,
+	#and scaled up; menus stay sharp. A Retina screen has four times the pixels, so shaders run much faster.
+	#Only happens once, and only if no shader scale was picked yet. Change it later in Video Settings > RenderScale.
+	#0 leaves RenderScale alone.
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	macRetinaShaderScale = 0.5

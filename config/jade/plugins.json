@@ -92,6 +92,9 @@
     "wild_bush_tooltips": true,
     "hamster_genetics": true
   },
+  "create_aeronautics_throwable_rope_connector": {
+    "mounted_launcher": true
+  },
   "balm": {
     "jade": true
   },

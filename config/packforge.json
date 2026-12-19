@@ -1,5 +1,5 @@
 {
-  "configVersion": 15,
+  "configVersion": 16,
   "reloadOptimizerEnabled": true,
   "resourceReadReuseEnabled": false,
   "optimizationMemoryMiB": 128,
@@ -47,14 +47,5 @@
   "atlasSplitDisableWithSodium": false,
   "atlasSplitModelCoherence": true,
   "atlasSplitDiagnostics": true,
-  "startupOptimizerEnabled": false,
-  "startupTimingsEnabled": false,
-  "startupStatusOverlayEnabled": true,
-  "startupExecutorTuningEnabled": false,
-  "startupWorkerThreads": 0,
-  "startupThreadPriority": 4,
-  "startupSkipWithSmoothBoot": true,
-  "startupAsyncDataParsingEnabled": false,
-  "startupAsyncClassScanEnabled": false,
-  "startupAsyncFontAtlasEnabled": false
+  "experimentalBlockAtlasPaging": false
 }

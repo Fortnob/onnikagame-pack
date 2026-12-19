@@ -1,8 +1,0 @@
-name = "ec_ad-neoforge-1.21.1-1.0.9"
-filename = "ec_ad-neoforge-1.21.1-1.0.9.jar"
-side = "both"
-
-[download]
-url = "https://cdn.modrinth.com/data/RQU6eQq9/versions/H9Vsbz68/ec_ad-neoforge-1.21.1-1.0.9.jar"
-hash-format = "sha512"
-hash = "7a7d57014cb91602ef623256a1a3e64c0373df492263173cb15533a4a1024c4c2efd88ce98a629e78ff453f678179be235310ea7a62346df986bb55c18c5b419"

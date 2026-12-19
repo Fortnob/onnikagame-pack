@@ -239,3 +239,7 @@
 	#With this on, a night in a sleeping bag leaves the count as it was, and a bed right beside your home bed, facing
 	#the same way, counts as your home bed and keeps building it.
 	homeBedFriendly = true
+	#Hybrid Aquatic fish look around them for a block to graze. When a fish found none it looked again on almost
+	#every tick, about 400 blocks each time, for as long as it lived, and a sea full of such fish held the server
+	#up. With this on, a fish that finds nothing waits 5 to 10 seconds before it looks again.
+	fishGrazeRest = true

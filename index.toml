@@ -6023,7 +6023,7 @@ hash = "3d22c035f212734ebac6ce02312424a0e16a075a9e0b6d1a46d4cf17ff580b36"
 
 [[files]]
 file = "config/lithium.properties"
-hash = "be0dc625d6f3495b8789ac48a660181d81ac64b103323fb87c74a30fbc705300"
+hash = "1c1a06da11b6f035dc9b9856f3a6ba59a753d0d08454d4b6aeae5098fefa2565"
 
 [[files]]
 file = "config/lithostitched.json"
@@ -6140,6 +6140,10 @@ hash = "f72dc2bce12a55066bd33e50c47b1ad33b1bdda65778cb5653d876e1fec3694d"
 [[files]]
 file = "config/nyfsspiders.toml"
 hash = "18481c9759ace8d9e44198e745c4af105ef66588c9b8115f70c76ede27cf4942"
+
+[[files]]
+file = "config/offgrid/common.toml"
+hash = "4deab078490ef8cb525d18d534c30bef3990291e0f3a497b504925f9112549b3"
 
 [[files]]
 file = "config/offroad-server.toml"
@@ -7782,8 +7786,13 @@ hash = "f7823030576773609d070dabc38cb0522700d179f2641a845aeb53126e3d133f"
 metafile = true
 
 [[files]]
+file = "mods/offgrid-neoforge-1-0-7-1-21-1.pw.toml"
+hash = "f03f3b1545d8337aed8f367ec79b5fd07d881adda442ffe9a62a7342b289a926"
+metafile = true
+
+[[files]]
 file = "mods/onnika_tuneup-0.1.0.jar"
-hash = "6329fcc8ef6f43d71bb12b59b03c3c64ad2caac17cb40e32433ed4f9efdb794a"
+hash = "4fcb378b2e083ae8491be22dc59977266c9926ee1625401fb845d89b13f07757"
 
 [[files]]
 file = "mods/overflowingbars-v21-1-1-1-21-1-neoforge.pw.toml"
@@ -9055,6 +9064,10 @@ hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/netherexp/recipe/warphopper_fur_paper.json"
 hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/offgrid/tags/block/can_overlay.json"
+hash = "97235d2be41473b13c14a078f0f46ed68d05e98fb682a8e4197772f6ceb7c013"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/advancement/quest_book.json"

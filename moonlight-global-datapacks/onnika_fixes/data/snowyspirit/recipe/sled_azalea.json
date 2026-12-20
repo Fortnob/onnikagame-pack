@@ -1,1 +1,13 @@
-{"neoforge:conditions": [{"type": "neoforge:false"}]}
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {"item": "caverns_and_chasms:azalea_planks"},
+    "S": {"item": "minecraft:stick"}
+  },
+  "pattern": [
+    "PPS",
+    "SSS"
+  ],
+  "result": {"count": 1, "id": "snowyspirit:caverns_and_chasms/sled_azalea"}
+}

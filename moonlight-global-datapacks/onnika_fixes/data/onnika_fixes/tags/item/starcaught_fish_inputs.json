@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "#starcatcher:starcaught_fishable"
+  ],
+  "remove": [
+    "starcatcher:livid_bamboo",
+    "starcatcher:sunflower_carp",
+    "starcatcher:obsidian_crab",
+    "starcatcher:sculkfish"
+  ]
+}

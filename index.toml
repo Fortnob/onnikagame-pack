@@ -6155,7 +6155,7 @@ hash = "cc2ddecf4f7d41801dd374429097588d3332fdfbd7c732b62f33334de3835627"
 
 [[files]]
 file = "config/onnika_tuneup-common.toml"
-hash = "d4ae39802552d31fa1b2496245219b79854093bdcc066f5fba6e5a07e1f93829"
+hash = "a967b8439c02dfbb7df8e241f430f7c41876a2d83f4b7a42ff22cb5b91cc2ca8"
 
 [[files]]
 file = "config/onnika_tuneup-keys.txt"
@@ -7792,7 +7792,7 @@ metafile = true
 
 [[files]]
 file = "mods/onnika_tuneup-0.1.0.jar"
-hash = "a3780a34b1c2f2aaf1916dbc618a45873a7e93327833a9507fed300dc7ebf7c3"
+hash = "0303914cdf665ffc60606f110d9f039c5a2cbb9c8bf4c04414c51ba1047df0fe"
 
 [[files]]
 file = "mods/overflowingbars-v21-1-1-1-21-1-neoforge.pw.toml"
@@ -8418,6 +8418,14 @@ file = "moonlight-global-datapacks/onnika_fixes/data/adorablehamsterpets/recipe/
 hash = "4c6c7884791896590aefca3d30740dd1fed81d0ff70dad1690fe2042f52f96a8"
 
 [[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/aether/recipe/candy_cane_sword.json"
+hash = "9eb8c1281b2e51cbfcf185a8512c1034e4dfeb21a802d69c780507dc1a67d896"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/aether/tags/item/candy_cane_repairing.json"
+hash = "c9a7497dd8fc3e3f69c5ed5ac17cea094e95871b83860b969b9d9d441a1a6ce1"
+
+[[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/aether_villages/tags/worldgen/biome/collections/aether_redux_biomes.json"
 hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
 
@@ -8491,7 +8499,7 @@ hash = "51961fcb50588009eb0ff421f4f427873c038d2b4324d8ae33a93a25c17a7510"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/c/tags/item/hidden_from_recipe_viewers.json"
-hash = "20c113f10e6bd9c6c5df411283cde53a9a7e33443869ca72981c7eef07436f07"
+hash = "281a3481d847d27c3d7375d225bcf2a78bd305b22829440c82da86d81ef11433"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/cataclysm/loot_table/archeology/cursed_pyramid.json"
@@ -9956,6 +9964,18 @@ hash = "46162f07e16b13d7205c772d365d8a903359e553c8fde2cc6070d63005063b2f"
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/vanillabackport/quark/azalea_shelf.json"
 hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/farmersdelight/recipe/cooking/flying_beef_stew.json"
+hash = "cca198656e3a58e744877dea94f0114bf9b5bbf9b0b9efd7e08fcbe63a3d8af6"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/farmersdelight/recipe/cooking/ginger_soup.json"
+hash = "77a3e408c8cbd7c66579068f7e1c255b17e50408c2a8cbb46061a2232e7f771f"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/farmersdelight/recipe/cutting/ginger.json"
+hash = "20e52e2b33961eed6ccb38a5f84d7491cd95b4803473dcd885e177ab37282db7"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/farmersdelight/tags/item/meals.json"
@@ -11994,8 +12014,20 @@ file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/tags/block/non
 hash = "f74498097708215ee46031db7467ce3abed880ed8188eff156e81993d9787e31"
 
 [[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/tags/item/candy_canes.json"
+hash = "0f8b464f44d6dee5b33444faaf5ca1538ff4ec41958258ac8864320eb504a7fd"
+
+[[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/tags/item/eggs_to_fry.json"
 hash = "2c2a4eb3e80c10a86c0765673e8d5268cd52b3e6c20c559d33ac77d4f1af22b2"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/tags/item/meteorological_bait_fish.json"
+hash = "1fbddfa6900a6dbd6a1d99319fb7fb221ce753eba757bf64a1b0e7564c6c50db"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/tags/item/starcaught_fish_inputs.json"
+hash = "bd00eb01abac4002890a3074b43f5657019081f91a17a42c63d1b1e5caaa839c"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/tags/worldgen/structure/road_stops.json"
@@ -12314,8 +12346,20 @@ file = "moonlight-global-datapacks/onnika_fixes/data/slimpatch/recipe/divorce_pa
 hash = "5808951d8ead27bca36a4537ade5a6d4c6f328bc16b292a1e8cf7d2f9542426c"
 
 [[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/snowyspirit/recipe/candy_cane_block.json"
+hash = "915ddc3ada78e94fe855bdf4155e961a388147f4ebb87cbc3914aa0bfe8e1991"
+
+[[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/snowyspirit/recipe/sled_azalea.json"
-hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+hash = "9cc5665431a70b30b167cd0b1b43987ba4215d746b6a0e2751a30c98ca468fc8"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/starcatcher/recipe/meteorological_bait_from_epic_fishes.json"
+hash = "b76da050f27f00abb236b10108496ed01617086e5c9e5a5c50208d95639aa79f"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/starcatcher/recipe/starcaught_fish_from_common.json"
+hash = "2c0b104f96866c412c0df07aceb8dfbc7e5581896b282cc2acbfac64dd8fe8f0"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/supplementaries/faucet_interactions/etcetera_rubber_from_logs.json"

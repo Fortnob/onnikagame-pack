@@ -13,6 +13,11 @@
 	#A dropped item floating in water or lava has its position and speed sent to every player 20 times a
 	#second, although each player's game already moves the item by itself. This sends it 4 times a second.
 	calmFloatingItems = true
+	#The pack's own data pack (onnika_fixes) changes recipes, tags and loot from other mods. Each world keeps
+	#its own data pack order, and a new world can put packs that Every Compat, Snowy Spirit or Supplementaries
+	#build while the game runs above it, which brings back recipes it replaces. This always loads it last, so
+	#it wins in every world.
+	fixesPackOnTop = true
 
 #World generation. Only affects chunks generated after a change.
 [worldgen]

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "onnika_fixes:starcaught_fish_inputs"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "starcatcher:starcaught_fish"
+  }
+}

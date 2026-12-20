@@ -948,6 +948,10 @@
     {
       "id": "suppsquared:quark/item_shelf_azalea",
       "required": false
+    },
+    {
+      "id": "naturalist:cooked_egg",
+      "required": false
     }
   ]
 }

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:bone_meal"
+    },
+    {
+      "tag": "onnika_fixes:meteorological_bait_fish"
+    }
+  ],
+  "result": {
+    "count": 8,
+    "id": "starcatcher:meteorological_bait"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "#starcatcher:epic_fishes"
+  ],
+  "remove": [
+    "starcatcher:sculkfish"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "ingredient": {
+    "tag": "onnika_fixes:eggs_to_fry"
+  },
+  "result": {
+    "id": "farmersdelight:fried_egg"
+  },
+  "experience": 0.35,
+  "cookingtime": 200
+}

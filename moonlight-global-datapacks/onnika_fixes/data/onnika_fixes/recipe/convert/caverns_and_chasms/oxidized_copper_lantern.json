@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "caverns_and_chasms:oxidized_copper_lantern"
+    }
+  ],
+  "result": {
+    "id": "minecraft:oxidized_copper_lantern",
+    "count": 1
+  }
+}

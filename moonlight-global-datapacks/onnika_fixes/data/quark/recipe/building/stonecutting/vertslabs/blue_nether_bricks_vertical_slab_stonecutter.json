@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "netherexp:blue_nether_bricks"
+  },
+  "result": {
+    "id": "quark:blue_nether_bricks_vertical_slab",
+    "count": 2
+  }
+}

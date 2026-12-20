@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "suppsquared:copper_lantern"
+    }
+  ],
+  "result": {
+    "id": "minecraft:copper_lantern",
+    "count": 1
+  }
+}

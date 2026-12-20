@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "minecraft:copper_hoe"
+    }
+  ],
+  "result": {
+    "id": "caverns_and_chasms:copper_hoe",
+    "count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "a",
+    "a"
+  ],
+  "key": {
+    "a": {
+      "item": "unusualend:gneiss_bricks"
+    }
+  },
+  "result": {
+    "id": "unusualend:gneiss_pillar",
+    "count": 2
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "quark:granite_pillar"
+    }
+  ],
+  "result": {
+    "id": "create:granite_pillar",
+    "count": 1
+  }
+}

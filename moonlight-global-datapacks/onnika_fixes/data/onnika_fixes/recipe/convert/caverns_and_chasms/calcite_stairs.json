@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "caverns_and_chasms:calcite_stairs"
+    }
+  ],
+  "result": {
+    "id": "quark:calcite_stairs",
+    "count": 1
+  }
+}

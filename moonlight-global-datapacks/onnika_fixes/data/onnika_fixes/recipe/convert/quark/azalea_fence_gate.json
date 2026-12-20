@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "quark:azalea_fence_gate"
+    }
+  ],
+  "result": {
+    "id": "caverns_and_chasms:azalea_fence_gate",
+    "count": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "quark:dark_oak_bookshelf"
+    }
+  ],
+  "result": {
+    "id": "hollowmarch:dark_oak_bookshelf",
+    "count": 1
+  }
+}

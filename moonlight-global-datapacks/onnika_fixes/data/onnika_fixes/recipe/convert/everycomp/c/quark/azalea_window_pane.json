@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "everycomp:c/quark/azalea_window_pane"
+    }
+  ],
+  "result": {
+    "id": "everycomp:c/caverns_and_chasms/azalea_window_pane",
+    "count": 1
+  }
+}

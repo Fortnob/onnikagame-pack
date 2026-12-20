@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "caverns_and_chasms:andesite_brick_wall"
+    }
+  ],
+  "result": {
+    "id": "quark:andesite_bricks_wall",
+    "count": 1
+  }
+}

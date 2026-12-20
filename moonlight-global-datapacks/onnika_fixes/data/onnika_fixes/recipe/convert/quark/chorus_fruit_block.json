@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "quark:chorus_fruit_block"
+    }
+  ],
+  "result": {
+    "id": "ends_delight:chorus_fruit_crate",
+    "count": 1
+  }
+}

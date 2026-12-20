@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "everycomp:hc/quark/azalea_table"
+    }
+  ],
+  "result": {
+    "id": "everycomp:hc/caverns_and_chasms/azalea_table",
+    "count": 1
+  }
+}

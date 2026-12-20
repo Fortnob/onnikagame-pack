@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "quark:limestone_pillar"
+    }
+  ],
+  "result": {
+    "id": "create:limestone_pillar",
+    "count": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "supplementaries:lapis_bricks_wall"
+    }
+  ],
+  "result": {
+    "id": "caverns_and_chasms:lapis_brick_wall",
+    "count": 1
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "drying_rack",
+  "key": {
+    "-": {
+      "item": "unusualend:chorus_nest_slab"
+    },
+    "s": {
+      "item": "minecraft:string"
+    }
+  },
+  "pattern": [
+    "---",
+    "s s"
+  ],
+  "result": {
+    "count": 1,
+    "id": "everycomp:tf/unusualend/chorus_nest_drying_rack"
+  }
+}

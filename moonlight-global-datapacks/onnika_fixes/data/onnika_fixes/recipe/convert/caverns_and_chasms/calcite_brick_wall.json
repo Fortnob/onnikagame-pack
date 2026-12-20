@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "caverns_and_chasms:calcite_brick_wall"
+    }
+  ],
+  "result": {
+    "id": "quark:calcite_bricks_wall",
+    "count": 1
+  }
+}

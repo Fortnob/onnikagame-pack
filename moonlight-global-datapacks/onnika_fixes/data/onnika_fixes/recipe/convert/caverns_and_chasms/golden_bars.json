@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "caverns_and_chasms:golden_bars"
+    }
+  ],
+  "result": {
+    "id": "supplementaries:gold_bars",
+    "count": 1
+  }
+}

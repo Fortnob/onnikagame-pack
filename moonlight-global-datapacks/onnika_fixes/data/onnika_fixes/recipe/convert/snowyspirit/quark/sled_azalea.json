@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "snowyspirit:quark/sled_azalea"
+    }
+  ],
+  "result": {
+    "id": "snowyspirit:caverns_and_chasms/sled_azalea",
+    "count": 1
+  }
+}

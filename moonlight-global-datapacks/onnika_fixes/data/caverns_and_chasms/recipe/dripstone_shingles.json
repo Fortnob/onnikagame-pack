@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "A",
+    "A"
+  ],
+  "key": {
+    "A": {
+      "item": "quark:dripstone_block_slab"
+    }
+  },
+  "result": {
+    "id": "caverns_and_chasms:dripstone_shingles",
+    "count": 1
+  }
+}

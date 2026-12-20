@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "hybrid_aquatic:bone_fence"
+    }
+  ],
+  "result": {
+    "id": "netherexp:bone_fence",
+    "count": 1
+  }
+}

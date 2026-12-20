@@ -6127,7 +6127,7 @@ hash = "bfa343775801d4708d39e86b5fa4893a18185f190f2799a8b6ad828e96027073"
 
 [[files]]
 file = "config/netherexp-common.toml"
-hash = "f5d69b088b3a7f2e646960dd8a045cc83ad17723c7f8f26c9409236fe584b2b7"
+hash = "f7828c07d9df01dcc98bcc619c2103b2a732ee0ade794c756720b4fc016c1c56"
 
 [[files]]
 file = "config/netherexp-startup.toml"
@@ -6151,11 +6151,11 @@ hash = "d5f0ed8390618c769d9cb40a77df04779b7bbe636343b753c1ed6f92d325ae2b"
 
 [[files]]
 file = "config/onnika_tuneup-client.toml"
-hash = "057693dbed8759068991157a2f7319b2c678dc5f1a1b8942e754d959dbfe0ddf"
+hash = "cc2ddecf4f7d41801dd374429097588d3332fdfbd7c732b62f33334de3835627"
 
 [[files]]
 file = "config/onnika_tuneup-common.toml"
-hash = "567282524fcdece350ced29c2543ea2ec0c842a515d7210a59a89471ad7d741b"
+hash = "d4ae39802552d31fa1b2496245219b79854093bdcc066f5fba6e5a07e1f93829"
 
 [[files]]
 file = "config/onnika_tuneup-keys.txt"
@@ -7792,7 +7792,7 @@ metafile = true
 
 [[files]]
 file = "mods/onnika_tuneup-0.1.0.jar"
-hash = "8598fcc2a45d3e3e14a4ebd6bd1025b20bd8222758c247429e0977428add9b86"
+hash = "a3780a34b1c2f2aaf1916dbc618a45873a7e93327833a9507fed300dc7ebf7c3"
 
 [[files]]
 file = "mods/overflowingbars-v21-1-1-1-21-1-neoforge.pw.toml"
@@ -8491,11 +8491,23 @@ hash = "51961fcb50588009eb0ff421f4f427873c038d2b4324d8ae33a93a25c17a7510"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/c/tags/item/hidden_from_recipe_viewers.json"
-hash = "0ed5cba3d66515235cb3131544f7851e00276690adcf7b11b70f0cbf3a265b69"
+hash = "20c113f10e6bd9c6c5df411283cde53a9a7e33443869ca72981c7eef07436f07"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/cataclysm/loot_table/archeology/cursed_pyramid.json"
 hash = "6b7b6b21461c6dc8f1a0c77aaa30dd4b3faa971275f3c637bdffe6ec96f69ddd"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/cataclysm/recipe/blackstone_pillar.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/cataclysm/recipe/new/blackstone_pillar.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/cataclysm/recipe/stone_tiles.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/cataclysm_spellbooks/loot_modifiers/archaeology/cursed_pyramid_prison_modifier.json"
@@ -8546,6 +8558,902 @@ file = "moonlight-global-datapacks/onnika_fixes/data/cataclysm_spellbooks/recipe
 hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
 
 [[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/andesite_brick_slab.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/andesite_brick_slab_from_andesite_bricks_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/andesite_brick_slab_from_andesite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/andesite_brick_slab_from_polished_andesite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/andesite_brick_stairs.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/andesite_brick_stairs_from_andesite_bricks_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/andesite_brick_stairs_from_andesite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/andesite_brick_stairs_from_polished_andesite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/andesite_brick_wall.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/andesite_brick_wall_from_andesite_bricks_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/andesite_brick_wall_from_andesite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/andesite_brick_wall_from_polished_andesite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/andesite_bricks.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/andesite_bricks_from_andesite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/andesite_bricks_from_polished_andesite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/andesite_pillar.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/andesite_pillar_from_andesite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/andesite_pillar_from_polished_andesite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/andesite_tile_slab_from_andesite_bricks_stonecutting.json"
+hash = "abcd38344d920cae09a5dd55b4fb67dd165323ae2238078439ba807ff9fb98df"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/andesite_tile_stairs_from_andesite_bricks_stonecutting.json"
+hash = "6971d7051337ca9aaa38d8e29af8b569cdfdfa878baa04a2cda002ab0b31b89d"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/andesite_tile_wall_from_andesite_bricks_stonecutting.json"
+hash = "01765125467cef6fe49628a5426f7c11c102595d2e29b8cb94161761dce9ab89"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/andesite_tiles.json"
+hash = "55418039ade0a2e119ae9c8566970ece7caa5998f0a168df82a082c7b1e012fd"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/andesite_tiles_from_andesite_bricks_stonecutting.json"
+hash = "443dcd4d13c50c795d003898a8106ed1f1853b3adec86bcbbf287f5525d738fd"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/barometer.json"
+hash = "0924e6e2996012cc948d74d1250c6b1e2367dd0bebe003ef2687298b5cfb26b5"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/basalt_bricks.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/calcite_brick_slab.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/calcite_brick_slab_from_calcite_bricks_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/calcite_brick_slab_from_calcite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/calcite_brick_slab_from_polished_calcite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/calcite_brick_stairs.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/calcite_brick_stairs_from_calcite_bricks_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/calcite_brick_stairs_from_calcite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/calcite_brick_stairs_from_polished_calcite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/calcite_brick_wall.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/calcite_brick_wall_from_calcite_bricks_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/calcite_brick_wall_from_calcite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/calcite_brick_wall_from_polished_calcite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/calcite_bricks.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/calcite_bricks_from_calcite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/calcite_bricks_from_polished_calcite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/calcite_pillar.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/calcite_pillar_from_calcite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/calcite_pillar_from_polished_calcite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/calcite_slab.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/calcite_slab_from_calcite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/calcite_stairs.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/calcite_stairs_from_calcite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/calcite_wall.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/calcite_wall_from_calcite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/chiseled_calcite.json"
+hash = "77c33d7f5c193c6c7eae216b6ea46b6ea82f189c29d8597fe7bb96d0886d018e"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/chiseled_calcite_bricks.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/chiseled_calcite_bricks_from_calcite_bricks_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/chiseled_calcite_bricks_from_calcite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/chiseled_calcite_bricks_from_polished_calcite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/chiseled_calcite_from_polished_calcite_stonecutting.json"
+hash = "6673fa711958ba4d6c6163558ce3d3b044d0afb4c8e673638a8527b3122a8d3a"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/chiseled_dripstone_bricks.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/chiseled_dripstone_bricks_from_dripstone_block_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/chiseled_dripstone_bricks_from_dripstone_bricks_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/chiseled_dripstone_bricks_from_polished_dripstone_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/cobblestone_brick_slab.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/cobblestone_brick_slab_from_cobblestone_bricks_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/cobblestone_brick_slab_from_cobblestone_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/cobblestone_brick_stairs.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/cobblestone_brick_stairs_from_cobblestone_bricks_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/cobblestone_brick_stairs_from_cobblestone_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/cobblestone_brick_wall.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/cobblestone_brick_wall_from_cobblestone_bricks_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/cobblestone_brick_wall_from_cobblestone_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/cobblestone_bricks.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/cobblestone_bricks_from_cobblestone_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/cobblestone_tile_slab_from_cobblestone_bricks_stonecutting.json"
+hash = "94285307ddcdc2fcf64e8172c4ff719accc9133de667747de425add3bd43a0ab"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/cobblestone_tile_stairs_from_cobblestone_bricks_stonecutting.json"
+hash = "7e513aab7f9d4752990b2ed7441dad1f13ece94389286f4098e2e50fcf7b0423"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/cobblestone_tile_wall_from_cobblestone_bricks_stonecutting.json"
+hash = "8db3f60e80db5b24894ecf508fa1acbfb836a80bdd89ded8bbc3a80ff1b913bd"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/cobblestone_tiles.json"
+hash = "f2eac18ceb21ad314e74c984d60677ff6e05bcb4e2f561fd1dfc6f7b13f5d151"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/cobblestone_tiles_from_cobblestone_bricks_stonecutting.json"
+hash = "1ee382eb975a358ab2321af97560a4bcb3b898044c8eae2d63bfd0d6557b1028"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/copper_bars.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/copper_chain.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/copper_lantern.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/cracked_dripstone_bricks.json"
+hash = "ebb8358f5edd66e1361f85ee53f12bcec3840b489abc3365788253c884a08c8c"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/diorite_brick_slab.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/diorite_brick_slab_from_diorite_bricks_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/diorite_brick_slab_from_diorite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/diorite_brick_slab_from_polished_diorite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/diorite_brick_stairs.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/diorite_brick_stairs_from_diorite_bricks_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/diorite_brick_stairs_from_diorite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/diorite_brick_stairs_from_polished_diorite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/diorite_brick_wall.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/diorite_brick_wall_from_diorite_bricks_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/diorite_brick_wall_from_diorite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/diorite_brick_wall_from_polished_diorite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/diorite_bricks.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/diorite_bricks_from_diorite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/diorite_bricks_from_polished_diorite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/diorite_pillar.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/diorite_pillar_from_diorite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/diorite_pillar_from_polished_diorite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/diorite_tile_slab_from_diorite_bricks_stonecutting.json"
+hash = "c308a650e92204230c37751fa6c6495446215b037b16566e8512e2432edfe9db"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/diorite_tile_stairs_from_diorite_bricks_stonecutting.json"
+hash = "a65f9c39288212bb242c03b7f7a01d9d3479dcbd926b010b08c9adbd8be31c99"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/diorite_tile_wall_from_diorite_bricks_stonecutting.json"
+hash = "8521dbd7f794d0965224dd9c287e3060f8b47e087857ffe197dde37727207656"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/diorite_tiles.json"
+hash = "709e1e95010cbe5d2283b5b7e5b88bc303b3d1cd80f89c735664e2327c481fc9"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/diorite_tiles_from_diorite_bricks_stonecutting.json"
+hash = "7bfa29d87620732948a9e158ce36f3aee5db9b82ad85e44a5e0001cbc6aa8b90"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/dripstone_brick_slab.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/dripstone_brick_slab_from_dripstone_block_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/dripstone_brick_slab_from_dripstone_bricks_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/dripstone_brick_slab_from_polished_dripstone_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/dripstone_brick_stairs.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/dripstone_brick_stairs_from_dripstone_block_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/dripstone_brick_stairs_from_dripstone_bricks_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/dripstone_brick_stairs_from_polished_dripstone_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/dripstone_brick_wall.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/dripstone_brick_wall_from_dripstone_block_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/dripstone_brick_wall_from_dripstone_bricks_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/dripstone_brick_wall_from_polished_dripstone_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/dripstone_bricks.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/dripstone_bricks_from_dripstone_block_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/dripstone_bricks_from_polished_dripstone_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/dripstone_shingles.json"
+hash = "77e2d0752945335a065f11c5ec97ef4fae5bf7e8d575b4432adb501abab6a219"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/dripstone_slab.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/dripstone_slab_from_dripstone_block_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/dripstone_stairs.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/dripstone_stairs_from_dripstone_block_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/dripstone_wall.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/dripstone_wall_from_dripstone_block_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/exposed_copper_bars.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/exposed_lightning_rod.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/golden_bars.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/granite_brick_slab.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/granite_brick_slab_from_granite_bricks_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/granite_brick_slab_from_granite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/granite_brick_slab_from_polished_granite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/granite_brick_stairs.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/granite_brick_stairs_from_granite_bricks_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/granite_brick_stairs_from_granite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/granite_brick_stairs_from_polished_granite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/granite_brick_wall.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/granite_brick_wall_from_granite_bricks_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/granite_brick_wall_from_granite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/granite_brick_wall_from_polished_granite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/granite_bricks.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/granite_bricks_from_granite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/granite_bricks_from_polished_granite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/granite_pillar.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/granite_pillar_from_granite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/granite_pillar_from_polished_granite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/granite_tile_slab_from_granite_bricks_stonecutting.json"
+hash = "b8cf0db87ea83c96224b97a95630abe3b2b4fa45ba55cf6e2584fb6c189b2f54"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/granite_tile_stairs_from_granite_bricks_stonecutting.json"
+hash = "fd2ba278f5670e2050baacd24f4230929c2164f50f2b4dbb7b2066f30cb4ad88"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/granite_tile_wall_from_granite_bricks_stonecutting.json"
+hash = "0addb4b705aef59971c29628311965480c3feecff49b8f81b37a87a0babf4f88"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/granite_tiles.json"
+hash = "abfb914c8fd42949f0b6ed7e81b7c2c5396dfdfdc52e34e56013d7d0e6048e1d"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/granite_tiles_from_granite_bricks_stonecutting.json"
+hash = "66574b6dc82ac5df6bcb71676f6a6b07c6878e62ed5cac142546a0054c3511d6"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/mossy_cobblestone_brick_slab.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/mossy_cobblestone_brick_slab_from_mossy_cobblestone_bricks_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/mossy_cobblestone_brick_slab_from_mossy_cobblestone_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/mossy_cobblestone_brick_stairs.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/mossy_cobblestone_brick_stairs_from_mossy_cobblestone_bricks_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/mossy_cobblestone_brick_stairs_from_mossy_cobblestone_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/mossy_cobblestone_brick_wall.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/mossy_cobblestone_brick_wall_from_mossy_cobblestone_bricks_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/mossy_cobblestone_brick_wall_from_mossy_cobblestone_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/mossy_cobblestone_bricks.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/mossy_cobblestone_bricks_from_moss_block.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/mossy_cobblestone_bricks_from_mossy_cobblestone_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/mossy_cobblestone_bricks_from_vine.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/mossy_cobblestone_tile_slab_from_mossy_cobblestone_bricks_stonecutting.json"
+hash = "a793538b0b027ad4185f136a16e82066d337674799e99c8eb427e08c43d69deb"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/mossy_cobblestone_tile_stairs_from_mossy_cobblestone_bricks_stonecutting.json"
+hash = "282fbbabafbd8422d75332cd872a4451ace11fa873a8c251063f5ba38ed74751"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/mossy_cobblestone_tile_wall_from_mossy_cobblestone_bricks_stonecutting.json"
+hash = "95f20a7ac264f713f1cd17de14f321a644102cd371afc12d31f0d6e3bcf42d7b"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/mossy_cobblestone_tiles.json"
+hash = "95d0928a184791fffbce4b67f593575ec19b2a82fa08a595ec5d929d1ac00b8a"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/mossy_cobblestone_tiles_from_mossy_cobblestone_bricks_stonecutting.json"
+hash = "119a84a89cb78aa5c822cfc34a51b75b0e7065d6ced63b7f2653d6ce8d11009f"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/oxidized_copper_bars.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/oxidized_lightning_rod.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/polished_calcite.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/polished_calcite_from_calcite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/polished_calcite_slab.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/polished_calcite_slab_from_calcite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/polished_calcite_slab_from_polished_calcite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/polished_calcite_stairs.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/polished_calcite_stairs_from_calcite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/polished_calcite_stairs_from_polished_calcite_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/polished_calcite_wall.json"
+hash = "ea905809a70f9a8de9974cff2675a89babe55422f96a9016e6d8a45ab5f25b4a"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/polished_calcite_wall_from_polished_calcite_stonecutting.json"
+hash = "267e2c4b972b185d94a84eb460fdaa5ba99611d32fc5235c1aab47393dabb971"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/polished_dripstone.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/polished_dripstone_from_dripstone_block_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/polished_dripstone_slab.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/polished_dripstone_slab_from_dripstone_block_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/polished_dripstone_slab_from_polished_dripstone_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/polished_dripstone_stairs.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/polished_dripstone_stairs_from_dripstone_block_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/polished_dripstone_stairs_from_polished_dripstone_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/polished_dripstone_wall.json"
+hash = "5ad4cacf8a7f5f8fc737bc8493d31eeed606401d0dd295835b24145b8ec88107"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/polished_dripstone_wall_from_polished_dripstone_stonecutting.json"
+hash = "73f1e266546f143f42b579b3192a98c336a5eabf9a226a23411553ae9f594a38"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/tuff_pillar.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/tuff_pillar_from_polished_tuff_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/tuff_pillar_from_tuff_bricks_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/waxed_copper_bars.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/waxed_copper_bars_from_honeycomb.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/waxed_copper_block.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/waxed_copper_bricks.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/waxed_copper_chain_from_honeycomb.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/waxed_copper_lantern_from_honeycomb.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/waxed_exposed_copper_bars.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/waxed_exposed_copper_bars_from_honeycomb.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/waxed_exposed_copper_chain_from_honeycomb.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/waxed_exposed_copper_lantern_from_honeycomb.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/waxed_exposed_lightning_rod.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/waxed_exposed_lightning_rod_from_honeycomb.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/waxed_floodlight.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/waxed_lift_button.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/waxed_lift_pressure_plate.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/waxed_lightning_rod.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/waxed_lightning_rod_from_honeycomb.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/waxed_oxidized_copper_bars.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/waxed_oxidized_copper_bars_from_honeycomb.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/waxed_oxidized_copper_chain_from_honeycomb.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/waxed_oxidized_copper_lantern_from_honeycomb.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/waxed_oxidized_lightning_rod.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/waxed_oxidized_lightning_rod_from_honeycomb.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/waxed_weathered_copper_bars.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/waxed_weathered_copper_bars_from_honeycomb.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/waxed_weathered_copper_chain_from_honeycomb.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/waxed_weathered_copper_lantern_from_honeycomb.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/waxed_weathered_lightning_rod.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/waxed_weathered_lightning_rod_from_honeycomb.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/weathered_copper_bars.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/recipe/weathered_lightning_rod.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/caverns_and_chasms/remolders/advancement/adventure/trim_with_any_armor_pattern.json"
 hash = "c23b206522c71bdd5b297528d2ad06759240ac02d3b090cfbe4a2249ac1fb6f4"
 
@@ -8564,6 +9472,50 @@ hash = "585ec854460aba95d0fa493ecc0c87e8d0b6815d54cc9bf9ff6d3b01a451eca0"
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/create/data_maps/item/regular_blaze_burner_fuels.json"
 hash = "d60294771276f1ffe3634dfa66b329e1adb13fbfcef454a30c496be5eb25afc0"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/create/recipe/cutting/runtime_generated/compat/quark/azalea_log_to_stripped_azalea_log.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/create/recipe/cutting/runtime_generated/compat/quark/azalea_planks_to_azalea_button.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/create/recipe/cutting/runtime_generated/compat/quark/azalea_planks_to_azalea_door.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/create/recipe/cutting/runtime_generated/compat/quark/azalea_planks_to_azalea_fence.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/create/recipe/cutting/runtime_generated/compat/quark/azalea_planks_to_azalea_fence_gate.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/create/recipe/cutting/runtime_generated/compat/quark/azalea_planks_to_azalea_pressure_plate.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/create/recipe/cutting/runtime_generated/compat/quark/azalea_planks_to_azalea_sign.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/create/recipe/cutting/runtime_generated/compat/quark/azalea_planks_to_azalea_trapdoor.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/create/recipe/cutting/runtime_generated/compat/quark/azalea_wood_to_stripped_azalea_wood.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/create/recipe/cutting/runtime_generated/compat/quark/stripped_azalea_log_to_azalea_planks.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/create/recipe/cutting/runtime_generated/compat/quark/stripped_azalea_wood_to_azalea_planks.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/create_connected/loot_table/blocks/dye_depot_amber_fan_dyeing_catalyst.json"
@@ -8630,6 +9582,126 @@ file = "moonlight-global-datapacks/onnika_fixes/data/create_connected/loot_table
 hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
 
 [[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/create_dragons_plus/recipe/sandpaper_polishing/caverns_and_chasms/calcite_slab.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/create_dragons_plus/recipe/sandpaper_polishing/caverns_and_chasms/calcite_stairs.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/create_dragons_plus/recipe/sandpaper_polishing/caverns_and_chasms/dripstone_slab.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/create_dragons_plus/recipe/sandpaper_polishing/caverns_and_chasms/dripstone_stairs.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/create_dragons_plus/recipe/sandpaper_polishing/caverns_and_chasms/exposed_copper_bars.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/create_dragons_plus/recipe/sandpaper_polishing/caverns_and_chasms/exposed_copper_chain.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/create_dragons_plus/recipe/sandpaper_polishing/caverns_and_chasms/exposed_copper_lantern.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/create_dragons_plus/recipe/sandpaper_polishing/caverns_and_chasms/oxidized_copper_bars.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/create_dragons_plus/recipe/sandpaper_polishing/caverns_and_chasms/oxidized_copper_chain.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/create_dragons_plus/recipe/sandpaper_polishing/caverns_and_chasms/oxidized_copper_lantern.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/create_dragons_plus/recipe/sandpaper_polishing/caverns_and_chasms/oxidized_lightning_rod.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/create_dragons_plus/recipe/sandpaper_polishing/caverns_and_chasms/waxed_copper_bars.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/create_dragons_plus/recipe/sandpaper_polishing/caverns_and_chasms/waxed_copper_chain.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/create_dragons_plus/recipe/sandpaper_polishing/caverns_and_chasms/waxed_copper_lantern.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/create_dragons_plus/recipe/sandpaper_polishing/caverns_and_chasms/waxed_exposed_copper_bars.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/create_dragons_plus/recipe/sandpaper_polishing/caverns_and_chasms/waxed_exposed_copper_chain.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/create_dragons_plus/recipe/sandpaper_polishing/caverns_and_chasms/waxed_exposed_copper_lantern.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/create_dragons_plus/recipe/sandpaper_polishing/caverns_and_chasms/waxed_exposed_lightning_rod.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/create_dragons_plus/recipe/sandpaper_polishing/caverns_and_chasms/waxed_oxidized_copper_bars.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/create_dragons_plus/recipe/sandpaper_polishing/caverns_and_chasms/waxed_oxidized_copper_chain.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/create_dragons_plus/recipe/sandpaper_polishing/caverns_and_chasms/waxed_oxidized_copper_lantern.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/create_dragons_plus/recipe/sandpaper_polishing/caverns_and_chasms/waxed_oxidized_lightning_rod.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/create_dragons_plus/recipe/sandpaper_polishing/caverns_and_chasms/waxed_weathered_copper_bars.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/create_dragons_plus/recipe/sandpaper_polishing/caverns_and_chasms/waxed_weathered_copper_chain.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/create_dragons_plus/recipe/sandpaper_polishing/caverns_and_chasms/waxed_weathered_copper_lantern.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/create_dragons_plus/recipe/sandpaper_polishing/caverns_and_chasms/waxed_weathered_lightning_rod.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/create_dragons_plus/recipe/sandpaper_polishing/caverns_and_chasms/weathered_copper_bars.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/create_dragons_plus/recipe/sandpaper_polishing/caverns_and_chasms/weathered_copper_chain.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/create_dragons_plus/recipe/sandpaper_polishing/caverns_and_chasms/weathered_copper_lantern.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/create_dragons_plus/recipe/sandpaper_polishing/caverns_and_chasms/weathered_lightning_rod.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/ec_ad/tags/block/obsidiceratops_valid_spawn.json"
 hash = "2cd79b8fa9c3a4213c8f77fb3913679cd691e05b40548c23d31537d8566639a7"
 
@@ -8642,8 +9714,280 @@ file = "moonlight-global-datapacks/onnika_fixes/data/ec_ad/tags/worldgen/biome/s
 hash = "eb5a14dd7cab271ed99c8e09ced4d9090d2ff774e46bd157cd4f59b727677ecd"
 
 [[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/c/quark/azalea_window.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/c/quark/azalea_window_pane.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/fd/aether/skyroot_cabinet.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/fd/quark/azalea_cabinet.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/fd/quark/cutting/azalea_log.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/fd/quark/cutting/azalea_wood.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/fd/quark/salvaging/azalea_chest_boat.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/fd/quark/salvaging/azalea_furniture.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/fd/twilightforest/canopy_cabinet.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/fd/twilightforest/dark_cabinet.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/fd/twilightforest/mangrove_cabinet.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/fd/twilightforest/mining_cabinet.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/fd/twilightforest/sorting_cabinet.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/fd/twilightforest/time_cabinet.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/fd/twilightforest/transformation_cabinet.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/fd/twilightforest/twilight_oak_cabinet.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/hc/quark/azalea_bench.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/hc/quark/azalea_chair.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/hc/quark/azalea_corner_trim.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/hc/quark/azalea_couch.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/hc/quark/azalea_counter.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/hc/quark/azalea_cupboard.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/hc/quark/azalea_desk.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/hc/quark/azalea_dining_bench.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/hc/quark/azalea_drawer.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/hc/quark/azalea_fancy_bed.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/hc/quark/azalea_nightstand.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/hc/quark/azalea_pillar_trim.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/hc/quark/azalea_shelf.json"
+hash = "4fe07136ad801cf407530f5809d30f0aec6a4ba9003523f84ef7ffae7137e190"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/hc/quark/azalea_side_table.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/hc/quark/azalea_table.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/q/caverns_and_chasms/azalea_bookshelf.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/q/caverns_and_chasms/azalea_chest.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/q/caverns_and_chasms/azalea_chest_wood.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/q/caverns_and_chasms/azalea_ladder.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/q/caverns_and_chasms/trapped_azalea_chest.json"
+hash = "75c0d84fe3353f7c22e46aca70642274bd2c30ad15ca4af363e77c9cf9b5124a"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/tf/aether/skyroot_drying_rack.json"
+hash = "1235bbaa1e70fa32b9156b5d286c69f4e0755c07130ebcc1e3130366adccf0c6"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/tf/betterarcheology/rotten_drying_rack.json"
+hash = "df5f8da5a2c348a12e4479b938be44460b55c49c27bb8096620d10b9a8eefb01"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/tf/cataclysm/chorus_drying_rack.json"
+hash = "8d67b8391099e43450ca917ad5e76d5f2dd0f6bce9854aaf00d2972bef53df45"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/tf/caverns_and_chasms/azalea_drying_rack.json"
+hash = "b54e66870d054ab879b8f58c74be10cdb2248369247df417b468e3824d9ff720"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/tf/deep_aether/conberry_drying_rack.json"
+hash = "c07e087d6c79f31dcfb15653d9a21464ceabfdf8c843a7f969621f146c5b415f"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/tf/deep_aether/cruderoot_drying_rack.json"
+hash = "8078d5e0f5a69a60179dd99d25e9aa768b9588903b3c79c14857fa6cb74fb161"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/tf/deep_aether/roseroot_drying_rack.json"
+hash = "a8bb50dcc09c426805b722909f525dce586277599a5760b3c90fc47989d765c4"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/tf/deep_aether/sunroot_drying_rack.json"
+hash = "989cc94c494b34a2ed6b5b501d008a873d795f2313c0246fd0262984b24be5d2"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/tf/deep_aether/yagroot_drying_rack.json"
+hash = "b255ed4c194a9db6032d8ecc44f85e82538248209913d13017df565989f99daa"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/tf/deeperdarker/bloom_drying_rack.json"
+hash = "bf676a3dffcf65ec133edbd8f2188b98e13260a820062577a012a9ccdb2b6b64"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/tf/deeperdarker/echo_drying_rack.json"
+hash = "1f506736d5855e158d2a426d01c08198257493c3c45071f2e38138761caf9fdd"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/tf/hybrid_aquatic/driftwood_drying_rack.json"
+hash = "910a64c0abea3be7147752748757ce1e3a443ae64449c741c9d79324c37af501"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/tf/minecraft/pale_oak_drying_rack.json"
+hash = "9681eef8933b153ea75c02693386b4d62df49b0f7fd8f73f6e47574f2feac4b7"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/tf/minecraft/poplar_drying_rack.json"
+hash = "34fde16d4d8666dceed1b987de3b9ea82d1697179da35b11fd4b9a69e736fbc9"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/tf/moresnifferflowers/corrupted_drying_rack.json"
+hash = "9383d7a269ace0fa5f5a86ae4612443a0aa30a10e41f984c8db70b8d603dd39c"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/tf/moresnifferflowers/vivicus_drying_rack.json"
+hash = "6dfc4c41c68c01fde495af442f30e17ae23a2a955ca02758065874ac52138c87"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/tf/mynethersdelight/powdery_drying_rack.json"
+hash = "0d52279bd2ffd6777758791f7afcb538fc987706d255353ba79cef47c136236c"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/tf/netherexp/claret_drying_rack.json"
+hash = "df513a9074813c4a4996563cebe5974204271ff1ef8979b046dac50c3c0761f5"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/tf/phantasm/pream_drying_rack.json"
+hash = "a7510abbcdbe6f04bcf482d3fd7fa9e96f87956968553084d929c82ea00a2499"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/tf/quark/ancient_drying_rack.json"
+hash = "e562cd3ec3f02e68971091b735a2ef34160804b218163cd96d7e7c1ae7d2ef67"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/tf/quark/azalea_banister.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/tf/quark/azalea_drying_rack.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/tf/quark/blossom_drying_rack.json"
+hash = "aff467284810d1827dca82fdcce812d2e95323db342e8a01a9a177a7cc3c955e"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/tf/unusualend/chorus_nest_drying_rack.json"
+hash = "46162f07e16b13d7205c772d365d8a903359e553c8fde2cc6070d63005063b2f"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/everycomp/recipe/vanillabackport/quark/azalea_shelf.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/farmersdelight/tags/item/meals.json"
 hash = "03741e8ffbf03ac7b9d7785305d2fbf147f7f97c9c0149d1e47f151fe0a4a5ec"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/fcquark/recipe/azalea_door.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/fcquark/recipe/azalea_hanging_sign.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/fcquark/recipe/azalea_log.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/fcquark/recipe/azalea_sign.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/fcquark/recipe/azalea_trapdoor.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/fcquark/recipe/azalea_wood.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/handcrafted/recipe/wood_plate.json"
+hash = "65d09382a917269af87a010735d2f1430692ce7130591fcf7d6f4ad5f6ca9309"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/hollowmarch/loot_modifiers/dubious_luck_chaos.json"
@@ -8700,6 +10044,14 @@ hash = "54cb7df3ab5c1023e0815c032bbbbbd2317ac855c7c3a5fad037f8143829b710"
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/hollowmarch/loot_table/entities/reaver.json"
 hash = "9c38d4dde6236ba5b45162d536bff1716d4ec7e28e4ec4594e8979c3d3762139"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/hybrid_aquatic/recipe/bone_fence.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/hybrid_aquatic/recipe/diving_boots.json"
+hash = "e7c14d3195fc3d90d983286082ace95e9a84c83ab9ffef7c890b3dac98b5aa09"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/idas/integrated_structure_spawners/archmages_tower.json"
@@ -8832,6 +10184,10 @@ hash = "7c01c77040d8a01d55039781f7bd8e7ae1a3801d2866005f3b63e7a43ccea31f"
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/integrated_villages/structure/airship_village/ship/airship_village_mason.nbt"
 hash = "bb1d8e4909a1e10acdc1314e2a8ec910f8699d42959b55d0dd10ba300ccd888c"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/irons_spellbooks/recipe/nether_brick_pillar.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/lootr/advancement/100loot.json"
@@ -8990,6 +10346,58 @@ file = "moonlight-global-datapacks/onnika_fixes/data/minecraft/moonlight/village
 hash = "0dad1c28df473cac7fa4b0ed0ae196f423bab2300730ce8ced8fe8b2c718b179"
 
 [[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/minecraft/recipe/chiseled_tuff_from_tuff_stonecutting.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/minecraft/recipe/copper_axe.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/minecraft/recipe/copper_boots.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/minecraft/recipe/copper_chestplate.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/minecraft/recipe/copper_helmet.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/minecraft/recipe/copper_hoe.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/minecraft/recipe/copper_leggings.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/minecraft/recipe/copper_pickaxe.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/minecraft/recipe/copper_shovel.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/minecraft/recipe/copper_sword.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/minecraft/recipe/netherite_horse_armor_smithing.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/minecraft/recipe/waxed_copper_door.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/minecraft/recipe/waxed_copper_trapdoor.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/minecraft/worldgen/template_pool/cook_additions_1_pool.json"
 hash = "becc6172ebb3230ff228939c6503eb7eeb55c2bbf6e15e2f3d93593456df6ba6"
 
@@ -9036,6 +10444,18 @@ hash = "40ea0364b1225d1330b034293f9d93c101591a41f7eac49c0b31e2a92991c1fc"
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/mynethersdelight/loot_modifiers/add_loot_bastion_treasure.json"
 hash = "94cc38ac81f8eccde47011cf3bbcf7d27db0da98c0750a38879127cc16f7b158"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/naturalist/recipe/cooked_egg.json"
+hash = "da173a29fca5d624cd3c3c52f71fc8613500889fe6bbd0db4dedece30e3a5e4c"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/naturalist/recipe/cooked_egg_from_campfire_cooking.json"
+hash = "39abd41f801afdaa6a29d8312bf9bb3ea64078ff2f45c98a3385f1154aab5707"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/naturalist/recipe/cooked_egg_from_smoking.json"
+hash = "a7bec82f224bd5b0dd7f263d3faaf7657994189c903c162481b4dc8dad619a4e"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/neoforge/loot_modifiers/global_loot_modifiers.json"
@@ -9606,6 +11026,770 @@ file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convers
 hash = "344aff1bb2850bfcf2a864b35fb33dd028123df0c1b897c6310a3bb3683f543d"
 
 [[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/andesite_brick_slab.json"
+hash = "468990f4a23bb25500642205332f12e5b467ea52bb113fd37072c4b031e889dd"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/andesite_brick_stairs.json"
+hash = "9de85bbb6513c5b09dc6e9052c61ade6f38166207ab1f4dacbc969db94b0e74d"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/andesite_brick_wall.json"
+hash = "4208c9b7286c94dc3565fe45f0d3a34d0353ffcf6826bd818a973f17eb93ea29"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/andesite_bricks.json"
+hash = "1f7fd9dbd777b9a850ffbbc482ddfe7294c54842cc1c6bfaa9c1e24dde4f8239"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/andesite_pillar.json"
+hash = "f3694a374fe6fd12bd05ebfa7506c8b11943c3c99556c488473479bd9fb86f8a"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/calcite_brick_slab.json"
+hash = "05b0fa7b27350cc9f80e33a953df9892a8768d0aca8f09f9d1610323c8a2eacc"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/calcite_brick_stairs.json"
+hash = "cfe6660049f960c046fe2e207753af625a9c146ecc5887d989e9b5e8e020e121"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/calcite_brick_wall.json"
+hash = "dc4ec17b6019b1f94ce3bf9ecd43fd05da267bec3f61e74b2896fbe317d5548e"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/calcite_bricks.json"
+hash = "1194a1b3d7ef1490d506878ee9c35711405be9847aa58b5fc0bfcace8e51e385"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/calcite_pillar.json"
+hash = "a490dbde2aa7804d5ac5eb84d88108f525b5ce74e3c9f405b4b3b6de53f9917f"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/calcite_slab.json"
+hash = "12a8cbb5e5d3b87f723693cd20e29a657091356979fabbd958485b792c8485f0"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/calcite_stairs.json"
+hash = "1ce5d9a51b3756312cc569fb860b136a33f7e10c65b77de3a4d21a33c153743b"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/calcite_wall.json"
+hash = "f797b1c3df41c5622af45ff12c5d22b1210a1e1837773237da718d5b82e52601"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/chiseled_calcite_bricks.json"
+hash = "d928a82505442b86011cd5a8bf16ca7b834ebf5d88dafcd12b119beca7e2c59d"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/chiseled_dripstone_bricks.json"
+hash = "250aa1293ce4e60496d5ce57af11bf863bbb1d0d01574a9082d0944780155430"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/cobblestone_brick_slab.json"
+hash = "269f8aa071b46619fcb155f6a5c9c215521b84c8bb724eb77560c89416a9b34e"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/cobblestone_brick_stairs.json"
+hash = "98bc9869398b187092f330e2383dc29f745d2ab3cd86f6b978443987b0e88d3e"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/cobblestone_brick_wall.json"
+hash = "434edb8616892d51064aa46a9b2275a5d5832fe703f5d7a4284361bd9ecd35f4"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/cobblestone_bricks.json"
+hash = "b4f16e859a54714500bab37ceeda6580a8fb394f70c9bbaabe1a49edfb851486"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/copper_bars.json"
+hash = "93da68a7485d92ca322a1d19a738ed02700b64851c76abe8d2945fb79bd2d7c0"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/copper_chain.json"
+hash = "3df3ed30e8ad1998f75674a4736ba4eb896f3358a19e2596844aaca4767982a5"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/copper_lantern.json"
+hash = "a7ebf1f3152ec33a2c21f0330218d21b0eb1f68ebf9b49056d149eaa63c1394d"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/diorite_brick_slab.json"
+hash = "e30644e25d2c991fd1f981ce9162ae8741093595c28ec250152d3e887fdf0476"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/diorite_brick_stairs.json"
+hash = "2533c9868280e67bde1c841115af94ef5a46b1309080d44f5138bfcae6997aa0"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/diorite_brick_wall.json"
+hash = "a25d5859da1a5222da5fb62f336d6adfcd77ce134f0f97ca16b09fc6dffe2fd3"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/diorite_bricks.json"
+hash = "248fe9f6728130f37965970dec8ee7debc052b2f5b8aee6ac1b6f8b70fdc0e1e"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/diorite_pillar.json"
+hash = "38cedb5b92b617677ece21654e430b0b34621f341553d7dabbb6f840dc3bddde"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/dripstone_brick_slab.json"
+hash = "5332728006c0a28a091bbc8166a529b7acdac04e6ba8f79771249a9d6b417736"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/dripstone_brick_stairs.json"
+hash = "655d473771a9646377d44e4efa3895568190bc75d7baa830059ecba80bfc7a54"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/dripstone_brick_wall.json"
+hash = "083a262f0daa6c99a0f91e01d424b8da0b1235cffdb74eb91c040c319b181352"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/dripstone_bricks.json"
+hash = "235c337d620a6bae2c308925a879395a879b26720684c4fbad568ed2b80d83e6"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/dripstone_slab.json"
+hash = "30c5c8d109c59a8fd66e9b679597bddf4c15f0caaccb76b8d3c18564047f1332"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/dripstone_stairs.json"
+hash = "28dd2359ea55a51d33ea4aca575762f28addc85242f54813169394734e5b9547"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/dripstone_wall.json"
+hash = "c6a800f22520385d3ec74f8b1d614acc19a89cfa15f31e7ea07d28bb40308427"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/exposed_copper_bars.json"
+hash = "9803e8174dc5164a75af03c02c8d6407bc81ebe5d372c8c3595e0c39b64deef5"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/exposed_copper_chain.json"
+hash = "296e71ee7e864c17c0dd8d5b096cfc59059dbb94e5a0c5afc99d29e00f470017"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/exposed_copper_lantern.json"
+hash = "cb2ee18ebc4f9676e40f86586eefdae8aed62aaf27b0a635225bd5e1182b2434"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/exposed_lightning_rod.json"
+hash = "a480ab85a311be319586da800bf7093be869ffcdba30e24e043c2cc335580262"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/golden_bars.json"
+hash = "9196f44d341bd3364ec6393242923e6762cf66bf7890c4decbafb749d32c9275"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/granite_brick_slab.json"
+hash = "b50d6e51f54a89e5451f79f2520b7a4ea4b56f31180e071bab3679e1eaa5e1a4"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/granite_brick_stairs.json"
+hash = "4a0ae01cb5e3547da58e759c727065b5d04394cdd20d9cd2c7c24cdcc28374cd"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/granite_brick_wall.json"
+hash = "5a0895cdd737963c9dd4783c7c050f1ef51fbf75671ea9b9adf55d11a6385247"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/granite_bricks.json"
+hash = "624912e18dd14d67057c607ed186f19184937bc15ac21882661cfe01b5c7132a"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/granite_pillar.json"
+hash = "8a35c7533f6b191491a5188a23444ba8e862a7f7404ba154d1c5d6fd553401d8"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/mossy_cobblestone_brick_slab.json"
+hash = "b3845b27e2c7745712f271ee1ac728311b05bf0020c3be902bd392de7f5256cd"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/mossy_cobblestone_brick_stairs.json"
+hash = "8706b68ea7597ee1b131bb8423b1abac14a97409e3f1e384d9ba5e6cd38f1e64"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/mossy_cobblestone_brick_wall.json"
+hash = "ae834283d3b71a5cd97c70cc2a52f0846e878ecba0ab265e226a8fae7e6beec8"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/mossy_cobblestone_bricks.json"
+hash = "ac6fc684fe6b2a3be2945a2c6a54212006a8900c03478391e02f07912ab3e545"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/oxidized_copper_bars.json"
+hash = "d132d394fb75ed51c3fbb50c5c634bdb8501d0485b63b7050e047bebcd7376a4"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/oxidized_copper_chain.json"
+hash = "3a8e1e9a69fe1de191695dc67b376c27292d4f4cd81feeff046158a24663a4de"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/oxidized_copper_lantern.json"
+hash = "4234d848c8d6fe9e71146e9d27b84383b29b65285d0be269caf4a7483c95583f"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/oxidized_lightning_rod.json"
+hash = "550ada01dece78473df026bc69737dddec3e3c8bdfd20e93cbac7134a7b296d3"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/polished_calcite.json"
+hash = "61c08a7ce2a86900b0c3decec514fc0e91342ab73dd97cd9eebcc5f55fbdc620"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/polished_calcite_slab.json"
+hash = "345e5e47343f51cdb534598fd7b817b0755d0fae4f69d298eef9523981da6e42"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/polished_calcite_stairs.json"
+hash = "f27159343255cb6290cf3a5b8caaef5d65ca77d1521ab299deb0dba805a9b1f8"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/polished_dripstone.json"
+hash = "4a1ca6ba5bb56e7fddf03b31dc669d052c7462c37d4ae2a19c7999c9e416a750"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/polished_dripstone_slab.json"
+hash = "0fe08487f3167baea38ad5aa9fec847b8cbee8b0fc1265e83f1aa3091fcc3f40"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/polished_dripstone_stairs.json"
+hash = "3c496aa818ebc1022fda2432d2d37531e708a1285f0866d5b18ace609c5815c3"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/tuff_pillar.json"
+hash = "64f0fac47e0063ae61bbf9cc071215d0100eda2ed7443475b58708e8f8e31674"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/waxed_copper_bars.json"
+hash = "b83c300c4e553eab0f28a67d1ca64a116c1f118dcc9352cf3793eae55429023a"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/waxed_copper_chain.json"
+hash = "4b59142f61fe212d5df32ce3107e50841f588f2cbeb7eddf596ad522391b8b29"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/waxed_copper_lantern.json"
+hash = "6c9c86bf729a71bbe10bf121b44744d5d32e4c93e8d79ad370aa10122938432a"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/waxed_exposed_copper_bars.json"
+hash = "03badf41ceeb5d04d2c25798fc10da0a3861c172d7828c8485c968c343e623dc"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/waxed_exposed_copper_chain.json"
+hash = "121d32c3c590e770243d6589a92d2a6dd5a64e717a5d62cd4d4f0a60ad15d3dc"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/waxed_exposed_copper_lantern.json"
+hash = "4d8a52b9f3aab6f9cd871d763b9b6ed6e400b512fb04bbec4ed9c77de775d0a0"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/waxed_exposed_lightning_rod.json"
+hash = "76c3f2b6b79ffddcb6c0ed3b09d087723731189f11aeec997b751e62b8d7af0e"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/waxed_lightning_rod.json"
+hash = "178c01621d9a2f3a3fe70f9d97c58a7d61489a39e8c5fbce7b95881c223ea5f3"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/waxed_oxidized_copper_bars.json"
+hash = "b5e4459016890329064fbeb6f9b0d65a156dcb98385a1405254290ad7f627fc3"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/waxed_oxidized_copper_chain.json"
+hash = "42c0d9ebc24e7f61a40717b07cd99a881d04932ecc47044cdc58f813dcb0ad58"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/waxed_oxidized_copper_lantern.json"
+hash = "60c90f0555185fe41feffce97007ffd73af167b9142e3c1244c40565d341bfc7"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/waxed_oxidized_lightning_rod.json"
+hash = "ec9f40888d862917139899071a2550f3c5b0cf0d7b6ab84fa4e11147d17b6082"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/waxed_weathered_copper_bars.json"
+hash = "b9907fe8974ea8904cd8eba2af7ae94f517f74880bf81b825e1444850da90d6f"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/waxed_weathered_copper_chain.json"
+hash = "1d1c637ced10a7286d67c24d1696f62088db09b6e997fdf264137ace835fdca0"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/waxed_weathered_copper_lantern.json"
+hash = "bee33276fee8aa0f9a524b56fcff9b8456d48601782671dd57c48811e24d18d3"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/waxed_weathered_lightning_rod.json"
+hash = "ce68fda7833e00ff2b3bad6f15e0bd0a356b8024345400cb0e14d8ebef9971f0"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/weathered_copper_bars.json"
+hash = "dfa2315c53a423883d0ff8b6105d36074493ed7a5508df0de83ba2e04a771a90"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/weathered_copper_chain.json"
+hash = "4088de4042b3bbfe8e890d20d9c1284ace4c544ce71181fc4b4aa1671b9f5251"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/weathered_copper_lantern.json"
+hash = "47a68283c14700bac36e3845d9caacd2facfedf3a16e7e79ef904d416f694cf7"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/caverns_and_chasms/weathered_lightning_rod.json"
+hash = "103cbbc79e3fa05ac1eccf34a42defdc4c2ef19d6eb2cb3f1b38588247ff308f"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/everycomp/c/quark/azalea_window.json"
+hash = "dcc6685e0c9cbec20160a80ccea9c85476629660cb34ee3f75df6bf1baba94cb"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/everycomp/c/quark/azalea_window_pane.json"
+hash = "0f54f2404e2c8c6742d6b5610802c8ccb9faf8d939eade8d94f4ad9e5903e810"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/everycomp/fd/aether/skyroot_cabinet.json"
+hash = "dc3ab65d4e5b8855b16eaf1416abf089826b112465d1cef30b4733a2cfc06232"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/everycomp/fd/quark/azalea_cabinet.json"
+hash = "fb149d64851353cfdce5b5fad567a8803e1bc10893ac256b654383a68bbabb50"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/everycomp/fd/twilightforest/canopy_cabinet.json"
+hash = "8ef58000496e896ceeac6384392a5fe2f1ca0f74a20ae68b2d01827a1e254dec"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/everycomp/fd/twilightforest/dark_cabinet.json"
+hash = "e8f0dd0db8080e0d0c5dcd8edc89c6b8d2520b2ca7ed08b233ee748bd59e40a7"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/everycomp/fd/twilightforest/mangrove_cabinet.json"
+hash = "227381a3473c780a347090686aaeff340f6d5af21b4aef4871242d511423d47b"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/everycomp/fd/twilightforest/mining_cabinet.json"
+hash = "1bdfb07a965806ec1d6cdc84535443b360e742713e5e29878a1804a3ef95a976"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/everycomp/fd/twilightforest/sorting_cabinet.json"
+hash = "8e74a40d92cdfc6adff56ab0cf302e9876417bc9b26067d8bb82d36e7e4b7869"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/everycomp/fd/twilightforest/time_cabinet.json"
+hash = "e50ecadb8376af3963a03c6584a5699625c1630c1edf3214e583d671614a6503"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/everycomp/fd/twilightforest/transformation_cabinet.json"
+hash = "df85c1c0f81ef57caaa8601a0c11aaea19023e1017faeea27ab70265c25c9517"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/everycomp/fd/twilightforest/twilight_oak_cabinet.json"
+hash = "8ce5e63b68db0f363fc25c3d48301d055f09aacfca1b7050b2d9bae8128c291b"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/everycomp/hc/quark/azalea_bench.json"
+hash = "c0b9cff973aaad2b8ff88c428c1d69c708f0e5a15d3f568edceedebf071c5452"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/everycomp/hc/quark/azalea_chair.json"
+hash = "2e67c5e837512b5f5e7b0c98ec56d0dc6cf630eb17839030fd25b1d24eaa30d4"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/everycomp/hc/quark/azalea_corner_trim.json"
+hash = "f99b49e9fa58bdc256a07bd9f1e096b4f1a204703f986f9f09b1657b851eed54"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/everycomp/hc/quark/azalea_couch.json"
+hash = "092272049abffbb5f48319de5b8d8453873b75fc8d052adb28e6b2f6b6afab1d"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/everycomp/hc/quark/azalea_counter.json"
+hash = "af0669a8433c0596723cb009239aa5ffc589c9aa109b89e416bf3a511000451e"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/everycomp/hc/quark/azalea_cupboard.json"
+hash = "6a962341b4b68e427aa1b3b8d52958877dd01c907595dbb071e51dc5f57df57d"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/everycomp/hc/quark/azalea_desk.json"
+hash = "516199227ac4afa6f7538af7ce2acac31cbc9a56150d53da7ec494927a02c18c"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/everycomp/hc/quark/azalea_dining_bench.json"
+hash = "92caff959fb125ddb4ba9864b2ab2b01bf926772df27429b482eeb512e961014"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/everycomp/hc/quark/azalea_drawer.json"
+hash = "017634ad0604e4e3d9a8b708980beb306f16c441cd6c9a1bf8d8a9ff70bf3cb3"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/everycomp/hc/quark/azalea_fancy_bed.json"
+hash = "f4452519d663923622a3cbd1027f9a082e3aa9743309c0476e81e720989a8eec"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/everycomp/hc/quark/azalea_nightstand.json"
+hash = "b86ca470f1f67b1bfa43eced03aa86035ae1a159d729592e8521769aa8777469"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/everycomp/hc/quark/azalea_pillar_trim.json"
+hash = "737ca2df95e624998e4548cd67d233d58e12955e716e6248ed678aef280f35f3"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/everycomp/hc/quark/azalea_side_table.json"
+hash = "4bdb10ef19265f6c16b7a3041140a4cf71f98de46fcd1ab650557553ca527166"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/everycomp/hc/quark/azalea_table.json"
+hash = "bb4b9a64c683860a305c3167b13abf4336e030acee78a638c1ffb2e4ae3bc60f"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/everycomp/q/caverns_and_chasms/azalea_bookshelf.json"
+hash = "af222ae02bc246297c74a421ef9efbbd2defeb0958a40563ae94db9687f74bb0"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/everycomp/q/caverns_and_chasms/azalea_ladder.json"
+hash = "e3d3bcd2cb7c92a49aadd02a048c8e76dff88426a7d15570141bfcd5e7519f65"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/everycomp/tf/quark/azalea_banister.json"
+hash = "e25a6d3cf57d95b6d775ac7ea09d8d94fe936ef72d99af373aec44c23ecdcc51"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/everycomp/tf/quark/azalea_drying_rack.json"
+hash = "2d39be1390c1461a5cbbe6cb4d015cc96b903c18dd2cadadb7687239b75a9b9f"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/everycomp/vanillabackport/quark/azalea_shelf.json"
+hash = "e79ac5dfdab7cd6f61ae38b004d71bc95b954bcb76b5d4bee823963f7c9475f2"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/hybrid_aquatic/bone_fence.json"
+hash = "9a92899682af8bcc78d9cf779abfc64ebb44765f76077f655d081773ad27cc59"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/irons_spellbooks/nether_brick_pillar.json"
+hash = "016dce01e57d09e75213da06a8e7430e2f2c3e8946c060ccf4a1dc2b8573e1bd"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/minecraft/copper_axe.json"
+hash = "cfc86a8fa23afd702bcd624ae0d1930498b7d3c8444ddf8c176b1f40d104b0f6"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/minecraft/copper_boots.json"
+hash = "0717db3efdfb0b119ce85f71f902954c72057f19700f02986edfb4c96087a9c1"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/minecraft/copper_chestplate.json"
+hash = "42021e9c741c21f0ed4402555097e24c4b90869a5ac2bb776b868bb91fa8fbcd"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/minecraft/copper_helmet.json"
+hash = "e21c01bf9c5d2b5a86331dfcab594386c78107a815bfe1775d09970f5a8d701d"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/minecraft/copper_hoe.json"
+hash = "e306d211d1aab198c67a6aa9c1a181da6c763236047db7facec88136cbd74c57"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/minecraft/copper_horse_armor.json"
+hash = "9f87e594b7a3da11d49a3fd4b99fcef627c0100d2d0bfe2fb69b96de10cdd35e"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/minecraft/copper_leggings.json"
+hash = "d34b08e4095f90d0c5699c9d3d2114adc8270082ec28c13dbc1387f37727aaad"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/minecraft/copper_nautilus_armor.json"
+hash = "4424272a38e02d2629f4be5a898e47f6b704ea344cd69abce83bea38ea07764d"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/minecraft/copper_pickaxe.json"
+hash = "4847eb0ffc0ae371962b7ddd8fccaaabb7c91a3bf3aac9e9d3b36007c2c8f0c2"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/minecraft/copper_shovel.json"
+hash = "41392027ac82fc25951695e33846b825387fbf5a0f9ca92081c67cb263cb00c3"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/minecraft/copper_sword.json"
+hash = "9e03a61be0de566cf862408a18df56b125db8d2a2cbf9c0d26578cd6945558b8"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/minecraft/netherite_horse_armor.json"
+hash = "566f39810298255ddc472b1cbc0d721f493c7774aabeafb518270d390c3c0775"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/acacia_bookshelf.json"
+hash = "e562285c5fae9372b0d57eefb5802d2b31ee62ba1e5879e76bf6b8f9105d7c91"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/andesite_pillar.json"
+hash = "257db78b8c6c00a182f3c88370d9c996f4d014e2eeee1d4f9700e918a9b8b90b"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/azalea_boat.json"
+hash = "1dca2d91cc8a1e0ddb00a59317dcabd7659a9218162333a332d3eb2d081bc2f9"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/azalea_bookshelf.json"
+hash = "6643101d53a29d70253a1c092cddda69359ae6f2f0f80b3f456813291cafbfe4"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/azalea_button.json"
+hash = "7244cbe07d12af2a8dac9a1093554f4370f0477cf0c892ff4402f565ecaab5a2"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/azalea_chest_boat.json"
+hash = "19c04a10e600b61e286d99576fc0211fbfabd35c4e64a13c58480fc16dc13cb5"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/azalea_door.json"
+hash = "89756c5d346960e3d694e7367adfeaf5d0a01eb1ad668b5d015845fb46cd10e3"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/azalea_fence.json"
+hash = "6c4b70b18b2c4dfdf71f4ecacecc690c84806972addd374e73cba23434f45f62"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/azalea_fence_gate.json"
+hash = "5c95b1947c57cc3f7dcb95f246f74a180c0aca8a1d12b0bf911dd76d16d81d8d"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/azalea_hanging_sign.json"
+hash = "ccc464743d05ce674c6866951824907adac80576449adcc3e7f6551305be3c79"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/azalea_ladder.json"
+hash = "369973b97e02445c2df1792ab2f8ee8a6bb16794d95f0df073ef951a1d397815"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/azalea_log.json"
+hash = "a4ce915ca8d985ceee872fac20afcf55b09ba8d5c02d0b6c91d208406628f13e"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/azalea_planks.json"
+hash = "aaa31a94cf9fa582317f44da9e448bc8510630251ed0f61d12f84c819f3925e9"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/azalea_planks_slab.json"
+hash = "2798ed0d8383fd2d6d9230aec8356e02d5530bdc67d15271acc4ac136ccc8b5a"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/azalea_planks_stairs.json"
+hash = "1729a876b55718cf6b90c6d836bbc2be65d60da24dc632ab8ba989208bbef0b6"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/azalea_pressure_plate.json"
+hash = "ca8451b8be646ca25d4204cfa8662a98dfb35303e54b99b59726c6bc882024ef"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/azalea_sign.json"
+hash = "60d17920685dbe0e5968f0c4224a0c87ef116e8312e69c08d9e4f1a4ff6da110"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/azalea_trapdoor.json"
+hash = "10e7e53fbee356868f85474fe7095861674c081790e5d3e0d5f701ad8625c5fc"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/azalea_wood.json"
+hash = "c414e8888a70fcb97019859f202c78627d15f9129228d912008f40ab7adfe38c"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/bamboo_bookshelf.json"
+hash = "d95488c3ef4969657a4b884d25a1e798571b8b785d2911723ede1c07aef10aea"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/birch_bookshelf.json"
+hash = "258cd6739ea1f87062d811bc1e68a8dc5bcd956c7f09050972e48d509f843aa6"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/blue_nether_bricks.json"
+hash = "ab84bccb8efc22d0d162b535183baceedc0a9502b51787e5f0d7a1cae57420ba"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/blue_nether_bricks_slab.json"
+hash = "a97f4987501909c3e43686a2e69a2b1722770959c7adacbf68c93e763f5982d6"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/blue_nether_bricks_stairs.json"
+hash = "df9a9f3e03810b8421ade8af0a2aa27cd3b54efd2494d2b6595673ddb6990d8c"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/blue_nether_bricks_wall.json"
+hash = "ca82eaabde7c65fd3cf26aaa700d4c02f5f332f9b6d904b5772baaea097240fb"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/calcite_pillar.json"
+hash = "5907254af67e22f871232d029d9164fd79d33455770529eee925f9dc19de63d3"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/charcoal_block.json"
+hash = "d1538933945697d9332aa97db22bd62257a0d30222a6a8309cab1122a5cbe401"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/cherry_bookshelf.json"
+hash = "3e02f36e13d5bb1c9bb6f4a39599e89ae9984b2615ab74873117bc1a43f9e65a"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/chorus_fruit_block.json"
+hash = "b7769572f1116616ded2f6cd409fe7f94a70ea681d6bf297883191da2fadfc8b"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/crimson_bookshelf.json"
+hash = "c4bf42acdee991c8b353c897010028e3519058fd216e4c99b16e7bc0d423b07c"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/dark_oak_bookshelf.json"
+hash = "79cc6767ff485ab30441e5f6880667d780198030b7c9a16974bee45ed274b586"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/diorite_pillar.json"
+hash = "81999d1aa0ee88d99315581364d76bab649ba93cd204ae594a517bca79512622"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/dripstone_pillar.json"
+hash = "d476236c63dd53f486503eb465bb9278be257abb08862334aed09524f8a54510"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/granite_pillar.json"
+hash = "946cc49412b824e17f85d7f3374af84d1c081356a46a4d6152683e081f908823"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/gunpowder_sack.json"
+hash = "39280478417fa0329d1c1f17a11c0f3b330d2ef3f0cebe798b4be464302ef4a2"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/hollow_acacia_log.json"
+hash = "13e33e6a625892b1add80047bae16ce2d36cbd0a42eb0cb30fce31ee0c6f7d0d"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/hollow_birch_log.json"
+hash = "b95f5bdfba3c4cadbed9ce2f23e2ed70bdc5747a08b504d14c7feadad1b1da64"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/hollow_cherry_log.json"
+hash = "4b11bee0a540179549dcc360dd464994cc44808ca222298321644b7e9570beec"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/hollow_crimson_stem.json"
+hash = "ae2a5791a459dbb3189667b9d2e9612ee7b6b2169618ef03fa08d537d3edba6a"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/hollow_dark_oak_log.json"
+hash = "4cd1831acd9a6256ea21ef14c11efdc19e9ea140cc57de5dcfdf218a0c0cdc69"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/hollow_jungle_log.json"
+hash = "723f76f608816fab40e0019efeb1a73f3483aaca1c23442946d8bdbdced0f9e7"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/hollow_mangrove_log.json"
+hash = "7304bd859234c28f7213f81b8fcbdbbca5e5662f54de996bf58c1a0976cf67aa"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/hollow_oak_log.json"
+hash = "acde39c490e4dd86f51ed8043b3b5c70339b66514252c91805b217fdbc02a6ed"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/hollow_spruce_log.json"
+hash = "342e7f89a5c49868c15f0cf18344a018cce08245d266a9480978e05464e4d805"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/hollow_warped_stem.json"
+hash = "2e6c6559949ec02af347216767483ef1f77dc57d565933307fcb2bc23fb5992c"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/iron_ladder.json"
+hash = "bf1a3e5a92e4d14d48305bd322053b4ba5743016d78501a9a79e6cca7512f958"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/jungle_bookshelf.json"
+hash = "b517ac69ca6ad5b70bfdaf2cd4d1b429580fd86d974006875fd44e063822f619"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/limestone_pillar.json"
+hash = "bc22f517833674a91c64c025bfd7a27ea1b6d8f561ef439bf7afd6a4243a0bb2"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/mangrove_bookshelf.json"
+hash = "7712d6de78c25e3e84ca8133b11732c8b7e40a085d5a5f34e1386096d81acbc2"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/netherrack_bricks.json"
+hash = "571dd1a8dfa314d343c40eacdf7242a73a72abe48c71c234fa24610796560e52"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/netherrack_bricks_slab.json"
+hash = "d558b0cd813d07b21aa8cddd09185e2edc1670940da2badb623807c6c83b9e24"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/netherrack_bricks_stairs.json"
+hash = "3a29273dc101f16383abc0aafcf73f91feef105915e12416f51db94972a5fb85"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/netherrack_bricks_wall.json"
+hash = "3993e7b71c61860457eece1053d9cd4ce7742520e9b242edb70c6ed0c0007ce6"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/spruce_bookshelf.json"
+hash = "91ee27104bb1c4239fc05e1bef8a0e6eab04b8a26aa8150e8a44e128dc23c1dc"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/stone_lamp.json"
+hash = "33a4963d3b93e76fc0c0eed9cd5ac9c9bffc057adb079b97af1a2de69fbaab0e"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/stripped_azalea_log.json"
+hash = "cb6b3db5cc6eab3cf08074c7c2ab8beb6b3c6e2544e7745a0a6a4887a03c2b83"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/stripped_azalea_wood.json"
+hash = "2ace1ff9270b664c66f2ad270542f2b642fb42bd54c44662e491725fa91d1091"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/quark/warped_bookshelf.json"
+hash = "b202ea9204402481696127fcd2531d84fe3e0b0288a58133e63b1a6074c3c9a5"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/snowyspirit/quark/sled_azalea.json"
+hash = "e0684a09dcee7a9cb6b704c5cf69f5338cadadfd78fff99443fb27f7ff18ca05"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/supplementaries/lapis_bricks.json"
+hash = "7d8fa34924628bb4343439759a3809e482153f5526cacdd9c36e033be70c61e8"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/supplementaries/lapis_bricks_slab.json"
+hash = "7a13982a5c785fbbb3cccf4215664ffec2ccc9097b73b5e09135efa11c8e5a54"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/supplementaries/lapis_bricks_stairs.json"
+hash = "f903ee374a33b4d4964a681ef93b5978421a04acc8b42f5d4ed6c4286d288a6e"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/supplementaries/lapis_bricks_wall.json"
+hash = "50e29c2b56b4623307148885385dc30b40dd3c96dba22ae4a6804ef00a5d8c5c"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/supplementaries/quark/cannon_boat_azalea.json"
+hash = "c87cbe28dc27f69c3cfe96822f7b26de1833f578312b0f4aa89a6a015d948f3f"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/supplementaries/quark/way_sign_azalea.json"
+hash = "488d495533a07e77d3637fad96d85130ea884f98edc9094451c39bf9b3d1ba04"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/suppsquared/copper_lantern.json"
+hash = "99d67c90bda28d72bb56621b06eb036c7d45f7253683e5551c0ab23f1a80f457"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/convert/suppsquared/quark/item_shelf_azalea.json"
+hash = "a0469a515ca3284d5476a16ca43c53b9da9a8faf4f273a705f498a0c5875418c"
+
+[[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/create_compat/silver_ingot_from_crushed_blasting.json"
 hash = "b338906dbef45ac2fae4e309bcdc700baf59fe0723d898140405bdadf169eb2d"
 
@@ -9798,6 +11982,10 @@ file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/freezin
 hash = "1c96e962f50fda7099e0b7a22754c3f3e3dac82861615ec8fc6c40fbdf292e95"
 
 [[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/fried_egg_from_cooked_egg.json"
+hash = "d201cbec0e84ebd2e11a66d0edb388585dd01e66bb7f4b80fe7679e97f1549d4"
+
+[[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/recipe/mixing/levitite_blend_from_aerclouds.json"
 hash = "1ce49e4d20c9f62dbea7bb1f4f935485d2588ba4c584cb3600df7a1c3ac97fd9"
 
@@ -9806,8 +11994,252 @@ file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/tags/block/non
 hash = "f74498097708215ee46031db7467ce3abed880ed8188eff156e81993d9787e31"
 
 [[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/tags/item/eggs_to_fry.json"
+hash = "2c2a4eb3e80c10a86c0765673e8d5268cd52b3e6c20c559d33ac77d4f1af22b2"
+
+[[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/tags/worldgen/structure/road_stops.json"
 hash = "376be1068c358a5b516147d4a8409e8593e23e0edf1ff7668c73516b4aa3b315"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/blue_nether_bricks.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/bookshelves/acacia_bookshelf.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/bookshelves/bamboo_bookshelf.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/bookshelves/birch_bookshelf.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/bookshelves/cherry_bookshelf.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/bookshelves/crimson_bookshelf.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/bookshelves/dark_oak_bookshelf.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/bookshelves/jungle_bookshelf.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/bookshelves/mangrove_bookshelf.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/bookshelves/spruce_bookshelf.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/bookshelves/warped_bookshelf.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/compressed/charcoal_block.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/compressed/charcoal_blockuncompress.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/compressed/chorus_fruit_block.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/compressed/chorus_fruit_blockuncompress.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/compressed/gunpowder_sack.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/compressed/gunpowder_sackuncompress.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/hollowlogs/hollow_acacia_log.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/hollowlogs/hollow_birch_log.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/hollowlogs/hollow_cherry_log.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/hollowlogs/hollow_crimson_stem.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/hollowlogs/hollow_dark_oak_log.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/hollowlogs/hollow_jungle_log.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/hollowlogs/hollow_mangrove_log.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/hollowlogs/hollow_oak_log.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/hollowlogs/hollow_spruce_log.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/hollowlogs/hollow_warped_stem.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/iron_ladder.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/netherrack_bricks.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/slabs/blue_nether_bricks_slab.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/slabs/netherrack_bricks_slab.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/stairs/blue_nether_bricks_stairs.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/stairs/netherrack_bricks_stairs.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/stone_lamp.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/stonevariants/andesite_pillar.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/stonevariants/calcite_pillar.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/stonevariants/diorite_pillar.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/stonevariants/dripstone_pillar.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/stonevariants/granite_pillar.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/stonevariants/worldstones/limestone_pillar.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/vertslabs/blue_nether_bricks_vertical_slab.json"
+hash = "a651c03e2cf9ad7b34ec96e42d535d2d10b66f0b6671ef1495c1b0045650aa30"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/vertslabs/blue_nether_bricks_vertical_slab_revert.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/vertslabs/netherrack_bricks_vertical_slab.json"
+hash = "3179743d95b79dcc88c9485935783d63099b9f17ed1d2e76ac1cf03837b0cafb"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/vertslabs/netherrack_bricks_vertical_slab_revert.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/walls/blue_nether_bricks_wall.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/crafting/walls/netherrack_bricks_wall.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/stonecutting/slabs/blue_nether_bricks_slab_stonecutter.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/stonecutting/slabs/netherrack_bricks_slab_stonecutter.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/stonecutting/stairs/blue_nether_bricks_stairs_stonecutter.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/stonecutting/stairs/netherrack_bricks_stairs_stonecutter.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/stonecutting/stonevariants/andesite_pillar_stonecutter.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/stonecutting/stonevariants/calcite_pillar_stonecutter.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/stonecutting/stonevariants/diorite_pillar_stonecutter.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/stonecutting/stonevariants/dripstone_pillar_stonecutter.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/stonecutting/stonevariants/granite_pillar_stonecutter.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/stonecutting/stonevariants/limestone_pillar_stonecutter.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/stonecutting/vertslabs/blue_nether_bricks_vertical_slab_stonecutter.json"
+hash = "a32f437f87998626a7314639fba3ac9110aa7d470cbbf4a0bfd7e629d99d67bc"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/stonecutting/vertslabs/netherrack_bricks_vertical_slab_stonecutter.json"
+hash = "e7182aeafc2dfcf9de6c218d46a67b6dd174355a18c3d9699928b73a9aa40b12"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/stonecutting/walls/blue_nether_bricks_wall_stonecutter.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/quark/recipe/building/stonecutting/walls/netherrack_bricks_wall_stonecutter.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/realmrpg_balloons/loot_table/chests/common_balloon.json"
@@ -9878,8 +12310,60 @@ file = "moonlight-global-datapacks/onnika_fixes/data/slimpatch/curios/entities/v
 hash = "6ff980b86cc4877e6cbefcb31b0d7a92e01085ae482a2f36f9de0fa29691bbba"
 
 [[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/slimpatch/recipe/divorce_papers.json"
+hash = "5808951d8ead27bca36a4537ade5a6d4c6f328bc16b292a1e8cf7d2f9542426c"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/snowyspirit/recipe/sled_azalea.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/supplementaries/faucet_interactions/etcetera_rubber_from_logs.json"
 hash = "2696e890e9790647a1c87e0bbbb22416b52336a344620d97fffc14e618f5ea14"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/supplementaries/recipe/cannon_boat_azalea.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/supplementaries/recipe/lapis_brick_slab.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/supplementaries/recipe/lapis_brick_stairs.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/supplementaries/recipe/lapis_brick_wall.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/supplementaries/recipe/lapis_bricks.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/supplementaries/recipe/stonecutting/lapis_brick_slab_from_bricks.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/supplementaries/recipe/stonecutting/lapis_brick_stairs_from_bricks.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/supplementaries/recipe/stonecutting/lapis_brick_wall_from_bricks.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/supplementaries/recipe/way_sign_azalea.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/suppsquared/recipe/copper_lantern.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/suppsquared/recipe/quark/item_shelf_azalea.json"
+hash = "cb88c36b0ea93961cfc1cc2fb10f74f70954e93a708ed3fa8e73ed977d6f96be"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/terralith/loot_table/village/desert/leatherworker.json"
@@ -9916,6 +12400,146 @@ hash = "05771feb17dfb4824ee5941991fdafce59f16a67d9fab9d92835de71fb838ea9"
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/toms_storage/recipe/wireless_terminal.json"
 hash = "d62d74c542ffdbacfc40f8d2cb55414f4e30e0556e114b085122fe90aa7c128c"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/travelersbackpack/recipe/black_sleeping_bag.json"
+hash = "36294c26b66814c8a06efe9d4948bb8f4f06ff6b5cc6c2ed0b9dc488ea6adfbf"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/travelersbackpack/recipe/blue_sleeping_bag.json"
+hash = "ad4a1ea40714cbc843747a7fdff0b2c1b88209de5685d92e9f1b963c821363fc"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/travelersbackpack/recipe/brown_sleeping_bag.json"
+hash = "e1440df820d83995d8cb6bc9ade11bda340aaf4c62c3362be969579f4a43710f"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/travelersbackpack/recipe/cyan_sleeping_bag.json"
+hash = "cf07c78ee5bc05493d98fea63afff83a190931bb8b8b1c4bb81a388a9b689961"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/travelersbackpack/recipe/gray_sleeping_bag.json"
+hash = "9eb5b3b35ceec710fba522f76bf846285afaf1f3e9cf1a4459b05168cd696562"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/travelersbackpack/recipe/green_sleeping_bag.json"
+hash = "61de598e6160be3f97af4165abccfecf4eaeeeeedc7159bd278fe47deeddaa43"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/travelersbackpack/recipe/light_blue_sleeping_bag.json"
+hash = "32a2da0d69721279d1b7bece2cc0d898a8d503f8501cc20e592f21cb80acf799"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/travelersbackpack/recipe/light_gray_sleeping_bag.json"
+hash = "cfd1f566c9126fcc68816750b644410b083426a69399f0107243bacf10c48b3a"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/travelersbackpack/recipe/lime_sleeping_bag.json"
+hash = "6cd6bc3774c4b6f4a412cd1036cfe9713c23a04560baff06a8196bd09154f4de"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/travelersbackpack/recipe/magenta_sleeping_bag.json"
+hash = "096f9a81d647e227477859d1c49c2f2b6332c4f79cc749e401f73a33044c17b0"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/travelersbackpack/recipe/orange_sleeping_bag.json"
+hash = "cd272c9ab0989bd96255833ee95e470716706944b2c5ab85d31b55e11ddc6fdb"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/travelersbackpack/recipe/pink_sleeping_bag.json"
+hash = "475a1c8217ada12e84be99e257b986f0a093e533f6aa559455484976709c04b9"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/travelersbackpack/recipe/purple_sleeping_bag.json"
+hash = "7a18939a99eab9bd74a227f54ad91e32846a37e0d3c9570c3e632dbbdc0d22b5"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/travelersbackpack/recipe/red_sleeping_bag.json"
+hash = "6b40e3649204f8627cdd5a91e3fc558f0a56a1bf70e5357b8f717c228f81c916"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/travelersbackpack/recipe/white_sleeping_bag.json"
+hash = "795d82017bead2e72ea2c88fad86534031d8686ed5ff981e781573fd7010599b"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/travelersbackpack/recipe/yellow_sleeping_bag.json"
+hash = "e777c83b2646faae214bcfdb22fc7c48280092c6db0a635ff898c79585335d9f"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/twilightforest/recipe/wood/acacia_drying_rack.json"
+hash = "bc21b7cbf3dbfadfe5433c8f417a2d999fd2debb2fa015f329daeda24d49243b"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/twilightforest/recipe/wood/bamboo_drying_rack.json"
+hash = "d15fda8ded35d078f43fee77bc862e965887c91084b5933a6b372a7b9eb2e0c1"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/twilightforest/recipe/wood/birch_drying_rack.json"
+hash = "a2740d8af689443571a3419c838ef42b397804381bb3f72986d2041d604484d5"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/twilightforest/recipe/wood/canopy_drying_rack.json"
+hash = "68a5dc177928ba1f8e1d692dfdee020b95f3a286ad2976b98714104d848d0e9c"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/twilightforest/recipe/wood/cherry_drying_rack.json"
+hash = "10c4194532c8408ce07f852f3af7071f18c869c135f913c78753cbe25be05a11"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/twilightforest/recipe/wood/crimson_drying_rack.json"
+hash = "19e0e137e6bb35ffee288b5f76aca0a21f199957bdb4f1f231ab7936434173ef"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/twilightforest/recipe/wood/dark_drying_rack.json"
+hash = "162f5cf73158555e7458cf9514a3a5a6ef07b2c87e9c6ca6d083fe66c6d2b039"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/twilightforest/recipe/wood/dark_oak_drying_rack.json"
+hash = "81aaecb870d43f11f8de7e67919c6bc76477c5deb8a757a40692c6c426d9c7d7"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/twilightforest/recipe/wood/jungle_drying_rack.json"
+hash = "d616d1d1ae0a9faf337371eab07b77fc9efb47d16243be2a434fb0c33f7f0d0b"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/twilightforest/recipe/wood/mangrove_drying_rack.json"
+hash = "a6fb74d8035c93610f59cca90ccd09f7ae0cd6ea784d1b58cb3b3ca9ca3ad0db"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/twilightforest/recipe/wood/mining_drying_rack.json"
+hash = "ceddbafad1c6648e7fe3606af8f2e9417177543ec685c3631fa65e3881c11848"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/twilightforest/recipe/wood/oak_drying_rack.json"
+hash = "9f6b585a9f8e7ea97aa01d9cd3ccd817317617f7a32e61b8e40da68f2c9bd43c"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/twilightforest/recipe/wood/sorting_drying_rack.json"
+hash = "d532ab55ddeea7f7e1e73d1760567d7546702a45df4076b86f38e5b7cf3daf86"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/twilightforest/recipe/wood/spruce_drying_rack.json"
+hash = "1425da70631bacba80e97556913ca9b8c8218c6709ccd7d0c713c967b216bf59"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/twilightforest/recipe/wood/time_drying_rack.json"
+hash = "cad631ce0ee7bb7a413fcdb64c64aa962ec26532f3f18169eb72cf9dbdb8b68a"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/twilightforest/recipe/wood/transformation_drying_rack.json"
+hash = "95695f6e8a0b59a2eeeea487fda0c206f7e96e9da230b4c3be21da25932c455a"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/twilightforest/recipe/wood/twilight_oak_drying_rack.json"
+hash = "adb9e25fdc205d326b31d65738d7f535caa45a5fa4878bcdf3e9fb03c4c3efac"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/twilightforest/recipe/wood/vangrove_drying_rack.json"
+hash = "b3421508c10928b3814b11621434466bc75e6caf5866548b2771f83c1e3d52b7"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/twilightforest/recipe/wood/warped_drying_rack.json"
+hash = "8009e487c7194805d09889f9e08f0e893fe09fad654fb591bf7a4d9b38a2d4b7"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/unusualend/loot_table/blocks/celestial_fluid.json"
@@ -9964,6 +12588,14 @@ hash = "19101b1bf69a7589e6fe3cc0931d2d874f18df69baad91368b2575ad9d45cc9c"
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/unusualend/recipe/ender_stew_farming_delight.json"
 hash = "658e3bea7e5cc2f52fe8f17a2dcb5044aae27deca59a0d30a39b67bce51bc792"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/unusualend/recipe/gloopstone_recipe.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/unusualend/recipe/gneiss_pillar_via_crafting.json"
+hash = "c9f454a3b0947e34c2a98ccb2da53d224d03ffc8e5d9bbfb11ab4094921eb127"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/unusualend/recipe/small_squash_farmer_delight.json"

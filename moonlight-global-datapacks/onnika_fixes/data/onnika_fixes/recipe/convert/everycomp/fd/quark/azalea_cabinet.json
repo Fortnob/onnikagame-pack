@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "everycomp:fd/quark/azalea_cabinet"
+    }
+  ],
+  "result": {
+    "id": "caverns_and_chasms:azalea_cabinet",
+    "count": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "everycomp:hc/quark/azalea_nightstand"
+    }
+  ],
+  "result": {
+    "id": "everycomp:hc/caverns_and_chasms/azalea_nightstand",
+    "count": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "quark:gunpowder_sack"
+    }
+  ],
+  "result": {
+    "id": "caverns_and_chasms:gunpowder_block",
+    "count": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "quark:spruce_bookshelf"
+    }
+  ],
+  "result": {
+    "id": "hollowmarch:spruce_bookshelf",
+    "count": 1
+  }
+}

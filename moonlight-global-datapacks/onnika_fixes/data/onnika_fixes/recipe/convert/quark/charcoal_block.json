@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "quark:charcoal_block"
+    }
+  ],
+  "result": {
+    "id": "caverns_and_chasms:charcoal_block",
+    "count": 1
+  }
+}

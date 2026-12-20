@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "everycomp:fd/twilightforest/sorting_cabinet"
+    }
+  ],
+  "result": {
+    "id": "twilightdelight:sorting_cabinet",
+    "count": 1
+  }
+}

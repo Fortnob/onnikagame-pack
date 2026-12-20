@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "quark:dripstone_pillar"
+    }
+  ],
+  "result": {
+    "id": "create:dripstone_pillar",
+    "count": 1
+  }
+}

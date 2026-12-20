@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "caverns_and_chasms:diorite_bricks"
+    }
+  ],
+  "result": {
+    "id": "quark:diorite_bricks",
+    "count": 1
+  }
+}

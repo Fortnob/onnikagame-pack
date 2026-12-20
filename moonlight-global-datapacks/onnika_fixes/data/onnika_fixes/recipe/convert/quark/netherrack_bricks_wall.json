@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "quark:netherrack_bricks_wall"
+    }
+  ],
+  "result": {
+    "id": "netherexp:netherrack_brick_wall",
+    "count": 1
+  }
+}

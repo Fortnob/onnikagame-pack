@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "everycomp:hc/quark/azalea_couch"
+    }
+  ],
+  "result": {
+    "id": "everycomp:hc/caverns_and_chasms/azalea_couch",
+    "count": 1
+  }
+}

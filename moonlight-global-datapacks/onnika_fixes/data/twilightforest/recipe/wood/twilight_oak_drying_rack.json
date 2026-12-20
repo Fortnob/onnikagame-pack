@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "drying_rack",
+  "key": {
+    "-": {
+      "item": "twilightforest:twilight_oak_slab"
+    },
+    "s": {
+      "item": "minecraft:string"
+    }
+  },
+  "pattern": [
+    "---",
+    "s s"
+  ],
+  "result": {
+    "count": 1,
+    "id": "twilightforest:twilight_oak_drying_rack"
+  }
+}

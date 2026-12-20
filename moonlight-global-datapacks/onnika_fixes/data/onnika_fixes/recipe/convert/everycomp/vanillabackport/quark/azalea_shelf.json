@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "everycomp:vanillabackport/quark/azalea_shelf"
+    }
+  ],
+  "result": {
+    "id": "caverns_and_chasms:azalea_shelf",
+    "count": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "suppsquared:quark/item_shelf_azalea"
+    }
+  ],
+  "result": {
+    "id": "suppsquared:caverns_and_chasms/item_shelf_azalea",
+    "count": 1
+  }
+}

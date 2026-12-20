@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "caverns_and_chasms:granite_brick_stairs"
+    }
+  ],
+  "result": {
+    "id": "quark:granite_bricks_stairs",
+    "count": 1
+  }
+}

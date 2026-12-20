@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "everycomp:hc/quark/azalea_pillar_trim"
+    }
+  ],
+  "result": {
+    "id": "everycomp:hc/caverns_and_chasms/azalea_pillar_trim",
+    "count": 1
+  }
+}

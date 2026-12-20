@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "caverns_and_chasms:cobblestone_bricks"
+    }
+  ],
+  "result": {
+    "id": "quark:cobblestone_bricks",
+    "count": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "caverns_and_chasms:mossy_cobblestone_brick_wall"
+    }
+  ],
+  "result": {
+    "id": "quark:mossy_cobblestone_bricks_wall",
+    "count": 1
+  }
+}

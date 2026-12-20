@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "everycomp:tf/quark/azalea_banister"
+    }
+  ],
+  "result": {
+    "id": "everycomp:tf/caverns_and_chasms/azalea_banister",
+    "count": 1
+  }
+}

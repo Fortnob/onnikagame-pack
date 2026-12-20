@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "drying_rack",
+  "key": {
+    "-": {
+      "item": "twilightforest:time_slab"
+    },
+    "s": {
+      "item": "minecraft:string"
+    }
+  },
+  "pattern": [
+    "---",
+    "s s"
+  ],
+  "result": {
+    "count": 1,
+    "id": "twilightforest:time_drying_rack"
+  }
+}

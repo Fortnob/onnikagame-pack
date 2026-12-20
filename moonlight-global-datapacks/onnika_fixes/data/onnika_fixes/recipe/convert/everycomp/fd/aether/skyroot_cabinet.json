@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "everycomp:fd/aether/skyroot_cabinet"
+    }
+  ],
+  "result": {
+    "id": "aethersdelight:skyroot_cabinet",
+    "count": 1
+  }
+}

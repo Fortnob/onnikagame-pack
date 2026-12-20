@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "irons_spellbooks:nether_brick_pillar"
+    }
+  ],
+  "result": {
+    "id": "netherexp:nether_brick_pillar",
+    "count": 1
+  }
+}

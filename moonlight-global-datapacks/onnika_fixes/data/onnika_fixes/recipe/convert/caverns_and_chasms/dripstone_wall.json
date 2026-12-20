@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "caverns_and_chasms:dripstone_wall"
+    }
+  ],
+  "result": {
+    "id": "quark:dripstone_block_wall",
+    "count": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "minecraft:copper_boots"
+    }
+  ],
+  "result": {
+    "id": "caverns_and_chasms:copper_boots",
+    "count": 1
+  }
+}

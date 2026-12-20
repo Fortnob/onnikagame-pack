@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "quark:mangrove_bookshelf"
+    }
+  ],
+  "result": {
+    "id": "hollowmarch:mangrove_bookshelf",
+    "count": 1
+  }
+}

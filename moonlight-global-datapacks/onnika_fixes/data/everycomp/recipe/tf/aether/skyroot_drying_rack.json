@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "group": "drying_rack",
+  "key": {
+    "-": {
+      "item": "aether:skyroot_slab"
+    },
+    "s": {
+      "item": "minecraft:string"
+    }
+  },
+  "pattern": [
+    "---",
+    "s s"
+  ],
+  "result": {
+    "count": 1,
+    "id": "everycomp:tf/aether/skyroot_drying_rack"
+  }
+}

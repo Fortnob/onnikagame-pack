@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "everycomp:fd/twilightforest/transformation_cabinet"
+    }
+  ],
+  "result": {
+    "id": "twilightdelight:transformation_cabinet",
+    "count": 1
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "minecraft:copper_nautilus_armor"
+    }
+  ],
+  "result": {
+    "id": "caverns_and_chasms:copper_nautilus_armor",
+    "count": 1
+  }
+}

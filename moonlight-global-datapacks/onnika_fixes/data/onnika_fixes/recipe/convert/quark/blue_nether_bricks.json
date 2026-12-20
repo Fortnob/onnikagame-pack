@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "quark:blue_nether_bricks"
+    }
+  ],
+  "result": {
+    "id": "netherexp:blue_nether_bricks",
+    "count": 1
+  }
+}

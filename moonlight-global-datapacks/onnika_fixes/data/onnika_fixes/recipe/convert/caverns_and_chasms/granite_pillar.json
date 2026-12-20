@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "caverns_and_chasms:granite_pillar"
+    }
+  ],
+  "result": {
+    "id": "create:granite_pillar",
+    "count": 1
+  }
+}

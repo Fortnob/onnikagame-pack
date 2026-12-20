@@ -1,0 +1,37 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "naturalist:duck_egg",
+      "required": false
+    },
+    {
+      "id": "naturalist:ostrich_egg",
+      "required": false
+    },
+    {
+      "id": "naturalist:alligator_egg",
+      "required": false
+    },
+    {
+      "id": "naturalist:tortoise_egg",
+      "required": false
+    },
+    {
+      "id": "deep_aether:quail_egg",
+      "required": false
+    },
+    {
+      "id": "minecraft:blue_egg",
+      "required": false
+    },
+    {
+      "id": "minecraft:brown_egg",
+      "required": false
+    },
+    {
+      "id": "unusualend:ender_firefly_egg",
+      "required": false
+    }
+  ]
+}

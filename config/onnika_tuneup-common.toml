@@ -255,3 +255,7 @@
 	# Default: 160
 	# Range: 0 ~ 2048
 	bridgeSpacing = 160
+	#Every paraglider lasts this many times as long as the Gliders mod makes it (1 = unchanged). Takes effect at game start.
+	# Default: 3
+	# Range: 1 ~ 10
+	gliderDurability = 3

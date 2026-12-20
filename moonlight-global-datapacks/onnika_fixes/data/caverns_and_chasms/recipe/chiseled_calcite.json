@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "A",
+    "A"
+  ],
+  "key": {
+    "A": {
+      "item": "quark:polished_calcite_slab"
+    }
+  },
+  "result": {
+    "id": "caverns_and_chasms:chiseled_calcite",
+    "count": 1
+  }
+}

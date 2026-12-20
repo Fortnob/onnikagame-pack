@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "caverns_and_chasms:exposed_copper_bars"
+    }
+  ],
+  "result": {
+    "id": "minecraft:exposed_copper_bars",
+    "count": 1
+  }
+}

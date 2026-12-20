@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "quark:warped_bookshelf"
+    }
+  ],
+  "result": {
+    "id": "hollowmarch:warped_bookshelf",
+    "count": 1
+  }
+}

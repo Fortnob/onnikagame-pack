@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "caverns_and_chasms:chiseled_calcite_bricks"
+    }
+  ],
+  "result": {
+    "id": "quark:chiseled_calcite_bricks",
+    "count": 1
+  }
+}

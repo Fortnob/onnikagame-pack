@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "quark:hollow_spruce_log"
+    }
+  ],
+  "result": {
+    "id": "twilightforest:hollow_spruce_log",
+    "count": 1
+  }
+}

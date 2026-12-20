@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "AAA",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "item": "quark:polished_dripstone"
+    }
+  },
+  "result": {
+    "id": "caverns_and_chasms:polished_dripstone_wall",
+    "count": 6
+  }
+}

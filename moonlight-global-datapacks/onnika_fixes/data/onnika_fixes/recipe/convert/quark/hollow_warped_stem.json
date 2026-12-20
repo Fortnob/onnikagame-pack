@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "quark:hollow_warped_stem"
+    }
+  ],
+  "result": {
+    "id": "twilightforest:hollow_warped_stem",
+    "count": 1
+  }
+}

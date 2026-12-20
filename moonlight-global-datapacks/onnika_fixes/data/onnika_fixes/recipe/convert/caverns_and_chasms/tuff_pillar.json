@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "caverns_and_chasms:tuff_pillar"
+    }
+  ],
+  "result": {
+    "id": "create:tuff_pillar",
+    "count": 1
+  }
+}

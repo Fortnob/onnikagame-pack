@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "caverns_and_chasms:polished_dripstone"
+    }
+  ],
+  "result": {
+    "id": "quark:polished_dripstone",
+    "count": 1
+  }
+}

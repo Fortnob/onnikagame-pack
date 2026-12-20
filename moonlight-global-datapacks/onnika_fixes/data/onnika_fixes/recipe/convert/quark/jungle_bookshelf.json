@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "quark:jungle_bookshelf"
+    }
+  ],
+  "result": {
+    "id": "hollowmarch:jungle_bookshelf",
+    "count": 1
+  }
+}

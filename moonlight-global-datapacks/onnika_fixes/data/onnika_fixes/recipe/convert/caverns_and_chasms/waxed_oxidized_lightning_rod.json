@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "caverns_and_chasms:waxed_oxidized_lightning_rod"
+    }
+  ],
+  "result": {
+    "id": "minecraft:waxed_oxidized_lightning_rod",
+    "count": 1
+  }
+}

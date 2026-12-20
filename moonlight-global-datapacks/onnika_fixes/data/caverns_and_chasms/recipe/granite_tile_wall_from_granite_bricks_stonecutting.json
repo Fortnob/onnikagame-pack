@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "quark:granite_bricks"
+  },
+  "result": {
+    "id": "caverns_and_chasms:granite_tile_wall",
+    "count": 1
+  }
+}

@@ -251,7 +251,7 @@
 	#Blazes will visibly become dimmer the lower their health is much like Minecraft: Dungeons
 	diminishingBlazes = true
 	#Magma Cube textures will scale with the model and conform to pixel consistency
-	pixelConsistentMagmaCubes = true
+	pixelConsistentMagmaCubes = false
 	#The minimum amount of shotgun pellets fired from a vessel
 	# Default: 16
 	# Range: > 0
@@ -685,7 +685,7 @@
 	#Cierge of Treachery will produce red haze and sparkle particles
 	ciergeOfTreacheryParticles = true
 	#Replaces all flame particles with animated ones from Minecraft: Dungeons
-	dungeonsFlameParticles = true
+	dungeonsFlameParticles = false
 	#Replaces the ugly fire texture when mobs are burning with particles based on Minecraft: Dungeons
 	improvedBurnParticles = true
 	#Mobs on fire will pulse a glow corresponding to the fire type they are on

@@ -176,6 +176,778 @@
     {
       "id": "yo_hooks:copper_hook_head",
       "required": false
+    },
+    {
+      "id": "caverns_and_chasms:andesite_brick_slab",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:andesite_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:andesite_brick_wall",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:andesite_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:andesite_pillar",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:calcite_brick_slab",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:calcite_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:calcite_brick_wall",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:calcite_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:calcite_pillar",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:calcite_slab",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:calcite_stairs",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:calcite_wall",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:chiseled_calcite_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:chiseled_dripstone_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:cobblestone_brick_slab",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:cobblestone_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:cobblestone_brick_wall",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:cobblestone_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:copper_bars",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:copper_chain",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:copper_lantern",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:diorite_brick_slab",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:diorite_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:diorite_brick_wall",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:diorite_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:diorite_pillar",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:dripstone_brick_slab",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:dripstone_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:dripstone_brick_wall",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:dripstone_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:dripstone_slab",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:dripstone_stairs",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:dripstone_wall",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:exposed_copper_bars",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:exposed_copper_chain",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:exposed_copper_lantern",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:exposed_lightning_rod",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:golden_bars",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:granite_brick_slab",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:granite_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:granite_brick_wall",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:granite_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:granite_pillar",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:mossy_cobblestone_brick_slab",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:mossy_cobblestone_brick_stairs",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:mossy_cobblestone_brick_wall",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:mossy_cobblestone_bricks",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:oxidized_copper_bars",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:oxidized_copper_chain",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:oxidized_copper_lantern",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:oxidized_lightning_rod",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:polished_calcite",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:polished_calcite_slab",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:polished_calcite_stairs",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:polished_dripstone",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:polished_dripstone_slab",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:polished_dripstone_stairs",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:tuff_pillar",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_copper_bars",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_copper_chain",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_copper_lantern",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_exposed_copper_bars",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_exposed_copper_chain",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_exposed_copper_lantern",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_exposed_lightning_rod",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_lightning_rod",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_oxidized_copper_bars",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_oxidized_copper_chain",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_oxidized_copper_lantern",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_oxidized_lightning_rod",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_weathered_copper_bars",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_weathered_copper_chain",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_weathered_copper_lantern",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:waxed_weathered_lightning_rod",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:weathered_copper_bars",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:weathered_copper_chain",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:weathered_copper_lantern",
+      "required": false
+    },
+    {
+      "id": "caverns_and_chasms:weathered_lightning_rod",
+      "required": false
+    },
+    {
+      "id": "everycomp:c/quark/azalea_window",
+      "required": false
+    },
+    {
+      "id": "everycomp:c/quark/azalea_window_pane",
+      "required": false
+    },
+    {
+      "id": "everycomp:fd/aether/skyroot_cabinet",
+      "required": false
+    },
+    {
+      "id": "everycomp:fd/quark/azalea_cabinet",
+      "required": false
+    },
+    {
+      "id": "everycomp:fd/twilightforest/canopy_cabinet",
+      "required": false
+    },
+    {
+      "id": "everycomp:fd/twilightforest/dark_cabinet",
+      "required": false
+    },
+    {
+      "id": "everycomp:fd/twilightforest/mangrove_cabinet",
+      "required": false
+    },
+    {
+      "id": "everycomp:fd/twilightforest/mining_cabinet",
+      "required": false
+    },
+    {
+      "id": "everycomp:fd/twilightforest/sorting_cabinet",
+      "required": false
+    },
+    {
+      "id": "everycomp:fd/twilightforest/time_cabinet",
+      "required": false
+    },
+    {
+      "id": "everycomp:fd/twilightforest/transformation_cabinet",
+      "required": false
+    },
+    {
+      "id": "everycomp:fd/twilightforest/twilight_oak_cabinet",
+      "required": false
+    },
+    {
+      "id": "everycomp:hc/quark/azalea_bench",
+      "required": false
+    },
+    {
+      "id": "everycomp:hc/quark/azalea_chair",
+      "required": false
+    },
+    {
+      "id": "everycomp:hc/quark/azalea_corner_trim",
+      "required": false
+    },
+    {
+      "id": "everycomp:hc/quark/azalea_couch",
+      "required": false
+    },
+    {
+      "id": "everycomp:hc/quark/azalea_counter",
+      "required": false
+    },
+    {
+      "id": "everycomp:hc/quark/azalea_cupboard",
+      "required": false
+    },
+    {
+      "id": "everycomp:hc/quark/azalea_desk",
+      "required": false
+    },
+    {
+      "id": "everycomp:hc/quark/azalea_dining_bench",
+      "required": false
+    },
+    {
+      "id": "everycomp:hc/quark/azalea_drawer",
+      "required": false
+    },
+    {
+      "id": "everycomp:hc/quark/azalea_fancy_bed",
+      "required": false
+    },
+    {
+      "id": "everycomp:hc/quark/azalea_nightstand",
+      "required": false
+    },
+    {
+      "id": "everycomp:hc/quark/azalea_pillar_trim",
+      "required": false
+    },
+    {
+      "id": "everycomp:hc/quark/azalea_side_table",
+      "required": false
+    },
+    {
+      "id": "everycomp:hc/quark/azalea_table",
+      "required": false
+    },
+    {
+      "id": "everycomp:q/caverns_and_chasms/azalea_bookshelf",
+      "required": false
+    },
+    {
+      "id": "everycomp:q/caverns_and_chasms/azalea_chest",
+      "required": false
+    },
+    {
+      "id": "everycomp:q/caverns_and_chasms/azalea_ladder",
+      "required": false
+    },
+    {
+      "id": "everycomp:tf/quark/azalea_banister",
+      "required": false
+    },
+    {
+      "id": "everycomp:tf/quark/azalea_drying_rack",
+      "required": false
+    },
+    {
+      "id": "everycomp:vanillabackport/quark/azalea_shelf",
+      "required": false
+    },
+    {
+      "id": "hybrid_aquatic:bone_fence",
+      "required": false
+    },
+    {
+      "id": "irons_spellbooks:nether_brick_pillar",
+      "required": false
+    },
+    {
+      "id": "minecraft:copper_axe",
+      "required": false
+    },
+    {
+      "id": "minecraft:copper_boots",
+      "required": false
+    },
+    {
+      "id": "minecraft:copper_chestplate",
+      "required": false
+    },
+    {
+      "id": "minecraft:copper_helmet",
+      "required": false
+    },
+    {
+      "id": "minecraft:copper_hoe",
+      "required": false
+    },
+    {
+      "id": "minecraft:copper_horse_armor",
+      "required": false
+    },
+    {
+      "id": "minecraft:copper_leggings",
+      "required": false
+    },
+    {
+      "id": "minecraft:copper_nautilus_armor",
+      "required": false
+    },
+    {
+      "id": "minecraft:copper_pickaxe",
+      "required": false
+    },
+    {
+      "id": "minecraft:copper_shovel",
+      "required": false
+    },
+    {
+      "id": "minecraft:copper_sword",
+      "required": false
+    },
+    {
+      "id": "minecraft:netherite_horse_armor",
+      "required": false
+    },
+    {
+      "id": "quark:acacia_bookshelf",
+      "required": false
+    },
+    {
+      "id": "quark:andesite_pillar",
+      "required": false
+    },
+    {
+      "id": "quark:azalea_boat",
+      "required": false
+    },
+    {
+      "id": "quark:azalea_bookshelf",
+      "required": false
+    },
+    {
+      "id": "quark:azalea_button",
+      "required": false
+    },
+    {
+      "id": "quark:azalea_chest",
+      "required": false
+    },
+    {
+      "id": "quark:azalea_chest_boat",
+      "required": false
+    },
+    {
+      "id": "quark:azalea_door",
+      "required": false
+    },
+    {
+      "id": "quark:azalea_fence",
+      "required": false
+    },
+    {
+      "id": "quark:azalea_fence_gate",
+      "required": false
+    },
+    {
+      "id": "quark:azalea_hanging_sign",
+      "required": false
+    },
+    {
+      "id": "quark:azalea_ladder",
+      "required": false
+    },
+    {
+      "id": "quark:azalea_log",
+      "required": false
+    },
+    {
+      "id": "quark:azalea_planks",
+      "required": false
+    },
+    {
+      "id": "quark:azalea_planks_slab",
+      "required": false
+    },
+    {
+      "id": "quark:azalea_planks_stairs",
+      "required": false
+    },
+    {
+      "id": "quark:azalea_pressure_plate",
+      "required": false
+    },
+    {
+      "id": "quark:azalea_sign",
+      "required": false
+    },
+    {
+      "id": "quark:azalea_trapdoor",
+      "required": false
+    },
+    {
+      "id": "quark:azalea_wood",
+      "required": false
+    },
+    {
+      "id": "quark:bamboo_bookshelf",
+      "required": false
+    },
+    {
+      "id": "quark:birch_bookshelf",
+      "required": false
+    },
+    {
+      "id": "quark:blue_nether_bricks",
+      "required": false
+    },
+    {
+      "id": "quark:blue_nether_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "quark:blue_nether_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "quark:blue_nether_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "quark:calcite_pillar",
+      "required": false
+    },
+    {
+      "id": "quark:charcoal_block",
+      "required": false
+    },
+    {
+      "id": "quark:cherry_bookshelf",
+      "required": false
+    },
+    {
+      "id": "quark:chorus_fruit_block",
+      "required": false
+    },
+    {
+      "id": "quark:crimson_bookshelf",
+      "required": false
+    },
+    {
+      "id": "quark:dark_oak_bookshelf",
+      "required": false
+    },
+    {
+      "id": "quark:diorite_pillar",
+      "required": false
+    },
+    {
+      "id": "quark:dripstone_pillar",
+      "required": false
+    },
+    {
+      "id": "quark:granite_pillar",
+      "required": false
+    },
+    {
+      "id": "quark:gunpowder_sack",
+      "required": false
+    },
+    {
+      "id": "quark:hollow_acacia_log",
+      "required": false
+    },
+    {
+      "id": "quark:hollow_birch_log",
+      "required": false
+    },
+    {
+      "id": "quark:hollow_cherry_log",
+      "required": false
+    },
+    {
+      "id": "quark:hollow_crimson_stem",
+      "required": false
+    },
+    {
+      "id": "quark:hollow_dark_oak_log",
+      "required": false
+    },
+    {
+      "id": "quark:hollow_jungle_log",
+      "required": false
+    },
+    {
+      "id": "quark:hollow_mangrove_log",
+      "required": false
+    },
+    {
+      "id": "quark:hollow_oak_log",
+      "required": false
+    },
+    {
+      "id": "quark:hollow_spruce_log",
+      "required": false
+    },
+    {
+      "id": "quark:hollow_warped_stem",
+      "required": false
+    },
+    {
+      "id": "quark:iron_ladder",
+      "required": false
+    },
+    {
+      "id": "quark:jungle_bookshelf",
+      "required": false
+    },
+    {
+      "id": "quark:limestone_pillar",
+      "required": false
+    },
+    {
+      "id": "quark:mangrove_bookshelf",
+      "required": false
+    },
+    {
+      "id": "quark:netherrack_bricks",
+      "required": false
+    },
+    {
+      "id": "quark:netherrack_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "quark:netherrack_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "quark:netherrack_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "quark:spruce_bookshelf",
+      "required": false
+    },
+    {
+      "id": "quark:stone_lamp",
+      "required": false
+    },
+    {
+      "id": "quark:stripped_azalea_log",
+      "required": false
+    },
+    {
+      "id": "quark:stripped_azalea_wood",
+      "required": false
+    },
+    {
+      "id": "quark:warped_bookshelf",
+      "required": false
+    },
+    {
+      "id": "snowyspirit:quark/sled_azalea",
+      "required": false
+    },
+    {
+      "id": "supplementaries:lapis_bricks",
+      "required": false
+    },
+    {
+      "id": "supplementaries:lapis_bricks_slab",
+      "required": false
+    },
+    {
+      "id": "supplementaries:lapis_bricks_stairs",
+      "required": false
+    },
+    {
+      "id": "supplementaries:lapis_bricks_wall",
+      "required": false
+    },
+    {
+      "id": "supplementaries:quark/cannon_boat_azalea",
+      "required": false
+    },
+    {
+      "id": "supplementaries:quark/way_sign_azalea",
+      "required": false
+    },
+    {
+      "id": "suppsquared:copper_lantern",
+      "required": false
+    },
+    {
+      "id": "suppsquared:quark/item_shelf_azalea",
+      "required": false
     }
   ]
 }

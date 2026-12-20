@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "everycomp:q/caverns_and_chasms/azalea_bookshelf"
+    }
+  ],
+  "result": {
+    "id": "caverns_and_chasms:azalea_bookshelf",
+    "count": 1
+  }
+}

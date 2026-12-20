@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "supplementaries:quark/cannon_boat_azalea"
+    }
+  ],
+  "result": {
+    "id": "supplementaries:caverns_and_chasms/cannon_boat_azalea",
+    "count": 1
+  }
+}

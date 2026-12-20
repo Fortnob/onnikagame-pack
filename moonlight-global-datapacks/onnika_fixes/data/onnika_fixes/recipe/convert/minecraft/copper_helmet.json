@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "minecraft:copper_helmet"
+    }
+  ],
+  "result": {
+    "id": "caverns_and_chasms:copper_helmet",
+    "count": 1
+  }
+}

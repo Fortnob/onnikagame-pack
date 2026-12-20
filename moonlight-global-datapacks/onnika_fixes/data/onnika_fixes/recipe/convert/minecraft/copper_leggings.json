@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "minecraft:copper_leggings"
+    }
+  ],
+  "result": {
+    "id": "caverns_and_chasms:copper_leggings",
+    "count": 1
+  }
+}

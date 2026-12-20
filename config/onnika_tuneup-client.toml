@@ -7,6 +7,10 @@
 	#buffer drawn, creating short-lived objects each time. This reads the same state directly.
 	#Nothing looks different.
 	irisDistantHorizonsLookup = true
+	#With a shader pack on, the beam of an optical sensor or laser pointer is drawn with the game's plain
+	#textured shader, which shader packs handle. Simulated's own laser shader can come out black or invisible
+	#under a shader pack (seen on a Mac with Complementary). Without a shader pack nothing changes.
+	plainLaserUnderShaders = true
 
 [shadows]
 	#With shaders on, every nearby mob and player is drawn a second time into the shadow map.

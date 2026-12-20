@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "AA",
+    "AA"
+  ],
+  "key": {
+    "A": {
+      "item": "quark:mossy_cobblestone_bricks"
+    }
+  },
+  "result": {
+    "id": "caverns_and_chasms:mossy_cobblestone_tiles",
+    "count": 4
+  }
+}

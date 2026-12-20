@@ -1,0 +1,353 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "AAA",
+    "BCB",
+    "AAA"
+  ],
+  "key": {
+    "A": {
+      "item": "caverns_and_chasms:azalea_slab"
+    },
+    "B": {
+      "item": "caverns_and_chasms:azalea_planks"
+    },
+    "C": [
+      {
+        "item": "minecraft:chest"
+      },
+      {
+        "item": "minecraft:ender_chest"
+      },
+      {
+        "item": "minecraft:trapped_chest"
+      },
+      {
+        "item": "twilightforest:twilight_oak_trapped_chest"
+      },
+      {
+        "item": "twilightforest:canopy_trapped_chest"
+      },
+      {
+        "item": "twilightforest:mangrove_trapped_chest"
+      },
+      {
+        "item": "twilightforest:dark_trapped_chest"
+      },
+      {
+        "item": "twilightforest:time_trapped_chest"
+      },
+      {
+        "item": "twilightforest:transformation_trapped_chest"
+      },
+      {
+        "item": "twilightforest:mining_trapped_chest"
+      },
+      {
+        "item": "twilightforest:sorting_trapped_chest"
+      },
+      {
+        "item": "caverns_and_chasms:trapped_azalea_chest"
+      },
+      {
+        "item": "everycomp:q/deeperdarker/trapped_bloom_chest"
+      },
+      {
+        "item": "everycomp:q/twilightforest/trapped_mangrove_chest"
+      },
+      {
+        "item": "everycomp:q/minecraft/trapped_pale_oak_chest"
+      },
+      {
+        "item": "everycomp:q/twilightforest/trapped_time_chest"
+      },
+      {
+        "item": "everycomp:q/twilightforest/trapped_transformation_chest"
+      },
+      {
+        "item": "everycomp:q/aether/trapped_skyroot_chest"
+      },
+      {
+        "item": "everycomp:q/cataclysm/trapped_chorus_chest"
+      },
+      {
+        "item": "everycomp:q/twilightforest/trapped_sorting_chest"
+      },
+      {
+        "item": "everycomp:q/mynethersdelight/trapped_powdery_chest"
+      },
+      {
+        "item": "everycomp:q/twilightforest/trapped_mining_chest"
+      },
+      {
+        "item": "everycomp:q/unusualend/trapped_chorus_nest_chest"
+      },
+      {
+        "item": "everycomp:q/deep_aether/trapped_conberry_chest"
+      },
+      {
+        "item": "everycomp:q/twilightforest/trapped_canopy_chest"
+      },
+      {
+        "item": "everycomp:q/netherexp/trapped_claret_chest"
+      },
+      {
+        "item": "everycomp:q/deep_aether/trapped_roseroot_chest"
+      },
+      {
+        "item": "everycomp:q/moresnifferflowers/trapped_corrupted_chest"
+      },
+      {
+        "item": "everycomp:q/deep_aether/trapped_cruderoot_chest"
+      },
+      {
+        "item": "everycomp:q/moresnifferflowers/trapped_vivicus_chest"
+      },
+      {
+        "item": "everycomp:q/deeperdarker/trapped_echo_chest"
+      },
+      {
+        "item": "everycomp:q/phantasm/trapped_pream_chest"
+      },
+      {
+        "item": "everycomp:q/minecraft/trapped_poplar_chest"
+      },
+      {
+        "item": "everycomp:q/deep_aether/trapped_sunroot_chest"
+      },
+      {
+        "item": "everycomp:q/twilightforest/trapped_dark_chest"
+      },
+      {
+        "item": "everycomp:q/deep_aether/trapped_yagroot_chest"
+      },
+      {
+        "item": "everycomp:q/betterarcheology/trapped_rotten_chest"
+      },
+      {
+        "item": "everycomp:q/hybrid_aquatic/trapped_driftwood_chest"
+      },
+      {
+        "item": "everycomp:q/twilightforest/trapped_twilight_oak_chest"
+      },
+      {
+        "item": "everycomp:q/caverns_and_chasms/trapped_azalea_chest"
+      },
+      {
+        "item": "quark:trapped_oak_chest"
+      },
+      {
+        "item": "quark:trapped_spruce_chest"
+      },
+      {
+        "item": "quark:trapped_birch_chest"
+      },
+      {
+        "item": "quark:trapped_jungle_chest"
+      },
+      {
+        "item": "quark:trapped_acacia_chest"
+      },
+      {
+        "item": "quark:trapped_dark_oak_chest"
+      },
+      {
+        "item": "quark:trapped_warped_chest"
+      },
+      {
+        "item": "quark:trapped_crimson_chest"
+      },
+      {
+        "item": "quark:trapped_azalea_chest"
+      },
+      {
+        "item": "quark:trapped_blossom_chest"
+      },
+      {
+        "item": "quark:trapped_mangrove_chest"
+      },
+      {
+        "item": "quark:trapped_ancient_chest"
+      },
+      {
+        "item": "quark:trapped_cherry_chest"
+      },
+      {
+        "item": "quark:trapped_bamboo_chest"
+      },
+      {
+        "item": "quark:trapped_nether_brick_chest"
+      },
+      {
+        "item": "quark:trapped_purpur_chest"
+      },
+      {
+        "item": "quark:trapped_prismarine_chest"
+      },
+      {
+        "item": "twilightforest:twilight_oak_chest"
+      },
+      {
+        "item": "twilightforest:canopy_chest"
+      },
+      {
+        "item": "twilightforest:mangrove_chest"
+      },
+      {
+        "item": "twilightforest:dark_chest"
+      },
+      {
+        "item": "twilightforest:time_chest"
+      },
+      {
+        "item": "twilightforest:transformation_chest"
+      },
+      {
+        "item": "twilightforest:mining_chest"
+      },
+      {
+        "item": "twilightforest:sorting_chest"
+      },
+      {
+        "item": "caverns_and_chasms:azalea_chest"
+      },
+      {
+        "item": "everycomp:q/deeperdarker/bloom_chest"
+      },
+      {
+        "item": "everycomp:q/unusualend/chorus_nest_chest"
+      },
+      {
+        "item": "everycomp:q/deep_aether/conberry_chest"
+      },
+      {
+        "item": "everycomp:q/twilightforest/mangrove_chest"
+      },
+      {
+        "item": "everycomp:q/netherexp/claret_chest"
+      },
+      {
+        "item": "everycomp:q/minecraft/pale_oak_chest"
+      },
+      {
+        "item": "everycomp:q/deep_aether/roseroot_chest"
+      },
+      {
+        "item": "everycomp:q/moresnifferflowers/corrupted_chest"
+      },
+      {
+        "item": "everycomp:q/deep_aether/cruderoot_chest"
+      },
+      {
+        "item": "everycomp:q/aether/skyroot_chest"
+      },
+      {
+        "item": "everycomp:q/moresnifferflowers/vivicus_chest"
+      },
+      {
+        "item": "everycomp:q/cataclysm/chorus_chest"
+      },
+      {
+        "item": "everycomp:q/deeperdarker/echo_chest"
+      },
+      {
+        "item": "everycomp:q/phantasm/pream_chest"
+      },
+      {
+        "item": "everycomp:q/minecraft/poplar_chest"
+      },
+      {
+        "item": "everycomp:q/deep_aether/sunroot_chest"
+      },
+      {
+        "item": "everycomp:q/deep_aether/yagroot_chest"
+      },
+      {
+        "item": "everycomp:q/betterarcheology/rotten_chest"
+      },
+      {
+        "item": "everycomp:q/hybrid_aquatic/driftwood_chest"
+      },
+      {
+        "item": "everycomp:q/mynethersdelight/powdery_chest"
+      },
+      {
+        "item": "quark:oak_chest"
+      },
+      {
+        "item": "quark:spruce_chest"
+      },
+      {
+        "item": "quark:birch_chest"
+      },
+      {
+        "item": "quark:jungle_chest"
+      },
+      {
+        "item": "quark:acacia_chest"
+      },
+      {
+        "item": "quark:dark_oak_chest"
+      },
+      {
+        "item": "quark:warped_chest"
+      },
+      {
+        "item": "quark:crimson_chest"
+      },
+      {
+        "item": "quark:blossom_chest"
+      },
+      {
+        "item": "quark:mangrove_chest"
+      },
+      {
+        "item": "quark:ancient_chest"
+      },
+      {
+        "item": "quark:cherry_chest"
+      },
+      {
+        "item": "quark:bamboo_chest"
+      },
+      {
+        "item": "minecraft:copper_chest"
+      },
+      {
+        "item": "minecraft:exposed_copper_chest"
+      },
+      {
+        "item": "minecraft:weathered_copper_chest"
+      },
+      {
+        "item": "minecraft:oxidized_copper_chest"
+      },
+      {
+        "item": "minecraft:waxed_copper_chest"
+      },
+      {
+        "item": "minecraft:waxed_exposed_copper_chest"
+      },
+      {
+        "item": "minecraft:waxed_weathered_copper_chest"
+      },
+      {
+        "item": "minecraft:waxed_oxidized_copper_chest"
+      },
+      {
+        "item": "quark:nether_brick_chest"
+      },
+      {
+        "item": "quark:purpur_chest"
+      },
+      {
+        "item": "quark:prismarine_chest"
+      }
+    ]
+  },
+  "result": {
+    "id": "everycomp:hc/quark/azalea_shelf",
+    "count": 2
+  }
+}

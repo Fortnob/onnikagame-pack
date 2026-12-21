@@ -10413,6 +10413,10 @@ file = "moonlight-global-datapacks/onnika_fixes/data/minecraft/recipe/waxed_copp
 hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
 
 [[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/minecraft/worldgen/density_function/overworld/caves/entrances.json"
+hash = "9810fd3802685c0f9b3fb2b52147a8bb5d91c8e7425d57ce0f3d48d81c34f8ba"
+
+[[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/minecraft/worldgen/template_pool/cook_additions_1_pool.json"
 hash = "becc6172ebb3230ff228939c6503eb7eeb55c2bbf6e15e2f3d93593456df6ba6"
 

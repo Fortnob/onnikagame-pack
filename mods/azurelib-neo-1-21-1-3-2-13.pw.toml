@@ -1,0 +1,8 @@
+name = "azurelib-neo-1.21.1-3.2.13"
+filename = "azurelib-neo-1.21.1-3.2.13.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7zlUOZvb/versions/NltVzWSZ/azurelib-neo-1.21.1-3.2.13.jar"
+hash-format = "sha512"
+hash = "81f6fdd133ddded84d9ec11250c7313ffc1e435196c45b2879ffeaced43e9cd851b62f9c57d208f0db4c17eb5c18a7d01f7cbb67cb5270b7518a7c3dc97d27ca"

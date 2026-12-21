@@ -337,7 +337,7 @@
 	#running as a tunnel under a mountain drains the mountain streams into itself; they reach it
 	#underground. Off = the old sheer drop, and mountain rivers ignore lowland tunnels.
 	#New chunks only.
-	mountainRiverTunnels = false
+	mountainRiverTunnels = true
 	#How often a mountain river goes into a hillside, on slopes with room for a tunnel.
 	#RARE, NORMAL (default), COMMON = about twice as many as NORMAL, OFTEN = wherever the ground has
 	#room for one. Only with mountainRiverTunnels on. New chunks only.
@@ -643,4 +643,4 @@
 	#On the main menu, the first time the game starts with the mod: ask, with pictures, which lowland
 	#rivers (lowlandRiverStyle) and whether mountain rivers may go underground (mountainRiverTunnels).
 	#Answered or skipped, it turns itself off; set it back to true to be asked again.
-	riverQuestions = true
+	riverQuestions = false

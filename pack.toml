@@ -1,12 +1,12 @@
 name = "OnnikaGame"
 author = "Onnika"
-version = "1.6.64"
+version = "1.6.65"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "b29ad4f1c67ac6327eeb33f8400d49c8501150fc447d91f1f8edea4e5448c1bf"
+hash = "00ba3756f519c9d5f502554e9d51773ef348651a74e3ef33a3d38ad97ee58c12"
 
 [versions]
 minecraft = "1.21.1"

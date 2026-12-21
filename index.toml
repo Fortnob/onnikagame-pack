@@ -1182,7 +1182,7 @@ hash = "1a3bee95a96f082b8e97cccbce30c1efe1352b616c78e06d5884fd4475668add"
 
 [[files]]
 file = "config/cwb.json"
-hash = "59df651d6ab8a40b5bd3311a1a588429148ed13926b5f8e0ea3e5e8b437ff983"
+hash = "604dccb377d60349902deabaea9880f41cc37d3abda301c5094a75cb29dc44d9"
 
 [[files]]
 file = "config/deep_aether-client.toml"
@@ -1222,7 +1222,7 @@ hash = "73ee72b678319124c3212f1fb81aec18b6bd77a27e33e71849e59a77f8e622bf"
 
 [[files]]
 file = "config/dynamicwaters-common.toml"
-hash = "ed481adb3ceefdfa0caa748bf2704c557f9d423dc23ee2b1f9c598cfe291a630"
+hash = "24928865fecfbedcbeec525606ebe4923746ddc41944fb6f57a2dfa8b68d77e0"
 
 [[files]]
 file = "config/dynamicwaters/riverbanks/README.md"

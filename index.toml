@@ -1182,7 +1182,7 @@ hash = "1a3bee95a96f082b8e97cccbce30c1efe1352b616c78e06d5884fd4475668add"
 
 [[files]]
 file = "config/cwb.json"
-hash = "604dccb377d60349902deabaea9880f41cc37d3abda301c5094a75cb29dc44d9"
+hash = "59df651d6ab8a40b5bd3311a1a588429148ed13926b5f8e0ea3e5e8b437ff983"
 
 [[files]]
 file = "config/deep_aether-client.toml"

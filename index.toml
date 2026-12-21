@@ -1182,7 +1182,7 @@ hash = "1a3bee95a96f082b8e97cccbce30c1efe1352b616c78e06d5884fd4475668add"
 
 [[files]]
 file = "config/cwb.json"
-hash = "f32b4b2393e6c45ef71fcce3486dda23733a49c250ba0c998783e5c222587393"
+hash = "59df651d6ab8a40b5bd3311a1a588429148ed13926b5f8e0ea3e5e8b437ff983"
 
 [[files]]
 file = "config/deep_aether-client.toml"
@@ -10414,7 +10414,7 @@ hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/minecraft/worldgen/density_function/overworld/caves/entrances.json"
-hash = "9810fd3802685c0f9b3fb2b52147a8bb5d91c8e7425d57ce0f3d48d81c34f8ba"
+hash = "1c2f82cffe622e8bebb60b47a9e9e22aa3f8709a54cc69dcbc2108982702d109"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/minecraft/worldgen/template_pool/cook_additions_1_pool.json"

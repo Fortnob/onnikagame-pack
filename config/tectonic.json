@@ -17,7 +17,7 @@
     // The distance in depth between the start and end of the depth cutoff. 0.1 means caves close over ~12 blocks, 0.0 means caves cut off at the `depth_cutoff_start` value immediately.
     "depth_cutoff_size": 0.1,
     // The depth noise value that caves stop generating. 0.1 cuts off caves ~12 blocks below the surface, 0.5 cuts off caves ~64 blocks below the surface.
-    "depth_cutoff_start": 0.1,
+    "depth_cutoff_start": -0.1,
     // Density added to noodle caves. Lower values = bigger noodle caves.
     "noodle_additive": -0.075,
     // The narrow, claustrophobic noodle-shaped caves.

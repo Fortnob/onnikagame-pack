@@ -6523,7 +6523,7 @@ hash = "d0f53223b1ddd0df7732560d39075ab3917d3e4b6ca53ed9a98ea60717d49ac9"
 
 [[files]]
 file = "config/tectonic.json"
-hash = "4f14925d221bebadc454a7d96a1bd948a3d3a2cb67b7d2611bf0710d93545185"
+hash = "7d7335df9ad2d2c2d7977ed8469c7469c5f5980791a440d1ecdf8369406497f5"
 
 [[files]]
 file = "config/terrablender.toml"

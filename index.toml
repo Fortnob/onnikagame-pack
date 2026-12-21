@@ -1182,7 +1182,7 @@ hash = "1a3bee95a96f082b8e97cccbce30c1efe1352b616c78e06d5884fd4475668add"
 
 [[files]]
 file = "config/cwb.json"
-hash = "59df651d6ab8a40b5bd3311a1a588429148ed13926b5f8e0ea3e5e8b437ff983"
+hash = "f32b4b2393e6c45ef71fcce3486dda23733a49c250ba0c998783e5c222587393"
 
 [[files]]
 file = "config/deep_aether-client.toml"
@@ -1222,7 +1222,7 @@ hash = "73ee72b678319124c3212f1fb81aec18b6bd77a27e33e71849e59a77f8e622bf"
 
 [[files]]
 file = "config/dynamicwaters-common.toml"
-hash = "28caa0649ca345f294aa82b9d53ca33078408b09b2ecf6c323b970389c8c22ef"
+hash = "ed481adb3ceefdfa0caa748bf2704c557f9d423dc23ee2b1f9c598cfe291a630"
 
 [[files]]
 file = "config/dynamicwaters/riverbanks/README.md"
@@ -7266,8 +7266,8 @@ hash = "8adb572a364924040d255415f82ac867805869d9d8aef953aabac5ba03fea43a"
 metafile = true
 
 [[files]]
-file = "mods/dynamicwaters-14-1-0-neoforge-1-21-1.pw.toml"
-hash = "cf6a42e8116a83bd013d967c2c6b4238b1f1db0d0ef4cdc597f4ca66fd61c89a"
+file = "mods/dynamicwaters-15-0-1-neoforge-1-21-1.pw.toml"
+hash = "2d53fd6ee80098b1cc39d8c06a431f4e653a68d7ea9f9e795e1802961cfc6dc9"
 metafile = true
 
 [[files]]
@@ -7787,7 +7787,7 @@ metafile = true
 
 [[files]]
 file = "mods/onnika_tuneup-0.1.0.jar"
-hash = "0303914cdf665ffc60606f110d9f039c5a2cbb9c8bf4c04414c51ba1047df0fe"
+hash = "13cd462051c306fa60c66456cb96e6ae47ba82bb408922943d696ae6cd90672f"
 
 [[files]]
 file = "mods/overflowingbars-v21-1-1-1-21-1-neoforge.pw.toml"

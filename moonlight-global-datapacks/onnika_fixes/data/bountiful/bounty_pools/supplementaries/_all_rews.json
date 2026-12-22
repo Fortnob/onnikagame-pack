@@ -8,10 +8,10 @@
       "content": "supplementaries:confetti_popper",
       "unitWorth": 300.0,
       "rarity": "RARE",
-      "weightMult": 0.15,
+      "weightMult": 0.1,
       "amount": {
-        "min": 1,
-        "max": 3
+        "min": 3,
+        "max": 12
       }
     },
     "supp_safe": {

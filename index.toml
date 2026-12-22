@@ -6023,7 +6023,7 @@ hash = "3d22c035f212734ebac6ce02312424a0e16a075a9e0b6d1a46d4cf17ff580b36"
 
 [[files]]
 file = "config/lithium.properties"
-hash = "1ad2a82ab9c2e79d033f0742230a0b9008bf1dc4c9721ea920037f48e4a6e820"
+hash = "1c1a06da11b6f035dc9b9856f3a6ba59a753d0d08454d4b6aeae5098fefa2565"
 
 [[files]]
 file = "config/lithostitched.json"
@@ -7787,7 +7787,7 @@ metafile = true
 
 [[files]]
 file = "mods/onnika_tuneup-0.1.0.jar"
-hash = "3aa1c5f687e309aaae5c7d186cf49446bfd73da946959323df20b7cec5ae1112"
+hash = "2dd783ba1ab3b11b0446749efb8a99ba993e01e8a35ca62d0770dad230b0927a"
 
 [[files]]
 file = "mods/overflowingbars-v21-1-1-1-21-1-neoforge.pw.toml"

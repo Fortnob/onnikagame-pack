@@ -1222,7 +1222,7 @@ hash = "73ee72b678319124c3212f1fb81aec18b6bd77a27e33e71849e59a77f8e622bf"
 
 [[files]]
 file = "config/dynamicwaters-common.toml"
-hash = "24928865fecfbedcbeec525606ebe4923746ddc41944fb6f57a2dfa8b68d77e0"
+hash = "39f0955597d426ddd2a30813c4b8ee43753adfb25057c6253171a3b1a8047209"
 
 [[files]]
 file = "config/dynamicwaters/riverbanks/README.md"
@@ -7787,7 +7787,7 @@ metafile = true
 
 [[files]]
 file = "mods/onnika_tuneup-0.1.0.jar"
-hash = "2dd783ba1ab3b11b0446749efb8a99ba993e01e8a35ca62d0770dad230b0927a"
+hash = "1eb06fb197c82315d6b12fe6979736d58a763036b70f3cab554077f9c5823451"
 
 [[files]]
 file = "mods/overflowingbars-v21-1-1-1-21-1-neoforge.pw.toml"

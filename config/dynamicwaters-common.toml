@@ -52,7 +52,7 @@
 	#A river carries its current on into the lake or sea it runs into, spreading and fading out
 	#over a few dozen blocks, and a lake's water is drawn into the river that leaves it.
 	#Off = the current stops dead where the river meets still water.
-	riverPlumes = true
+	riverPlumes = false
 	#The water speeds up toward the edge of a waterfall, the falling water pulls things down it,
 	#and in the pool at its foot the water boils out away from the fall while eddies along the
 	#banks run back toward it, so floating things go round there.

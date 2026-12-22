@@ -6127,7 +6127,7 @@ hash = "bfa343775801d4708d39e86b5fa4893a18185f190f2799a8b6ad828e96027073"
 
 [[files]]
 file = "config/netherexp-common.toml"
-hash = "f7828c07d9df01dcc98bcc619c2103b2a732ee0ade794c756720b4fc016c1c56"
+hash = "30b7217029883d25eb23a5759059b92d5207e3c52bb638c45e311612ec3ba00d"
 
 [[files]]
 file = "config/netherexp-startup.toml"
@@ -7787,7 +7787,7 @@ metafile = true
 
 [[files]]
 file = "mods/onnika_tuneup-0.1.0.jar"
-hash = "1eb06fb197c82315d6b12fe6979736d58a763036b70f3cab554077f9c5823451"
+hash = "82b792b7b74dd0074d576e5e720fcaac5c81a277dd5fb17dc051005a9dc4ca9c"
 
 [[files]]
 file = "mods/overflowingbars-v21-1-1-1-21-1-neoforge.pw.toml"

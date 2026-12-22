@@ -249,7 +249,7 @@
 	#Projectiles specified in the "phantasm_hull_protects_blacklist" tag still hit these entities regardless
 	projectilesPhaseThroughGhosts = true
 	#Blazes will visibly become dimmer the lower their health is much like Minecraft: Dungeons
-	diminishingBlazes = true
+	diminishingBlazes = false
 	#Magma Cube textures will scale with the model and conform to pixel consistency
 	pixelConsistentMagmaCubes = false
 	#The minimum amount of shotgun pellets fired from a vessel

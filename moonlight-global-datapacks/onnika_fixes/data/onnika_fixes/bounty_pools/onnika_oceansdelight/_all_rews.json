@@ -1,0 +1,27 @@
+{
+  "requires": [
+    "oceansdelight"
+  ],
+  "content": {
+    "guardian_soup": {
+      "type": "item",
+      "content": "oceansdelight:guardian_soup",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 500.0,
+      "rarity": "UNCOMMON"
+    },
+    "fugu_slice": {
+      "type": "item",
+      "content": "oceansdelight:fugu_slice",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 150.0,
+      "rarity": "COMMON"
+    }
+  }
+}

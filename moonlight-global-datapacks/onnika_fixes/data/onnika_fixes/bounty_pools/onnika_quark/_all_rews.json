@@ -1,0 +1,77 @@
+{
+  "requires": [
+    "quark"
+  ],
+  "content": {
+    "ancient_fruit": {
+      "type": "item",
+      "content": "quark:ancient_fruit",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 700.0,
+      "rarity": "UNCOMMON"
+    },
+    "pickarang": {
+      "type": "item",
+      "content": "quark:pickarang",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1800.0,
+      "rarity": "RARE"
+    },
+    "flamerang": {
+      "type": "item",
+      "content": "quark:flamerang",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 4500.0,
+      "rarity": "EPIC"
+    },
+    "seed_pouch": {
+      "type": "item",
+      "content": "quark:seed_pouch",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 900.0,
+      "rarity": "UNCOMMON"
+    },
+    "abacus": {
+      "type": "item",
+      "content": "quark:abacus",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 500.0,
+      "rarity": "COMMON"
+    },
+    "bottled_cloud": {
+      "type": "item",
+      "content": "quark:bottled_cloud",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 200.0,
+      "rarity": "COMMON"
+    },
+    "forgotten_hat": {
+      "type": "item",
+      "content": "quark:forgotten_hat",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 7000.0,
+      "rarity": "LEGENDARY"
+    }
+  }
+}

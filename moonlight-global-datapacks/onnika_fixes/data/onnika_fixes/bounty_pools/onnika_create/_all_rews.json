@@ -1,0 +1,147 @@
+{
+  "requires": [
+    "create"
+  ],
+  "content": {
+    "brass_ingot": {
+      "type": "item",
+      "content": "create:brass_ingot",
+      "amount": {
+        "min": 2,
+        "max": 8
+      },
+      "unitWorth": 300.0,
+      "rarity": "COMMON"
+    },
+    "zinc_ingot": {
+      "type": "item",
+      "content": "create:zinc_ingot",
+      "amount": {
+        "min": 3,
+        "max": 10
+      },
+      "unitWorth": 200.0,
+      "rarity": "COMMON"
+    },
+    "andesite_alloy": {
+      "type": "item",
+      "content": "create:andesite_alloy",
+      "amount": {
+        "min": 4,
+        "max": 16
+      },
+      "unitWorth": 90.0,
+      "rarity": "COMMON"
+    },
+    "precision_mechanism": {
+      "type": "item",
+      "content": "create:precision_mechanism",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 1800.0,
+      "rarity": "UNCOMMON"
+    },
+    "electron_tube": {
+      "type": "item",
+      "content": "create:electron_tube",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 350.0,
+      "rarity": "COMMON"
+    },
+    "polished_rose_quartz": {
+      "type": "item",
+      "content": "create:polished_rose_quartz",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 300.0,
+      "rarity": "COMMON"
+    },
+    "sturdy_sheet": {
+      "type": "item",
+      "content": "create:sturdy_sheet",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 700.0,
+      "rarity": "UNCOMMON"
+    },
+    "experience_nugget": {
+      "type": "item",
+      "content": "create:experience_nugget",
+      "amount": {
+        "min": 4,
+        "max": 16
+      },
+      "unitWorth": 120.0,
+      "rarity": "COMMON"
+    },
+    "builders_tea": {
+      "type": "item",
+      "content": "create:builders_tea",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 400.0,
+      "rarity": "COMMON"
+    },
+    "sweet_roll": {
+      "type": "item",
+      "content": "create:sweet_roll",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 150.0,
+      "rarity": "COMMON"
+    },
+    "chocolate_glazed_berries": {
+      "type": "item",
+      "content": "create:chocolate_glazed_berries",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 180.0,
+      "rarity": "COMMON"
+    },
+    "honeyed_apple": {
+      "type": "item",
+      "content": "create:honeyed_apple",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 180.0,
+      "rarity": "COMMON"
+    },
+    "blaze_cake": {
+      "type": "item",
+      "content": "create:blaze_cake",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 1400.0,
+      "rarity": "UNCOMMON"
+    },
+    "goggles": {
+      "type": "item",
+      "content": "create:goggles",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1200.0,
+      "rarity": "UNCOMMON"
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "requires": [
+    "the_bumblezone"
+  ],
+  "content": {
+    "honey_crystal_shards": {
+      "type": "item",
+      "content": "the_bumblezone:honey_crystal_shards",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 80.0,
+      "rarity": "COMMON"
+    },
+    "bee_bread": {
+      "type": "item",
+      "content": "the_bumblezone:bee_bread",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 200.0,
+      "rarity": "COMMON"
+    },
+    "royal_jelly_bottle": {
+      "type": "item",
+      "content": "the_bumblezone:royal_jelly_bottle",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 1500.0,
+      "rarity": "RARE"
+    },
+    "pollen_puff": {
+      "type": "item",
+      "content": "the_bumblezone:pollen_puff",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 60.0,
+      "rarity": "COMMON"
+    },
+    "honey_compass": {
+      "type": "item",
+      "content": "the_bumblezone:honey_compass",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1400.0,
+      "rarity": "UNCOMMON"
+    },
+    "stinger_spear": {
+      "type": "item",
+      "content": "the_bumblezone:stinger_spear",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3000.0,
+      "rarity": "RARE"
+    },
+    "bee_cannon": {
+      "type": "item",
+      "content": "the_bumblezone:bee_cannon",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 4000.0,
+      "rarity": "EPIC"
+    }
+  }
+}

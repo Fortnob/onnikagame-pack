@@ -7787,7 +7787,7 @@ metafile = true
 
 [[files]]
 file = "mods/onnika_tuneup-0.1.0.jar"
-hash = "82b792b7b74dd0074d576e5e720fcaac5c81a277dd5fb17dc051005a9dc4ca9c"
+hash = "3fc560610b7c22e15e883cf72cb397f7da3bc6d0140ca063cc750d66ad806f43"
 
 [[files]]
 file = "mods/overflowingbars-v21-1-1-1-21-1-neoforge.pw.toml"
@@ -8459,6 +8459,10 @@ hash = "ac851092f1ed786b166cb5f0a7fc1cd68dfb53a071557986dee1aabbaf53390b"
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/blueprint/tags/trim_material/generates_overrides.json"
 hash = "7b2fcca30e4f38e037f7ebe7d3ff1d573ace3556c2a88df9b5b1e57f850fce3e"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/bountiful/bounty_pools/supplementaries/_all_rews.json"
+hash = "eb8ab592fd04306a88ee5ba34f8acac9b22cd8552ae433ef4f4104f2ed299d4b"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/c/tags/item/drinks/milk.json"
@@ -10629,16 +10633,104 @@ file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_pools/o
 hash = "110f97f1ed96cc26ea647f5cc281612834e2c6701a91c7254563f4376d45028c"
 
 [[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_pools/onnika_adorablehamsterpets/_all_rews.json"
+hash = "5f8b807e48d6289ab9d0728b1ee4b8c57949b44d8dd542b8be2b3f1fa7702570"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_pools/onnika_aether/_all_rews.json"
+hash = "90fb1f5ed99569716a15dc6bcc4ebd6c395035fdb8d17c9d3c55e924c8fac42a"
+
+[[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_pools/onnika_artifacts/_all_rews.json"
-hash = "5e5b6ab5a919858f59fe9fbf50d029600f6db4f6d65268c1cffd106f3ad7def2"
+hash = "42f0f004df2da00c100902aa5e1d09897f1a3c265d46c14b35fa20abc60d98e4"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_pools/onnika_betterarcheology/_all_rews.json"
+hash = "7a0d8775ce2b3d710f5b38be3170fdcd7201dd2e30d6209132bfccb95f7dae99"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_pools/onnika_brewinandchewin/_all_rews.json"
+hash = "13261d867c9afaa5c55ea2b95f236ac472611747398cda86811697ee17a7fd67"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_pools/onnika_caverns_and_chasms/_all_rews.json"
+hash = "4a0340ceafcc60d6f3be170a58abc4a30ff0b8c83a5614a99ce97c51deeaf4ae"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_pools/onnika_create/_all_rews.json"
+hash = "bf8ce8c4a02848cf4c61f73e5bd23fa861ab14e7a11c91d68cb3b7e573734050"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_pools/onnika_createaddition/_all_rews.json"
+hash = "61f9bacd7d3bb8a1525b0001dd7d9e4537c2e0c06339e4835d278f2912edd330"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_pools/onnika_crittersandcompanions/_all_rews.json"
+hash = "a19b513b5d3d757076acee84dbe62f887b553261b6f13b42528e8274ee81e251"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_pools/onnika_deep_aether/_all_rews.json"
+hash = "bd599491550cfcf3ea1f0b71d817408f80a2fae94a5941713244acc042e60095"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_pools/onnika_deeperdarker/_all_rews.json"
+hash = "13664eddd7b66aed45b1fc7e50b23f972af3a3a3f4e05da91465b5494bf1e785"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_pools/onnika_farmersdelight/_all_rews.json"
+hash = "4a8a3e0c39b5429120b001642756042d91d8eba57e4129fac6b00fef062e7879"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_pools/onnika_irons_spellbooks/_all_rews.json"
+hash = "1f0db61ed238e6f53b361c5bb3e770b163e2672b7dda61362a19d49fdcf1f3b4"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_pools/onnika_naturalist/_all_rews.json"
+hash = "20693ec5c3697cc067ac5380ea670ce8d21988ba6c44deab8e522d0753008b5e"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_pools/onnika_oceansdelight/_all_rews.json"
+hash = "ece2f1372014a8cd3782108b16eea31e1b798a728a926648578e091882c090b0"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_pools/onnika_quark/_all_rews.json"
+hash = "a88790ec0f92268279b81a9b5daa066a95fa9ebf1eccd681478d4bc58a43c5e2"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_pools/onnika_relics/_all_rews.json"
 hash = "3260ea764920d2beede5edcd0911ea5e59ffea94767eaced8fb7e3fd668c8845"
 
 [[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_pools/onnika_snowyspirit/_all_rews.json"
+hash = "f3b481f13079d94deb9ead1dd8a2bb455d7a0e569b94c19e292bdfc5e5497b2e"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_pools/onnika_starcatcher/_all_rews.json"
+hash = "b91504673f5f1d687d9e95a6e3735236010cb6dce622c6376bd9b779addbbef3"
+
+[[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_pools/onnika_starcatcher/starcatcher_objs.json"
 hash = "5c3b50845cf5d04fc58cc3e355687d63012c0d8ec4f8f916e151c832d2309407"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_pools/onnika_supplementaries/_all_rews.json"
+hash = "1b5ca2e1dcebab56ea5b2e348bc213500ad760e28b3b854d1d7c673c464e2028"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_pools/onnika_the_bumblezone/_all_rews.json"
+hash = "8f65787a6dd0400f210511b09c3f6702aacee7fa9038be45f6f6f6bc927173e4"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_pools/onnika_travelersbackpack/_all_rews.json"
+hash = "fa70910e26d7270aa0d1bbc0f2c1197b1d4873b27ea807d16e37ec26d1d02934"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_pools/onnika_twilightforest/_all_rews.json"
+hash = "908e2270160bc020cbaa8f81c018013b231f51b66f523d229de5866b3ae0703b"
+
+[[files]]
+file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/bounty_pools/onnika_waystones/_all_rews.json"
+hash = "8ba40e5cedbd9d9e7bac4d2697314d38062bffe2b29232bee783143f6f61dc23"
 
 [[files]]
 file = "moonlight-global-datapacks/onnika_fixes/data/onnika_fixes/dimension_physics/overworld.json"

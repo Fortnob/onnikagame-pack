@@ -1,0 +1,147 @@
+{
+  "requires": [
+    "supplementaries"
+  ],
+  "content": {
+    "globe": {
+      "type": "item",
+      "content": "supplementaries:globe",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1500.0,
+      "rarity": "UNCOMMON"
+    },
+    "slingshot": {
+      "type": "item",
+      "content": "supplementaries:slingshot",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 900.0,
+      "rarity": "UNCOMMON"
+    },
+    "quiver": {
+      "type": "item",
+      "content": "supplementaries:quiver",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3500.0,
+      "rarity": "RARE"
+    },
+    "bubble_blower": {
+      "type": "item",
+      "content": "supplementaries:bubble_blower",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1200.0,
+      "rarity": "UNCOMMON"
+    },
+    "flute": {
+      "type": "item",
+      "content": "supplementaries:flute",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1000.0,
+      "rarity": "UNCOMMON"
+    },
+    "soap": {
+      "type": "item",
+      "content": "supplementaries:soap",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 200.0,
+      "rarity": "COMMON"
+    },
+    "candy": {
+      "type": "item",
+      "content": "supplementaries:candy",
+      "amount": {
+        "min": 2,
+        "max": 8
+      },
+      "unitWorth": 90.0,
+      "rarity": "COMMON"
+    },
+    "lunch_basket": {
+      "type": "item",
+      "content": "supplementaries:lunch_basket",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1300.0,
+      "rarity": "UNCOMMON"
+    },
+    "altimeter": {
+      "type": "item",
+      "content": "supplementaries:altimeter",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 1100.0,
+      "rarity": "UNCOMMON"
+    },
+    "key": {
+      "type": "item",
+      "content": "supplementaries:key",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 400.0,
+      "rarity": "COMMON"
+    },
+    "rope": {
+      "type": "item",
+      "content": "supplementaries:rope",
+      "amount": {
+        "min": 8,
+        "max": 24
+      },
+      "unitWorth": 40.0,
+      "rarity": "COMMON"
+    },
+    "jar": {
+      "type": "item",
+      "content": "supplementaries:jar",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 200.0,
+      "rarity": "COMMON"
+    },
+    "sack": {
+      "type": "item",
+      "content": "supplementaries:sack",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 500.0,
+      "rarity": "COMMON"
+    },
+    "antique_ink": {
+      "type": "item",
+      "content": "supplementaries:antique_ink",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 600.0,
+      "rarity": "UNCOMMON"
+    }
+  }
+}

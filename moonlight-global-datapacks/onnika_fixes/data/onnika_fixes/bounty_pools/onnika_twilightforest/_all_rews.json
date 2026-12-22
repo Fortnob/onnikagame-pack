@@ -1,0 +1,37 @@
+{
+  "requires": [
+    "twilightforest"
+  ],
+  "content": {
+    "raven_feather": {
+      "type": "item",
+      "content": "twilightforest:raven_feather",
+      "amount": {
+        "min": 3,
+        "max": 8
+      },
+      "unitWorth": 150.0,
+      "rarity": "COMMON"
+    },
+    "torchberries": {
+      "type": "item",
+      "content": "twilightforest:torchberries",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 80.0,
+      "rarity": "COMMON"
+    },
+    "experiment_115": {
+      "type": "item",
+      "content": "twilightforest:experiment_115",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 800.0,
+      "rarity": "UNCOMMON"
+    }
+  }
+}

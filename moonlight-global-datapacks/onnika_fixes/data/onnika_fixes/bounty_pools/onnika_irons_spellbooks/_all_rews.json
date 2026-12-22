@@ -1,0 +1,97 @@
+{
+  "requires": [
+    "irons_spellbooks"
+  ],
+  "content": {
+    "arcane_essence": {
+      "type": "item",
+      "content": "irons_spellbooks:arcane_essence",
+      "amount": {
+        "min": 3,
+        "max": 10
+      },
+      "unitWorth": 200.0,
+      "rarity": "COMMON"
+    },
+    "common_ink": {
+      "type": "item",
+      "content": "irons_spellbooks:common_ink",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 150.0,
+      "rarity": "COMMON"
+    },
+    "uncommon_ink": {
+      "type": "item",
+      "content": "irons_spellbooks:uncommon_ink",
+      "amount": {
+        "min": 1,
+        "max": 4
+      },
+      "unitWorth": 400.0,
+      "rarity": "UNCOMMON"
+    },
+    "rare_ink": {
+      "type": "item",
+      "content": "irons_spellbooks:rare_ink",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 1200.0,
+      "rarity": "RARE"
+    },
+    "blank_rune": {
+      "type": "item",
+      "content": "irons_spellbooks:blank_rune",
+      "amount": {
+        "min": 2,
+        "max": 4
+      },
+      "unitWorth": 250.0,
+      "rarity": "COMMON"
+    },
+    "upgrade_orb": {
+      "type": "item",
+      "content": "irons_spellbooks:upgrade_orb",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 3000.0,
+      "rarity": "RARE"
+    },
+    "mithril_scrap": {
+      "type": "item",
+      "content": "irons_spellbooks:mithril_scrap",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 4000.0,
+      "rarity": "EPIC"
+    },
+    "cinder_essence": {
+      "type": "item",
+      "content": "irons_spellbooks:cinder_essence",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 900.0,
+      "rarity": "UNCOMMON"
+    },
+    "frozen_bone": {
+      "type": "item",
+      "content": "irons_spellbooks:frozen_bone",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 800.0,
+      "rarity": "UNCOMMON"
+    }
+  }
+}

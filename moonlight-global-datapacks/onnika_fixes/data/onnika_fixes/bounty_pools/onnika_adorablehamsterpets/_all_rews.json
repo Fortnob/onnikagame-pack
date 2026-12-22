@@ -1,0 +1,37 @@
+{
+  "requires": [
+    "adorablehamsterpets"
+  ],
+  "content": {
+    "hamster_food_mix": {
+      "type": "item",
+      "content": "adorablehamsterpets:hamster_food_mix",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 200.0,
+      "rarity": "COMMON"
+    },
+    "sliced_cucumber": {
+      "type": "item",
+      "content": "adorablehamsterpets:sliced_cucumber",
+      "amount": {
+        "min": 3,
+        "max": 8
+      },
+      "unitWorth": 80.0,
+      "rarity": "COMMON"
+    },
+    "cheese": {
+      "type": "item",
+      "content": "adorablehamsterpets:cheese",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 150.0,
+      "rarity": "COMMON"
+    }
+  }
+}

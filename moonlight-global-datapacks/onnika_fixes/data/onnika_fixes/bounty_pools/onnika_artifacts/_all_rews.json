@@ -3,38 +3,95 @@
     "artifacts"
   ],
   "content": {
-    "artifact_flippers": {
-      "type": "item",
-      "content": "artifacts:flippers",
-      "amount": {
-        "min": 1,
-        "max": 1
-      },
-      "unitWorth": 6000,
-      "rarity": "EPIC",
-      "weightMult": 0.12
-    },
-    "artifact_snorkel": {
-      "type": "item",
-      "content": "artifacts:snorkel",
-      "amount": {
-        "min": 1,
-        "max": 1
-      },
-      "unitWorth": 6000,
-      "rarity": "EPIC",
-      "weightMult": 0.12
-    },
-    "artifact_night_vision_goggles": {
+    "night_vision_goggles": {
       "type": "item",
       "content": "artifacts:night_vision_goggles",
       "amount": {
         "min": 1,
         "max": 1
       },
-      "unitWorth": 6000,
-      "rarity": "EPIC",
-      "weightMult": 0.12
+      "unitWorth": 6000.0,
+      "rarity": "EPIC"
+    },
+    "feral_claws": {
+      "type": "item",
+      "content": "artifacts:feral_claws",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 6000.0,
+      "rarity": "EPIC"
+    },
+    "cloud_in_a_bottle": {
+      "type": "item",
+      "content": "artifacts:cloud_in_a_bottle",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 7000.0,
+      "rarity": "EPIC"
+    },
+    "running_shoes": {
+      "type": "item",
+      "content": "artifacts:running_shoes",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 7000.0,
+      "rarity": "EPIC"
+    },
+    "snorkel": {
+      "type": "item",
+      "content": "artifacts:snorkel",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 6000.0,
+      "rarity": "EPIC"
+    },
+    "plastic_drinking_hat": {
+      "type": "item",
+      "content": "artifacts:plastic_drinking_hat",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 6000.0,
+      "rarity": "EPIC"
+    },
+    "lucky_scarf": {
+      "type": "item",
+      "content": "artifacts:lucky_scarf",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 8000.0,
+      "rarity": "LEGENDARY"
+    },
+    "umbrella": {
+      "type": "item",
+      "content": "artifacts:umbrella",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 5000.0,
+      "rarity": "EPIC"
+    },
+    "everlasting_beef": {
+      "type": "item",
+      "content": "artifacts:everlasting_beef",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 9000.0,
+      "rarity": "LEGENDARY"
     },
     "artifact_cowboy_hat": {
       "type": "item",
@@ -47,26 +104,15 @@
       "rarity": "EPIC",
       "weightMult": 0.12
     },
-    "artifact_running_shoes": {
+    "artifact_flippers": {
       "type": "item",
-      "content": "artifacts:running_shoes",
+      "content": "artifacts:flippers",
       "amount": {
         "min": 1,
         "max": 1
       },
-      "unitWorth": 8000,
-      "rarity": "LEGENDARY",
-      "weightMult": 0.12
-    },
-    "artifact_lucky_scarf": {
-      "type": "item",
-      "content": "artifacts:lucky_scarf",
-      "amount": {
-        "min": 1,
-        "max": 1
-      },
-      "unitWorth": 8000,
-      "rarity": "LEGENDARY",
+      "unitWorth": 6000,
+      "rarity": "EPIC",
       "weightMult": 0.12
     },
     "artifact_power_glove": {
@@ -79,17 +125,6 @@
       "unitWorth": 8000,
       "rarity": "LEGENDARY",
       "weightMult": 0.1
-    },
-    "artifact_umbrella": {
-      "type": "item",
-      "content": "artifacts:umbrella",
-      "amount": {
-        "min": 1,
-        "max": 1
-      },
-      "unitWorth": 6000,
-      "rarity": "EPIC",
-      "weightMult": 0.12
     }
   }
 }

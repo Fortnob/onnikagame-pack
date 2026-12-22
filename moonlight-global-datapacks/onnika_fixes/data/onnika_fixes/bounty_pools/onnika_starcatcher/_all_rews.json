@@ -1,0 +1,27 @@
+{
+  "requires": [
+    "starcatcher"
+  ],
+  "content": {
+    "worm": {
+      "type": "item",
+      "content": "starcatcher:worm",
+      "amount": {
+        "min": 4,
+        "max": 12
+      },
+      "unitWorth": 60.0,
+      "rarity": "COMMON"
+    },
+    "golden_bobber": {
+      "type": "item",
+      "content": "starcatcher:golden_bobber",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2500.0,
+      "rarity": "RARE"
+    }
+  }
+}

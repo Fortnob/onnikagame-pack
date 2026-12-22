@@ -1,0 +1,17 @@
+{
+  "requires": [
+    "deep_aether"
+  ],
+  "content": {
+    "skyjade": {
+      "type": "item",
+      "content": "deep_aether:skyjade",
+      "amount": {
+        "min": 2,
+        "max": 6
+      },
+      "unitWorth": 350.0,
+      "rarity": "COMMON"
+    }
+  }
+}

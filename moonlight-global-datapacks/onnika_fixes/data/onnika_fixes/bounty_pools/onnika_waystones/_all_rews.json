@@ -1,0 +1,57 @@
+{
+  "requires": [
+    "waystones"
+  ],
+  "content": {
+    "warp_scroll": {
+      "type": "item",
+      "content": "waystones:warp_scroll",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 800.0,
+      "rarity": "UNCOMMON"
+    },
+    "return_scroll": {
+      "type": "item",
+      "content": "waystones:return_scroll",
+      "amount": {
+        "min": 1,
+        "max": 3
+      },
+      "unitWorth": 700.0,
+      "rarity": "UNCOMMON"
+    },
+    "bound_scroll": {
+      "type": "item",
+      "content": "waystones:bound_scroll",
+      "amount": {
+        "min": 1,
+        "max": 2
+      },
+      "unitWorth": 900.0,
+      "rarity": "UNCOMMON"
+    },
+    "attuned_shard": {
+      "type": "item",
+      "content": "waystones:attuned_shard",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 2500.0,
+      "rarity": "RARE"
+    },
+    "warp_stone": {
+      "type": "item",
+      "content": "waystones:warp_stone",
+      "amount": {
+        "min": 1,
+        "max": 1
+      },
+      "unitWorth": 6000.0,
+      "rarity": "EPIC"
+    }
+  }
+}

@@ -6155,7 +6155,7 @@ hash = "cc2ddecf4f7d41801dd374429097588d3332fdfbd7c732b62f33334de3835627"
 
 [[files]]
 file = "config/onnika_tuneup-common.toml"
-hash = "a967b8439c02dfbb7df8e241f430f7c41876a2d83f4b7a42ff22cb5b91cc2ca8"
+hash = "94fb439df82c50236ddafff84c21a290f3c3bfdb0654f02c1ec474aaccd9c442"
 
 [[files]]
 file = "config/onnika_tuneup-keys.txt"
@@ -7787,7 +7787,7 @@ metafile = true
 
 [[files]]
 file = "mods/onnika_tuneup-0.1.0.jar"
-hash = "ff6335c207a95473f6d18c75df1e713cdabbad271d93d6f4f5c74a986884b6e0"
+hash = "7d68db705799c0458c75ab71417ef163f4326e082f559f3dc59a0332eb58caad"
 
 [[files]]
 file = "mods/overflowingbars-v21-1-1-1-21-1-neoforge.pw.toml"

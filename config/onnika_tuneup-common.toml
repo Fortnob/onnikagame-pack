@@ -264,3 +264,6 @@
 	# Default: 3
 	# Range: 1 ~ 10
 	gliderDurability = 3
+	#A portable engine burned its fuel all the time, even with nothing to turn. With this on, the fuel is kept while
+	#nothing on its shafts uses power, for example while a ship's propellers are switched off.
+	enginesHoldFuel = true

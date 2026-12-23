@@ -42,7 +42,7 @@
 	#stands still before a dam and for a stretch below it, runs round a pier and faster through
 	#a narrowing, and down a canal that leads back into the river. The water's level never
 	#changes. Off = the current runs as the world laid the river, whatever is built in it.
-	livingCurrent = true
+	livingCurrent = false
 	#Rivers run at their own pace: fastest down the middle and at the surface, slow along the
 	#banks and by the bed, faster round the outside of a bend than inside it; mountain rivers
 	#faster the steeper they fall, lowland rivers lazier the broader they are, and faster where

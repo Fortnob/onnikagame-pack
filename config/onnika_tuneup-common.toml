@@ -267,3 +267,8 @@
 	#A portable engine burned its fuel all the time, even with nothing to turn. With this on, the fuel is kept while
 	#nothing on its shafts uses power, for example while a ship's propellers are switched off.
 	enginesHoldFuel = true
+	#World generation leaves some plants with nothing to hold them: vines beside thin air, grass on a block
+	#that a later feature turned to stone, snow over a gap, cave vines under a missing ceiling. With this on,
+	#newly generated chunks are checked a moment after they appear and such plants are removed. Plants inside
+	#generated structures are left alone.
+	tidyNewLand = true

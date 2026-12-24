@@ -1,0 +1,8 @@
+name = "hybrid_aquatic_starcatcher_compat-0.6.8"
+filename = "hybrid_aquatic_starcatcher_compat-0.6.8.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/onrvj8TH/versions/CS0TuO3k/hybrid_aquatic_starcatcher_compat-0.6.8.jar"
+hash-format = "sha512"
+hash = "121de281d0a53cf9e910d04c9e8af72c5978f4949fcdd60c070f45bf349db18d848878d2a5818a09522a81efe937c24b47c781d16fa01a1e11eb96139940e2e9"

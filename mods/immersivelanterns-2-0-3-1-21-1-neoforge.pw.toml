@@ -1,0 +1,8 @@
+name = "immersivelanterns-2.0.3+1.21.1-neoforge"
+filename = "immersivelanterns-2.0.3+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vskzdsyT/versions/uspAsanV/immersivelanterns-2.0.3%2B1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "fb86e36512e2f7615cf2cb1e969ebeb2daee20fdbc751c2ced02065c419536b1434e943811881e7eecaa6c3d5dbb206644456f6f7416635aa1671565a89019e0"

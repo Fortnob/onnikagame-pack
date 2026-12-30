@@ -1,0 +1,8 @@
+name = "starcatcher-6.4-NEOFORGE-1.21.1"
+filename = "starcatcher-6.4-NEOFORGE-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/h2jXvxNR/versions/gMi5dsok/starcatcher-6.4-NEOFORGE-1.21.1.jar"
+hash-format = "sha512"
+hash = "d75dccaafe23693b4db2face6f369f300106166610af971bfef4278ce56dc8e010f8b53c5ee68a4646cf9cd8ff4defbaa30991db1982ea0e124afc153bcde18b"

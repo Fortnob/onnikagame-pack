@@ -1,0 +1,8 @@
+name = "chunksmith-5.2.0+1.21.1-neoforge"
+filename = "chunksmith-5.2.0+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/4BeAEBIb/versions/ibKdaG1M/chunksmith-5.2.0%2B1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "b2d1dec8964364768ef54958f54bf2d66d2e9db9871b57a13505ddff9d955ca5e14b1a937021740bbfaf970278c2d348f20a141fd646b69fa6d69e49872c73c8"

@@ -1,0 +1,8 @@
+name = "hollowmarch-1.4.0-mc1.21.1-neoforge"
+filename = "hollowmarch-1.4.0-mc1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Umz3GfAQ/versions/btH63iZW/hollowmarch-1.4.0-mc1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "75e4742208b8663133a83fa1b2d25652cc0cca203f4678b7e4683bd241fc20633f2c7a6ef4592c675c1fe41f46b895c07e55ee7b5abff1ff6059beb0b033d7e8"

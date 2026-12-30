@@ -3,6 +3,6 @@ filename = "cr_aero_structures.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/aX7eWKKb/versions/GgCMtS4V/cr_aero_structures.jar"
+url = "https://cdn.modrinth.com/data/aX7eWKKb/versions/VQRnJf7d/cr_aero_structures.jar"
 hash-format = "sha512"
-hash = "08fc053c2fb3186c11ada383427fa04c0367ef2b274afcf06d5786526c9fd1d43347021e34159a46d3411683a44a644406cb7229e8773c0bbd0c4c07b9048cab"
+hash = "c2a2505f7fce089bf11dd0df9a5060bd80f171b2246cb954c8b016479ba7a5a1f3ca43dc4000beab34d4fa440857213987069105f482f9732ddacc1509fa3cf0"

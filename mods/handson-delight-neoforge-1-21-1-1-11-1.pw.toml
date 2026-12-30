@@ -1,0 +1,8 @@
+name = "handson_delight-neoforge-1.21.1-1.11.1"
+filename = "handson_delight-neoforge-1.21.1-1.11.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/akw8BJFr/versions/Var6OTce/handson_delight-neoforge-1.21.1-1.11.1.jar"
+hash-format = "sha512"
+hash = "9c105dccf9e77c6544a8ebc0768c09848713f2417603ca0cfb62798fdf460781098ed6efbb055a6e4e0d5d084bee5faaf26caadeaa33de07f2027032302c324f"
